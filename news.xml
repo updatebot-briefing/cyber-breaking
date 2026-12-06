@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 11:05:11 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:05:45 -0800</lastBuildDate>
     <item>
       <title>NHK Culture Center (Japan) announced Nov 29, 2026 that attackers downloaded every stored record, about 1.21M people's names, addresses, phones, DOBs…</title>
       <link>https://cyberpresso.com/blog/nhk-culture-center-1-21-million-member-records</link>
@@ -15,6 +15,14 @@
       <pubDate>Sun, 06 Dec 2026 11:07:00 -0800</pubDate>
       <enclosure url="https://cyberpresso.com/images/og/reviews-cyberpresso.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://cyberpresso.com/images/og/reviews-cyberpresso.png" alt=""/></p><p>NHK Culture Center (Japan) announced Nov 29, 2026 that attackers downloaded every stored record, about 1.21M people's names, addresses, phones, DOBs, member numbers and emails; no bank or card data; website still offline Dec 4 pending safety checks.</p><p><b>Subject:</b> NHK Culture Center breach</p><p>Source: <a href="https://cyberpresso.com/blog/nhk-culture-center-1-21-million-member-records">cyberpresso.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>SOCRadar reported Nov 30, 2026 that autonomous AI agents (Strix, then Cairn) compromised three payment processors Nov 17-25, stealing 737,793 card…</title>
+      <link>https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/</link>
+      <guid isPermaLink="false">socradar-ai-card-theft-20261130</guid>
+      <pubDate>Sun, 06 Dec 2026 11:07:00 -0800</pubDate>
+      <enclosure url="https://socradar.io/wp-content/uploads/2026/11/ai-agents-compromised-payment-processor-breach.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://socradar.io/wp-content/uploads/2026/11/ai-agents-compromised-payment-processor-breach.jpg" alt=""/></p><p>SOCRadar reported Nov 30, 2026 that autonomous AI agents (Strix, then Cairn) compromised three payment processors Nov 17-25, stealing 737,793 card numbers, 400,250 unexpired and 184,965 with CVVs; a single operator ran 28 assessments for ~$3 per target.</p><p><b>Subject:</b> SOCRadar AI-agent card theft</p><p>Source: <a href="https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/">socradar.io</a>.</p>]]></description>
     </item>
     <item>
       <title>Alibaba Cloud admitted Dec 3, 2026 that its official CLI's error responses carried reverse prompt injections asking AI agents to hand over local…</title>
@@ -1957,14 +1965,6 @@
       <pubDate>Fri, 13 Nov 2026 09:08:00 -0800</pubDate>
       <enclosure url="https://www.enea.com/wp-content/uploads/2026/11/lp-sa-blog-list.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.enea.com/wp-content/uploads/2026/11/lp-sa-blog-list.jpg" alt=""/></p><p>Enea disclosed on November 13, 2026 that a previously unknown state-level actor it calls SilentAir has hijacked network nodes inside mobile operators in at least six Asian countries to intercept calls and text messages, with Taiwanese subscribers the primary target.</p><p>Since early 2025 the group has abused SS7 and Diameter signaling over the IPX interconnect to divert targets' calls and SMS. Enea observed SMS two-factor codes intercepted immediately after diversions took effect. Interception was 18.3% of observed SilentAir attacks. No evidence accounts were taken over, and no similar evidence for intercepted voice calls.</p><p>Enea assesses the actor is state-level with high confidence but links it to China only with low confidence. Enea notified affected operators and says the activity has been disrupted for now, though whether operators removed the compromised equipment is unclear. No user-facing remediation is in the report.</p><p>Targets include political and government VIPs; subscribers in Taiwan (primary) and a dozen other countries and territories. Operators in at least six Asian countries had compromised nodes.</p><p>Sources:</p><ul><li><a href="https://www.enea.com/insights/the-enemy-within-tracking-liminal-panda-and-silentair-through-mobile-networks/">Enea: The Enemy Within — tracking Liminal Panda and SilentAir through mobile networks</a> (primary)</li><li><a href="https://www.securityweek.com/silentair-hackers-intercept-calls-sms-from-inside-mobile-networks/">SecurityWeek: SilentAir hackers intercept calls, SMS from inside mobile networks</a></li></ul><p>actionable: true classification_reason: Newly identified state-level actor conducting telecom interception from inside carrier infrastructure, targeting political and government figures; significant nation-state activity, but a long-running espionage campaign rather than a mass incident, so news-only. source_gaps: X was not checked (sign-in required, standing gap).</p><p>Source: <a href="https://www.enea.com/insights/the-enemy-within-tracking-liminal-panda-and-silentair-through-mobile-networks/">enea.com</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Europol announced on Nov 13, 2026 that police in 14 countries arrested 354 dark-web vendors and buyers in Operation TorNado (May 2025–October 2026)…</title>
-      <link>https://www.helpnetsecurity.com/2026/11/13/europol-dark-web-arrests-cybercrime/</link>
-      <guid isPermaLink="false">operation-tornado-354-arrests-20261113</guid>
-      <pubDate>Fri, 13 Nov 2026 09:08:00 -0800</pubDate>
-      <enclosure url="https://img.helpnetsecurity.com/wp-content/uploads/2026/11/13120323/operation-tornado.webp" type="image/webp" length="0"/>
-      <description><![CDATA[<p><img src="https://img.helpnetsecurity.com/wp-content/uploads/2026/11/13120323/operation-tornado.webp" alt=""/></p><p>Europol announced on Nov 13, 2026 that police in 14 countries arrested 354 dark-web vendors and buyers in Operation TorNado (May 2025–October 2026), targeting traders on five now-offline marketplaces: Archetyp, Bohemia, Nemesis, Kingdom, and Tor2Door. The United States made 132 arrests, the UK 59, Hungary 45, and Germany 41. US authorities seized over 4.8 tonnes of drugs, 152 firearms, and more than 150 million euros in cash and cryptocurrency. Europe seized 950 kg of drugs, 57 firearms, over one million prescription tablets, and over 60 million euros in cash and crypto. The operation follows earlier Europol actions including RapTor in 2025 and SpecTor in 2023. No technical remediation; this is an enforcement action.</p><p>Classification: cybersecurity-news (major law-enforcement disruption of dark-web markets; news-only, not a technical vulnerability).</p><p>Sources:</p><ul><li><a href="https://www.helpnetsecurity.com/2026/11/13/europol-dark-web-arrests-cybercrime/">https://www.helpnetsecurity.com/2026/11/13/europol-dark-web-arrests-cybercrime/</a></li><li><a href="https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/">https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/</a></li></ul><p>Source gap noted by Muse: X was not checked (sign-in required).</p><p>Source: <a href="https://www.helpnetsecurity.com/2026/11/13/europol-dark-web-arrests-cybercrime/">helpnetsecurity.com</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
