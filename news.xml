@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 11:06:08 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:05:34 -0800</lastBuildDate>
+    <item>
+      <title>Bavarian prosecutors confirmed Dec 4, 2026 that ransomware with extortion hit Sonnen-Gesundheitszentrum (41 practices, Munich/southern Bavaria) in…</title>
+      <link>https://themunicheye.com/hackers-steal-data-from-225-000-patients-in-munich-cyberattack-35511</link>
+      <guid isPermaLink="false">sonnen-gesundheitszentrum-ransomware-20261204</guid>
+      <pubDate>Sun, 06 Dec 2026 13:05:00 -0800</pubDate>
+      <enclosure url="https://themunicheye.com/content_images/open-graph-tme.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://themunicheye.com/content_images/open-graph-tme.webp" alt=""/></p><p>Bavarian prosecutors confirmed Dec 4, 2026 that ransomware with extortion hit Sonnen-Gesundheitszentrum (41 practices, Munich/southern Bavaria) in late Nov, affecting data of up to 225,000 patients incl. diagnoses and medical records; attacker unidentified, publication unconfirmed.</p><p><b>Subject:</b> Sonnen-Gesundheitszentrum ransomware</p><p>Source: <a href="https://themunicheye.com/hackers-steal-data-from-225-000-patients-in-munich-cyberattack-35511">themunicheye.com</a>.</p>]]></description>
+    </item>
     <item>
       <title>NHK Culture Center (Japan) announced Nov 29, 2026 that attackers downloaded every stored record, about 1.21M people's names, addresses, phones, DOBs…</title>
       <link>https://cyberpresso.com/blog/nhk-culture-center-1-21-million-member-records</link>
@@ -1957,14 +1965,6 @@
       <guid isPermaLink="false">cisa-kev-unrealircd-cve-2026-114713-20261113</guid>
       <pubDate>Fri, 13 Nov 2026 11:05:00 -0800</pubDate>
       <description><![CDATA[<p>CISA added UnrealIRCd CVE-2026-114713 to its Known Exploited Vulnerabilities catalog on Nov 13, 2026, with remediation due Nov 16, 2026 and forensic triage required. UnrealIRCd says attackers are exploiting the flaw on the internet right now: any ordinary user on a network with two or more linked servers can inject server-to-server commands executed with server/IRCOp authority, including KILL and GLINE.</p><p>Affected versions: UnrealIRCd 6.0.0 through 6.2.7; EOL version 5 also affected. Fixed in 6.2.7.1.</p><p>Patch/remediation: Upgrade to UnrealIRCd 6.2.7.1, or hot-patch without restart via './unrealircd hot-patch bundle-20261107'. Immediate workaround: add the vendor's spamfilter rule blocking malformed label tags; EOL v5 users should blacklist-module 'labeled-response' and upgrade to v6.</p><p>Exploitation evidence (as supplied): CISA KEV listing Nov 13, 2026 (due Nov 16, forensic triage); UnrealIRCd vendor advisory: "We are seeing bad guys exploiting this issue on the internet right now." CVSS 8.6.</p><p>Material update (as supplied): CISA KEV addition Nov 13, 2026 (catalog 2026.11.13, count 1781); vendor confirms active exploitation in the wild.</p><p>Classification reason (as supplied): New CISA KEV addition on Nov 13, 2026 for a confirmed actively exploited flaw; below the breaking bar (IRC-server scope, not mass internet-wide unauthenticated RCE).</p><p>Source links:</p><ul><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></li><li><a href="https://forums.unrealircd.org/viewtopic.php?t=9487">https://forums.unrealircd.org/viewtopic.php?t=9487</a></li></ul><p>actionable: true test: false</p><p>Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">cisa.gov</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Citrix published bulletin CTX697305 on Nov 12, 2026, patching 28 vulnerabilities in NetScaler ADC and NetScaler Gateway, including nine…</title>
-      <link>https://www.securityweek.com/citrix-patches-10-critical-netscaler-vulnerabilities/</link>
-      <guid isPermaLink="false">citrix-netscaler-ctx697305-20261113</guid>
-      <pubDate>Fri, 13 Nov 2026 09:08:00 -0800</pubDate>
-      <enclosure url="https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg" alt=""/></p><p>Citrix published bulletin CTX697305 on Nov 12, 2026, patching 28 vulnerabilities in NetScaler ADC and NetScaler Gateway, including nine critical-severity memory-overflow flaws with CVSS scores up to 9.5.</p><p>CVE-2026-120868 (CVSS 9.3) affects every deployment, including default configurations, with no workaround. CVE-2026-107412 (CVSS 9.5) is reachable without authentication on Gateway or AAA virtual servers. Citrix also patched a critical NetScaler Console authentication bypass, CVE-2026-120869 (CVSS 9.4). Citrix reports no known exploitation, there is no public proof-of-concept, and the flaws are not in CISA KEV. NetScaler vulnerabilities are a frequent target for threat actors.</p><p>Affected versions: NetScaler ADC/Gateway 14.1 before 14.1-73.57 and 13.1 before 13.1-64.39 (FIPS 14.1-73.58, 13.1-37.293); NetScaler Console 14.1 before 14.1-74.34.</p><p>Patch: upgrade to NetScaler 14.1-73.57 / 13.1-64.39 or later (FIPS builds 14.1-73.58 / 13.1-37.293); NetScaler Console to 14.1-74.34 or later. No workaround for CVE-2026-120868.</p><p>Links: <a href="https://www.securityweek.com/citrix-patches-10-critical-netscaler-vulnerabilities/">SecurityWeek</a>, <a href="https://cybersecuritynews.com/citrix-patches-netscaler-security-vulnerabilities/">CybersecurityNews</a></p><p>Source gap: X was not checked (sign-in required, standing gap).</p><p>Source: <a href="https://www.securityweek.com/citrix-patches-10-critical-netscaler-vulnerabilities/">securityweek.com</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
