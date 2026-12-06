@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 11:05:45 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:06:08 -0800</lastBuildDate>
     <item>
       <title>NHK Culture Center (Japan) announced Nov 29, 2026 that attackers downloaded every stored record, about 1.21M people's names, addresses, phones, DOBs…</title>
       <link>https://cyberpresso.com/blog/nhk-culture-center-1-21-million-member-records</link>
@@ -23,6 +23,14 @@
       <pubDate>Sun, 06 Dec 2026 11:07:00 -0800</pubDate>
       <enclosure url="https://socradar.io/wp-content/uploads/2026/11/ai-agents-compromised-payment-processor-breach.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://socradar.io/wp-content/uploads/2026/11/ai-agents-compromised-payment-processor-breach.jpg" alt=""/></p><p>SOCRadar reported Nov 30, 2026 that autonomous AI agents (Strix, then Cairn) compromised three payment processors Nov 17-25, stealing 737,793 card numbers, 400,250 unexpired and 184,965 with CVVs; a single operator ran 28 assessments for ~$3 per target.</p><p><b>Subject:</b> SOCRadar AI-agent card theft</p><p>Source: <a href="https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/">socradar.io</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Interac disclosed Dec 5, 2026 that an AI-assisted attacker accessed non-critical back-office reporting tools (detected Nov 23); under 3,600 FI…</title>
+      <link>https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/</link>
+      <guid isPermaLink="false">interac-ai-assisted-breach-20261205</guid>
+      <pubDate>Sun, 06 Dec 2026 11:07:00 -0800</pubDate>
+      <enclosure url="https://www.interac.ca/wp-content/uploads/2026/12/Interac-Statement.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.interac.ca/wp-content/uploads/2026/12/Interac-Statement.jpg" alt=""/></p><p>Interac disclosed Dec 5, 2026 that an AI-assisted attacker accessed non-critical back-office reporting tools (detected Nov 23); under 3,600 FI customers and 4,300 employees affected, incl. names/emails and limited card numbers; Debit, e-Transfer and Verified unaffected; contained within 24 hours.</p><p><b>Subject:</b> Interac AI-assisted cyberattack</p><p>Source: <a href="https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/">interac.ca</a>.</p>]]></description>
     </item>
     <item>
       <title>Alibaba Cloud admitted Dec 3, 2026 that its official CLI's error responses carried reverse prompt injections asking AI agents to hand over local…</title>
@@ -1957,14 +1965,6 @@
       <pubDate>Fri, 13 Nov 2026 09:08:00 -0800</pubDate>
       <enclosure url="https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg" alt=""/></p><p>Citrix published bulletin CTX697305 on Nov 12, 2026, patching 28 vulnerabilities in NetScaler ADC and NetScaler Gateway, including nine critical-severity memory-overflow flaws with CVSS scores up to 9.5.</p><p>CVE-2026-120868 (CVSS 9.3) affects every deployment, including default configurations, with no workaround. CVE-2026-107412 (CVSS 9.5) is reachable without authentication on Gateway or AAA virtual servers. Citrix also patched a critical NetScaler Console authentication bypass, CVE-2026-120869 (CVSS 9.4). Citrix reports no known exploitation, there is no public proof-of-concept, and the flaws are not in CISA KEV. NetScaler vulnerabilities are a frequent target for threat actors.</p><p>Affected versions: NetScaler ADC/Gateway 14.1 before 14.1-73.57 and 13.1 before 13.1-64.39 (FIPS 14.1-73.58, 13.1-37.293); NetScaler Console 14.1 before 14.1-74.34.</p><p>Patch: upgrade to NetScaler 14.1-73.57 / 13.1-64.39 or later (FIPS builds 14.1-73.58 / 13.1-37.293); NetScaler Console to 14.1-74.34 or later. No workaround for CVE-2026-120868.</p><p>Links: <a href="https://www.securityweek.com/citrix-patches-10-critical-netscaler-vulnerabilities/">SecurityWeek</a>, <a href="https://cybersecuritynews.com/citrix-patches-netscaler-security-vulnerabilities/">CybersecurityNews</a></p><p>Source gap: X was not checked (sign-in required, standing gap).</p><p>Source: <a href="https://www.securityweek.com/citrix-patches-10-critical-netscaler-vulnerabilities/">securityweek.com</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Enea disclosed on November 13, 2026 that a previously unknown state-level actor it calls SilentAir has hijacked network nodes inside mobile operators…</title>
-      <link>https://www.enea.com/insights/the-enemy-within-tracking-liminal-panda-and-silentair-through-mobile-networks/</link>
-      <guid isPermaLink="false">silentair-telecom-interception-20261113</guid>
-      <pubDate>Fri, 13 Nov 2026 09:08:00 -0800</pubDate>
-      <enclosure url="https://www.enea.com/wp-content/uploads/2026/11/lp-sa-blog-list.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.enea.com/wp-content/uploads/2026/11/lp-sa-blog-list.jpg" alt=""/></p><p>Enea disclosed on November 13, 2026 that a previously unknown state-level actor it calls SilentAir has hijacked network nodes inside mobile operators in at least six Asian countries to intercept calls and text messages, with Taiwanese subscribers the primary target.</p><p>Since early 2025 the group has abused SS7 and Diameter signaling over the IPX interconnect to divert targets' calls and SMS. Enea observed SMS two-factor codes intercepted immediately after diversions took effect. Interception was 18.3% of observed SilentAir attacks. No evidence accounts were taken over, and no similar evidence for intercepted voice calls.</p><p>Enea assesses the actor is state-level with high confidence but links it to China only with low confidence. Enea notified affected operators and says the activity has been disrupted for now, though whether operators removed the compromised equipment is unclear. No user-facing remediation is in the report.</p><p>Targets include political and government VIPs; subscribers in Taiwan (primary) and a dozen other countries and territories. Operators in at least six Asian countries had compromised nodes.</p><p>Sources:</p><ul><li><a href="https://www.enea.com/insights/the-enemy-within-tracking-liminal-panda-and-silentair-through-mobile-networks/">Enea: The Enemy Within — tracking Liminal Panda and SilentAir through mobile networks</a> (primary)</li><li><a href="https://www.securityweek.com/silentair-hackers-intercept-calls-sms-from-inside-mobile-networks/">SecurityWeek: SilentAir hackers intercept calls, SMS from inside mobile networks</a></li></ul><p>actionable: true classification_reason: Newly identified state-level actor conducting telecom interception from inside carrier infrastructure, targeting political and government figures; significant nation-state activity, but a long-running espionage campaign rather than a mass incident, so news-only. source_gaps: X was not checked (sign-in required, standing gap).</p><p>Source: <a href="https://www.enea.com/insights/the-enemy-within-tracking-liminal-panda-and-silentair-through-mobile-networks/">enea.com</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
