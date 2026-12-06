@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 13:05:34 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:05:58 -0800</lastBuildDate>
     <item>
       <title>Bavarian prosecutors confirmed Dec 4, 2026 that ransomware with extortion hit Sonnen-Gesundheitszentrum (41 practices, Munich/southern Bavaria) in…</title>
       <link>https://themunicheye.com/hackers-steal-data-from-225-000-patients-in-munich-cyberattack-35511</link>
@@ -15,6 +15,14 @@
       <pubDate>Sun, 06 Dec 2026 13:05:00 -0800</pubDate>
       <enclosure url="https://themunicheye.com/content_images/open-graph-tme.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://themunicheye.com/content_images/open-graph-tme.webp" alt=""/></p><p>Bavarian prosecutors confirmed Dec 4, 2026 that ransomware with extortion hit Sonnen-Gesundheitszentrum (41 practices, Munich/southern Bavaria) in late Nov, affecting data of up to 225,000 patients incl. diagnoses and medical records; attacker unidentified, publication unconfirmed.</p><p><b>Subject:</b> Sonnen-Gesundheitszentrum ransomware</p><p>Source: <a href="https://themunicheye.com/hackers-steal-data-from-225-000-patients-in-munich-cyberattack-35511">themunicheye.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Chrome announced Dec 3, 2026 it will stop trusting ECDSA P-256 CA keys from Mar 15, 2027 (Chrome 164+); ~25% of unexpired TLS certs chain to affected…</title>
+      <link>https://maccus.fr/en/chrome-p-256-certificates/</link>
+      <guid isPermaLink="false">chrome-p256-ca-distrust-20261203</guid>
+      <pubDate>Sun, 06 Dec 2026 13:05:00 -0800</pubDate>
+      <enclosure url="https://maccus.fr/wp-content/uploads/2026/12/featured-chrome-p-256-certificates-en.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://maccus.fr/wp-content/uploads/2026/12/featured-chrome-p-256-certificates-en.jpg" alt=""/></p><p>Chrome announced Dec 3, 2026 it will stop trusting ECDSA P-256 CA keys from Mar 15, 2027 (Chrome 164+); ~25% of unexpired TLS certs chain to affected CAs (8 CA owners, incl. Google Trust Services); sites must reissue or face a full-page warning.</p><p><b>Subject:</b> Chrome P-256 CA distrust</p><p>Source: <a href="https://maccus.fr/en/chrome-p-256-certificates/">maccus.fr</a>.</p>]]></description>
     </item>
     <item>
       <title>NHK Culture Center (Japan) announced Nov 29, 2026 that attackers downloaded every stored record, about 1.21M people's names, addresses, phones, DOBs…</title>
@@ -1958,13 +1966,6 @@
       <guid isPermaLink="false">cisa-kev-checkpoint-cve-2026-123039-20261113</guid>
       <pubDate>Fri, 13 Nov 2026 11:05:00 -0800</pubDate>
       <description><![CDATA[<p>CISA added Check Point CVE-2026-123039 to its Known Exploited Vulnerabilities catalog on Nov 13, 2026, with remediation due Nov 16, 2026 and forensic triage required. The Gaia OS flaw lets any authenticated local user run commands as root through the world-writable DynamicCLI socket (/tmp/dynamic_socket), and Check Point says it was actively exploited against a couple of dozen customers, chained with the PHP2Shell flaws to compromise Security Gateways and deploy the TSGA backdoor and an ESXi wiper. Fix in Jumbo Hotfix Takes R82.20 Take 14, R82.10 Take 52, R82 Take 132, and R81.20 Take 174; stopping the dynamic_server process is a temporary mitigation.</p><p>Affected: Check Point Security Gateway, Security Management Server, Multi-Domain Security Management Server, Firewall, Scalable Platforms: R82.20, R82.10, R82, R81.20, R81.10, R81. Material update: CVE-2026-123039 added to CISA KEV Nov 13, 2026 (catalog 2026.11.13, count 1781), due Nov 16, forensic triage required. Exploitation: CISA KEV listing Nov 13, 2026; Check Point sk1000362: "Check Point observed an active exploit of this vulnerability against a couple of dozen customers." Chained with PHP2Shell (CVE-2026-109618/-109619) in the campaign disclosed Nov 12, 2026. CVSS 7.8. Patch: Install Jumbo Hotfix Takes R82.20 Take 14, R82.10 Take 52, R82 Take 132, R81.20 Take 174. Temporary mitigation: stop dynamic_server and prevent restart. Check /var/log/dynamicCli.log for commands outside the expected Clish wrapper. Classification reason (from sender): Material new development on the PHP2Shell/Check Point campaign posted at 09:01 PT today; below the bar for a new breaking alert (campaign already alerted; impact a couple dozen customers).</p><p>Source links: <a href="https://support.checkpoint.com/results/sk/sk1000362">https://support.checkpoint.com/results/sk/sk1000362</a> <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></p><p>Source: <a href="https://support.checkpoint.com/results/sk/sk1000362">support.checkpoint.com</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>CISA added UnrealIRCd CVE-2026-114713 to its Known Exploited Vulnerabilities catalog on Nov 13, 2026, with remediation due Nov 16, 2026 and forensic…</title>
-      <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
-      <guid isPermaLink="false">cisa-kev-unrealircd-cve-2026-114713-20261113</guid>
-      <pubDate>Fri, 13 Nov 2026 11:05:00 -0800</pubDate>
-      <description><![CDATA[<p>CISA added UnrealIRCd CVE-2026-114713 to its Known Exploited Vulnerabilities catalog on Nov 13, 2026, with remediation due Nov 16, 2026 and forensic triage required. UnrealIRCd says attackers are exploiting the flaw on the internet right now: any ordinary user on a network with two or more linked servers can inject server-to-server commands executed with server/IRCOp authority, including KILL and GLINE.</p><p>Affected versions: UnrealIRCd 6.0.0 through 6.2.7; EOL version 5 also affected. Fixed in 6.2.7.1.</p><p>Patch/remediation: Upgrade to UnrealIRCd 6.2.7.1, or hot-patch without restart via './unrealircd hot-patch bundle-20261107'. Immediate workaround: add the vendor's spamfilter rule blocking malformed label tags; EOL v5 users should blacklist-module 'labeled-response' and upgrade to v6.</p><p>Exploitation evidence (as supplied): CISA KEV listing Nov 13, 2026 (due Nov 16, forensic triage); UnrealIRCd vendor advisory: "We are seeing bad guys exploiting this issue on the internet right now." CVSS 8.6.</p><p>Material update (as supplied): CISA KEV addition Nov 13, 2026 (catalog 2026.11.13, count 1781); vendor confirms active exploitation in the wild.</p><p>Classification reason (as supplied): New CISA KEV addition on Nov 13, 2026 for a confirmed actively exploited flaw; below the breaking bar (IRC-server scope, not mass internet-wide unauthenticated RCE).</p><p>Source links:</p><ul><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">https://www.cisa.gov/known-exploited-vulnerabilities-catalog</a></li><li><a href="https://forums.unrealircd.org/viewtopic.php?t=9487">https://forums.unrealircd.org/viewtopic.php?t=9487</a></li></ul><p>actionable: true test: false</p><p>Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">cisa.gov</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
