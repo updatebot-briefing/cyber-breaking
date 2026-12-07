@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 11:06:09 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:06:42 -0800</lastBuildDate>
     <item>
       <title>CrowdStrike reported Dec 7, 2026 that an unknown actor used a human-guided LLM agent workflow to breach Apereo Central Authentication Service single…</title>
       <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/</link>
@@ -37,6 +37,13 @@
       <guid isPermaLink="false">openmage-zero-day-webshell-20261203</guid>
       <pubDate>Mon, 07 Dec 2026 11:05:00 -0800</pubDate>
       <description><![CDATA[<p>OpenMage disclosed Dec 3, 2026 that a zero-day in its legacy product media API (GHSA-qjwx-wccq-qmj5) was exploited in the wild to plant a web shell on a live store; fix in 20.19.4/20.18.6; one store confirmed, Magento 2 unaffected.</p><p><b>Subject:</b> OpenMage zero-day web shell</p><p>Source: <a href="https://cybersecuritynews.com/openmage-magento-zero-day-flaw/">cybersecuritynews.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>NHN Cloud confirmed Dec 5, 2026 that attackers exploited an NVIDIA GPU driver flaw to breach South Korea's Gwangju National AI Data Center…</title>
+      <link>https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/</link>
+      <guid isPermaLink="false">nhn-cloud-gpu-breach-20261206</guid>
+      <pubDate>Mon, 07 Dec 2026 11:05:00 -0800</pubDate>
+      <description><![CDATA[<p>NHN Cloud confirmed Dec 5, 2026 that attackers exploited an NVIDIA GPU driver flaw to breach South Korea's Gwangju National AI Data Center, installing malware on hypervisors and exposing customer VM content; no personal data leak confirmed; reported to KISA.</p><p><b>Subject:</b> NHN Cloud GPU-flaw breach</p><p>Source: <a href="https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/">cybersecuritynews.com</a>.</p>]]></description>
     </item>
     <item>
       <title>Group-IB reported that the India-nexus espionage group Patchwork ran multiple phishing campaigns targeting 123 organizations, mostly government…</title>
@@ -1958,14 +1965,6 @@
       <pubDate>Mon, 16 Nov 2026 12:00:00 -0800</pubDate>
       <enclosure url="https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/retail-supermarket-trolley-PimanKhrutmuang-adobe.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.computerweekly.com/visuals/ComputerWeekly/Hero Images/retail-supermarket-trolley-PimanKhrutmuang-adobe.jpg" alt=""/></p><p>Australian supermarket giant Coles Group told the Australian Securities Exchange on Monday, November 16, 2026 that it is investigating a cybersecurity incident. It is working with the Australian Cyber Security Centre and outside specialists to contain and secure its IT environment.</p><p>Status and conditions:</p><ul><li>Investigation so far has found no evidence that customer, team member, or supplier data was compromised or removed</li><li>Stores and online shopping continue to operate normally</li><li>Only a small number of Liquorland click-and-collect orders were disrupted</li><li>Coles has not said what kind of incident it is, when it was detected, or which systems are involved</li><li>Containment with ACSC and global specialists is ongoing; Coles has published a customer updates page</li></ul><p>Source: Computer Weekly, covering Coles' ASX statement of November 16, 2026 <a href="https://www.computerweekly.com/news/366654763/Coles-investigates-cyber-security-incident">https://www.computerweekly.com/news/366654763/Coles-investigates-cyber-security-incident</a></p><p>Source: <a href="https://www.computerweekly.com/news/366654763/Coles-investigates-cyber-security-incident">computerweekly.com</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Microsoft published a preliminary post-incident report (Nov 15–16, 2026) on last week's global Microsoft 365 outage</title>
-      <link>https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026</link>
-      <guid isPermaLink="false">microsoft-365-outage-root-cause-20261116</guid>
-      <pubDate>Mon, 16 Nov 2026 09:05:00 -0800</pubDate>
-      <enclosure url="https://image.theregister.com/254046.jpg?imageId=254046&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://image.theregister.com/254046.jpg?imageId=254046&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt=""/></p><p>Microsoft published a preliminary post-incident report (Nov 15–16, 2026) on last week's global Microsoft 365 outage. A latent defect in a July 2026 fix for networking gateway servers caused lock contention that made servers unresponsive under load. A Teams traffic shift plus reduced capacity triggered it, leaving more than 80% of gateway servers down at the peak. Microsoft says this was a technical issue, not cyber activity (preliminary report EX1550543/MO1550821).</p><p>Timeline: outage began Nov 12, 2026, 8:17 AM PT (16:17 UTC); service restored Nov 13, 2026, 8:10 AM PT (16:10 UTC), nearly 24 hours. Outlook and other Microsoft 365 / Exchange Online services were affected in 70+ countries.</p><p>Remediation: Microsoft rolled back the defective code path, added capacity and monitoring, and limited traffic redistribution. A final post-incident report is due Nov 20, 2026.</p><p>This is a material update to the previously posted Nov 12 outage item (dedup_subject_key microsoft-365-outage-20261112).</p><p>Sources: <a href="https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026">https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026</a> <a href="https://www.geekwire.com/2026/what-went-wrong-with-outlook-microsoft-blames-thundering-herds-and-a-bug-unnoticed-for-months/">https://www.geekwire.com/2026/what-went-wrong-with-outlook-microsoft-blames-thundering-herds-and-a-bug-unnoticed-for-months/</a></p><p>Note: X search was a standing gap (sign-in required, skipped).</p><p>Source: <a href="https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026">theregister.com</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
