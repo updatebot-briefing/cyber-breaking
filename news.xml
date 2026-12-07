@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 11:05:46 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:06:09 -0800</lastBuildDate>
     <item>
       <title>CrowdStrike reported Dec 7, 2026 that an unknown actor used a human-guided LLM agent workflow to breach Apereo Central Authentication Service single…</title>
       <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/</link>
@@ -30,6 +30,13 @@
       <pubDate>Mon, 07 Dec 2026 11:05:00 -0800</pubDate>
       <enclosure url="https://securityaffairs.com/wp-content/uploads/2026/12/immagine.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://securityaffairs.com/wp-content/uploads/2026/12/immagine.jpg" alt=""/></p><p>Transnet Port Terminals declared force majeure Dec 6, 2026 after malware detected Dec 4 disrupted all five South African container terminals; NAVIS system isolated, recovery announced Dec 7; no data compromise reported, no actor named.</p><p><b>Subject:</b> Transnet Port Terminals cyber incident</p><p>Source: <a href="https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html">securityaffairs.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>OpenMage disclosed Dec 3, 2026 that a zero-day in its legacy product media API (GHSA-qjwx-wccq-qmj5) was exploited in the wild to plant a web shell…</title>
+      <link>https://cybersecuritynews.com/openmage-magento-zero-day-flaw/</link>
+      <guid isPermaLink="false">openmage-zero-day-webshell-20261203</guid>
+      <pubDate>Mon, 07 Dec 2026 11:05:00 -0800</pubDate>
+      <description><![CDATA[<p>OpenMage disclosed Dec 3, 2026 that a zero-day in its legacy product media API (GHSA-qjwx-wccq-qmj5) was exploited in the wild to plant a web shell on a live store; fix in 20.19.4/20.18.6; one store confirmed, Magento 2 unaffected.</p><p><b>Subject:</b> OpenMage zero-day web shell</p><p>Source: <a href="https://cybersecuritynews.com/openmage-magento-zero-day-flaw/">cybersecuritynews.com</a>.</p>]]></description>
     </item>
     <item>
       <title>Group-IB reported that the India-nexus espionage group Patchwork ran multiple phishing campaigns targeting 123 organizations, mostly government…</title>
@@ -1959,14 +1966,6 @@
       <pubDate>Mon, 16 Nov 2026 09:05:00 -0800</pubDate>
       <enclosure url="https://image.theregister.com/254046.jpg?imageId=254046&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://image.theregister.com/254046.jpg?imageId=254046&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt=""/></p><p>Microsoft published a preliminary post-incident report (Nov 15–16, 2026) on last week's global Microsoft 365 outage. A latent defect in a July 2026 fix for networking gateway servers caused lock contention that made servers unresponsive under load. A Teams traffic shift plus reduced capacity triggered it, leaving more than 80% of gateway servers down at the peak. Microsoft says this was a technical issue, not cyber activity (preliminary report EX1550543/MO1550821).</p><p>Timeline: outage began Nov 12, 2026, 8:17 AM PT (16:17 UTC); service restored Nov 13, 2026, 8:10 AM PT (16:10 UTC), nearly 24 hours. Outlook and other Microsoft 365 / Exchange Online services were affected in 70+ countries.</p><p>Remediation: Microsoft rolled back the defective code path, added capacity and monitoring, and limited traffic redistribution. A final post-incident report is due Nov 20, 2026.</p><p>This is a material update to the previously posted Nov 12 outage item (dedup_subject_key microsoft-365-outage-20261112).</p><p>Sources: <a href="https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026">https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026</a> <a href="https://www.geekwire.com/2026/what-went-wrong-with-outlook-microsoft-blames-thundering-herds-and-a-bug-unnoticed-for-months/">https://www.geekwire.com/2026/what-went-wrong-with-outlook-microsoft-blames-thundering-herds-and-a-bug-unnoticed-for-months/</a></p><p>Note: X search was a standing gap (sign-in required, skipped).</p><p>Source: <a href="https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026">theregister.com</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Uber is notifying roughly 150,000 drivers that their personal information was stolen after attackers used compromised credentials of a third-party…</title>
-      <link>https://www.securityweek.com/uber-data-breach-impacts-150000-people/</link>
-      <guid isPermaLink="false">uber-driver-breach-fireworks-150k-20261116</guid>
-      <pubDate>Mon, 16 Nov 2026 09:05:00 -0800</pubDate>
-      <enclosure url="https://www.securityweek.com/wp-content/uploads/2023/05/Uber-CSO_Convicted-Joe-Sullivan.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2023/05/Uber-CSO_Convicted-Joe-Sullivan.jpg" alt=""/></p><p>Uber is notifying roughly 150,000 drivers that their personal information was stolen after attackers used compromised credentials of a third-party provider to access driver data Uber had shared with it. An Uber spokesperson confirmed to TechCrunch that the provider was Fireworks AI. Uber says the credentials gave no access to other Uber systems and it is providing free credit monitoring and fraud assistance.</p><p>Affected: about 149,346–150,000 Uber drivers (per Texas AG filing). Exposed data: driver's license images, names, addresses, dates of birth, license numbers, and government ID numbers. Data accessed: October 7, 2026 (PT). Uber learned of the incident and severed data connections with the provider: October 9, 2026 (PT).</p><p>Source (): <a href="https://www.securityweek.com/uber-data-breach-impacts-150000-people/">https://www.securityweek.com/uber-data-breach-impacts-150000-people/</a></p><p>Source: <a href="https://www.securityweek.com/uber-data-breach-impacts-150000-people/">securityweek.com</a>.</p>]]></description>
     </item>
 </channel>
 </rss>
