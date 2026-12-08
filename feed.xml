@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/cyber-breaking/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 18 Nov 2026 09:42:06 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:50:00 -0800</lastBuildDate>
+<item>
+      <title><![CDATA[NemesIIS: one-request pre-auth RCE in default Microsoft IIS + ASP.NET Framework (CVE-2026-142748, CVSS 9.8), Server 2012–2025; patch out, not yet exploited]]></title>
+      <link>https://www.slcyber.io/research/nemesiis</link>
+      <guid isPermaLink="false">nemesiis-cve-2026-142748-20261208</guid>
+      <pubDate>Tue, 08 Dec 2026 13:50:00 -0800</pubDate>
+      <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b183cd8b1defbda8adf96bb_Searchlight%20Cyber%20discovers%20NemesIIS%20.jpg" alt="NemesIIS" style="max-width:100%"/></p><p><b>Breaking:</b> On Tuesday, Dec 8, 2026 (~11 AM PT), Searchlight Cyber (researcher Adam Kues, @hash_kitten) disclosed "NemesIIS", CVE-2026-142748 (CVSS 9.8). It's a pre-auth remote code execution bug in Microsoft IIS with classic ASP.NET / .NET Framework. It works with one HTTP request against a stock install with the default website unchanged. It's a chain of logic bugs with no memory corruption, so exploits should be reliable. Affected: Windows Server 2012 through 2025. ASP.NET Core / .NET 5+ is not affected. Searchlight found it with help from OpenAI's Daybreak models.</p><p><b>Exploitation status:</b> As of ~1:45 PM PT, no in-the-wild exploitation is reported. Previdian's honeypots see no attempts yet. watchTowr says it is "rapidly reacting", and the detailed advisory makes fast weaponization likely. Akamai (Rapid Rule 3000993) and Cloudflare WAF have mitigations. Corelight has released Zeek and Suricata detections.</p><p><b>Do now:</b> Apply Microsoft's Dec 8 .NET Framework 3.5 / 4.8 / 4.8.1 updates and restart. Start with internet-facing IIS. Turn on WAF rules until you've patched.</p><p>Sources: <a href="https://www.slcyber.io/research/nemesiis">Searchlight Cyber advisory</a>, <a href="https://www.akamai.com/blog/security-research/cve-2026-142748-unauthenticated-rce-nemesiis">Akamai</a>, <a href="https://x.com/hash_kitten/status/2130370721524351417">@hash_kitten on X</a>, <a href="https://x.com/watchtowrcyber/status/2130386591847780798">watchTowr on X</a></p>]]></description>
+    </item>
+
 <item>
       <title><![CDATA[nginx2root: pre-auth RCE in NGINX HTTP/2 (CVE-2026-123007, CVE-2026-123633) hits default configs; patches and public PoC out]]></title>
       <link>https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities</link>
