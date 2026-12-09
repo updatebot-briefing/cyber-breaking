@@ -7,7 +7,17 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/cyber-breaking/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 08:37:50 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:08:34 -0800</lastBuildDate>
+<item>
+      <title><![CDATA[NemesIIS update: CISA adds CVE-2026-142748 to KEV with a Dec 12 deadline and forensic triage required]]></title>
+      <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
+      <guid isPermaLink="false">nemesiis-cve-2026-142748-kev-20261209</guid>
+      <pubDate>Wed, 09 Dec 2026 10:08:34 -0800</pubDate>
+      <description><![CDATA[<p><b>Breaking update:</b> CISA added NemesIIS (CVE-2026-142748, Microsoft .NET Framework code injection in the ASP.NET dynamic compilation pipeline) to its Known Exploited Vulnerabilities catalog on Wednesday, Dec 9, 2026 (catalog 2026.12.09, released about 9:20 AM PT). Federal agencies must fix it by Saturday, Dec 12, and forensic triage is required under BOD 26-04. Ransomware use is listed as unknown.</p>
+<p>The listing follows confirmed mass exploitation reported earlier today: Huntress saw about 400 IIS servers across about 200 organizations hit, Rapid7 saw machine-key theft and Cobalt Strike, and the UK NCSC issued an active-exploitation alert.</p>
+<p><b>Do now:</b> Install Microsoft's Dec 8 .NET Framework security update on IIS servers running classic ASP.NET, internet-facing first, and restart. Rotate ASP.NET machine keys where exposure can't be ruled out, and hunt for compromise.</p>
+<p>Sources: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a>, <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748">Microsoft advisory</a>, <a href="https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/">SecurityWeek</a></p>]]></description>
+    </item>
 <item>
       <title><![CDATA[NemesIIS update: CVE-2026-142748 now exploited in the wild at scale, including machine-key theft and Cobalt Strike]]></title>
       <link>https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</link>
