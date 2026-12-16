@@ -7,7 +7,14 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <atom:link href="https://updatebot-briefing.github.io/cyber-breaking/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 10:08:34 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:41:51 -0800</lastBuildDate>
+<item>
+      <title><![CDATA[Cisco ASA/FTD VPN zero-day: unauthenticated root RCE (CVE-2026-131524, CVSS 10) exploited in the wild since November; patch out, no workaround]]></title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV</link>
+      <guid isPermaLink="false">cisco-asa-ftd-cve-2026-131524-itw-20261216</guid>
+      <pubDate>Wed, 16 Dec 2026 09:41:51 -0800</pubDate>
+      <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2023/04/Cisco_router_hack-e1793267161770.jpg" alt="Cisco firewall zero-day" style="max-width:100%"/></p><p><b>Breaking:</b> On Wednesday, Dec 16, 2026 at 8:00 AM PT, Cisco published a Critical advisory for CVE-2026-131524 (CVSS 10.0, CWE-122 heap overflow). It is in the VPN web server of Cisco Secure Firewall ASA and FTD software. An unauthenticated remote attacker who sends crafted HTTP requests can crash the device or run code as root, which means full takeover of the firewall. Vulnerable configs are SSL VPN (webvpn) and IKEv2 remote-access VPN with client services, the standard remote-access VPN setup on internet-facing edge firewalls.</p><p><b>Exploitation status:</b> Cisco PSIRT says it learned of active exploitation in November 2026, so this was exploited as a zero-day before the fix. The bug came to light through a TAC support case. There are no workarounds. This is the third exploited ASA/FTD VPN flaw since August, and the first that gives code execution (the earlier ones only forced a reload).</p><p><b>Do now:</b> Use the Cisco Software Checker and upgrade ASA/FTD to a fixed release right away. Treat any internet-facing remote-access VPN headend as possibly compromised: review logs and look for unexpected reloads, crashes, and config changes since November.</p><p>Sources: <a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV">Cisco advisory cisco-sa-asaftd-vpn-rce-r4rHZ4QV</a>, <a href="https://x.com/cvedotnew">CVE.new on X</a>, <a href="https://x.com/EnclaveRadar">EnclaveRadar on X</a></p>]]></description>
+    </item>
 <item>
       <title><![CDATA[NemesIIS update: CISA adds CVE-2026-142748 to KEV with a Dec 12 deadline and forensic triage required]]></title>
       <link>https://nvd.nist.gov/vuln/detail/CVE-2026-142748</link>
