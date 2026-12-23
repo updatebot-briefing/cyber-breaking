@@ -7,7 +7,43 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 15:17:20 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:07:50 -0800</lastBuildDate>
+        <item>
+      <title>Sompo Japan Insurance warns third-party survey breach exposed up to 27.57 million customer records</title>
+      <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
+      <guid isPermaLink="false">sompo-japan-scala-breach-20261222170750</guid>
+      <pubDate>Tue, 22 Dec 2026 14:32:06 -0800</pubDate>
+      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg" alt=""/></p><p>Sompo Japan Insurance disclosed that unauthorized access to servers hosting its &ldquo;i-entry&rdquo; survey system, operated by third-party provider Scala Communications, may have exposed up to 27.57 million customer data records. The breach occurred Dec 4, 2026 and is separate from the Oct 7 Scala incident involving Sompo&rsquo;s &ldquo;i-ask&rdquo; inquiry system.</p><p>Affected records include names, contact details, dates of birth, policy numbers, and 960,000 free-text survey responses that may contain health information. Sompo said bank account numbers, credit cards, and Japanese national ID numbers were not exposed, its internal systems were not compromised, and no misuse or public leak has been observed so far. Read more at <a href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/">BleepingComputer</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Google patches zero-click RCS RCE exploit chain in Google Messages</title>
+      <link>https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages</link>
+      <guid isPermaLink="false">google-messages-zero-click-rce-20261222170750</guid>
+      <pubDate>Tue, 22 Dec 2026 14:10:44 -0800</pubDate>
+      <description><![CDATA[<p>Researcher Gabriele Digregorio of Tower of Hanoi detailed a zero-click remote code execution chain in Google Messages using crafted RCS attachments to trigger path traversal, execute attacker code inside an embedded TinyScheme interpreter, and chain a heap out-of-bounds write for native code execution. Google patched the chain, removed TinyScheme from the app, and awarded a $5,000 bounty.</p><p>No active exploitation in the wild has been reported, and the researcher is keeping the proof-of-concept exploit private for now with plans to release it in the coming weeks. See the report on <a href="https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages">Dark Reading</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>CISA adds exploited Apple iOS/iPadOS MobileBackup flaw (CVE-2026-145459) to KEV</title>
+      <link>https://support.apple.com/en-us/150281</link>
+      <guid isPermaLink="false">apple-ios-cve-2026-145459-kev-20261222170750</guid>
+      <pubDate>Tue, 22 Dec 2026 17:07:50 -0800</pubDate>
+      <description><![CDATA[<p>CISA added Apple iOS and iPadOS vulnerability CVE-2026-145459 to its Known Exploited Vulnerabilities catalog on Dec 22, 2026, setting a Dec 25, 2026 federal remediation deadline with forensic triage required. The MobileBackup SQLite database flaw (CWE-89) allows arbitrary code execution when processing a maliciously crafted SQLite database during backup.</p><p>Apple fixed the flaw in iOS 27.3.1 and iPadOS 27.3.1 by restricting the folders where SQLite databases are processed during backup, noting reports of targeted exploitation against specific individuals. Review <a href="https://support.apple.com/en-us/150281">Apple&rsquo;s security advisory</a> and the <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145459">NVD record</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>CISA adds ServiceNow AI Platform sandbox escape (CVE-2026-138442) to KEV</title>
+      <link>https://support.servicenow.com/kb?id=kb_article_view&amp;sysparm_article=KB3241765</link>
+      <guid isPermaLink="false">servicenow-cve-2026-138442-kev-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 17:07:50 -0800</pubDate>
+      <description><![CDATA[<p>Following its initial Dec 17 disclosure, CISA added ServiceNow AI Platform flaw CVE-2026-138442 to its Known Exploited Vulnerabilities catalog on Dec 22, 2026, with a Dec 25, 2026 remediation deadline and forensic triage required. The unsafe reflection vulnerability (CWE-470) lets an unauthenticated remote attacker bypass script sandbox restrictions and execute arbitrary code.</p><p>Affected organizations should apply ServiceNow&rsquo;s mitigations and review internet exposure under BOD 26-04 guidance. Details are in <a href="https://support.servicenow.com/kb?id=kb_article_view&amp;sysparm_article=KB3241765">ServiceNow KB3241765</a> and the <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138442">NVD entry</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Yazio breach exposed data for roughly 26.5 million users worldwide</title>
+      <link>https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/</link>
+      <guid isPermaLink="false">yazio-breach-26m-20261222170750</guid>
+      <pubDate>Tue, 22 Dec 2026 08:33:51 -0800</pubDate>
+      <description><![CDATA[<p>Nutrition and fasting app maker Yazio notified users and US regulators after attackers used compromised technical credentials to breach an internal data analytics environment on Nov 15&ndash;16, 2026. The Thuringian State Commissioner for Data Protection and Freedom of Information (TLfDI) reportedly said the incident impacts roughly 26.5 million users worldwide.</p><p>Potentially exposed fields include names, email addresses, dates of birth, nutrition and fitness profiles, subscription and invoice details, and some postal codes and connected Polar data; passwords, full card numbers, and bank accounts were not affected. Read more at <a href="https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/">SecurityWeek</a>.</p>]]></description>
+    </item>
     <item>
       <title>Dicker Data confirmed Dec 22, 2026 PT that attackers breached its Microsoft Cloud Solution Provider management environments Dec 19-20, 2026…</title>
       <link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link>
