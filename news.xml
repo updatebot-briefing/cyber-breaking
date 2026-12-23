@@ -7,7 +7,55 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 11:05:26 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:12:00 -0800</lastBuildDate>
+    <item>
+      <title>US extradites suspected Myanmar scam compound leader Su Yuanmiao from Japan</title>
+      <link>https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us</link>
+      <guid isPermaLink="false">su-yuanmiao-extradition-20261223072000</guid>
+      <pubDate>Wed, 23 Dec 2026 07:20:00 -0800</pubDate>
+      <description><![CDATA[<p><img src="https://cms.therecord.media/uploads/Su_Yuanmiao_dec_2026_a2447a0761.jpg" alt=""/></p><p>On Dec 21, 2026, the U.S. extradited Chinese national Su Yuanmiao, 37, from Japan — the first time a suspected leader of the Southeast Asian scam compound industry has been brought to the U.S. to face charges. He appeared in a Washington, D.C., federal court on Dec 22 following his October arrest in Tokyo by Japan's National Police Agency. Su is accused of overseeing cryptocurrency investment scams from the Shunda Park compound in Min Let Pan, Myanmar; investigators interviewed 18 workers who fled and reviewed nearly 2,000 mobile devices and 68 computers seized after the compound was captured in late November 2025.</p><p>Source: <a href="https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us">The Record</a>.</p>]]></description>
+      <enclosure url="https://cms.therecord.media/uploads/Su_Yuanmiao_dec_2026_a2447a0761.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Eclypsium InfraTrust report warns of AI-agent exploitation of network appliance flaws</title>
+      <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
+      <guid isPermaLink="false">eclypsium-infratrust-ai-network-flaws-20261223070010</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:10 -0800</pubDate>
+      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg" alt=""/></p><p>Eclypsium's December InfraTrust report warns of active attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks alongside growing use of AI agents to discover and exploit vulnerabilities with minimal human intervention. Between Nov 20 and Dec 15, the report tracked 141 advisories across 18 infrastructure vendors covering 4,499 distinct vulnerabilities, including 49 rated critical and 92 addressing remote unauthenticated flaws. Of the 22 flaws added to CISA's KEV catalog on Dec 16, 15 had previously been identified by CSIRT Italia as targeted in AI-agent campaigns.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/">BleepingComputer</a>.</p>]]></description>
+      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Cegid takes banking connection platforms offline after cyberattack</title>
+      <link>https://www.tokenpost.com/news/technology/81368</link>
+      <guid isPermaLink="false">cegid-banking-platforms-cyberattack-20261223063300</guid>
+      <pubDate>Wed, 23 Dec 2026 06:33:00 -0800</pubDate>
+      <description><![CDATA[<p><img src="https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/ea6d5fba560f5f6f286a8ec5f987474dbd796354f6c89e2e224bffc1d52b3bc5.webp" alt=""/></p><p>French accounting and payroll software provider Cegid took its CRB and CSB banking connection platforms offline as a precaution on Dec 22, 2026 following a cyberattack, disrupting statement synchronization and certain payment services at Qonto and Thémis Banque. Cegid said the banks' core systems were not directly affected. An external investigation is underway, and the company said it had not observed data exfiltration from its systems so far.</p><p>Source: <a href="https://www.tokenpost.com/news/technology/81368">TokenPost</a>.</p>]]></description>
+      <enclosure url="https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/ea6d5fba560f5f6f286a8ec5f987474dbd796354f6c89e2e224bffc1d52b3bc5.webp" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>548 Linux kernel CVEs assigned in one day, led by 14-year-old TUN driver flaw (CVE-2026-146388)</title>
+      <link>https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</link>
+      <guid isPermaLink="false">linux-kernel-548-cves-tun-20261223041648</guid>
+      <pubDate>Wed, 23 Dec 2026 04:16:48 -0800</pubDate>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg" alt=""/></p><p>The Linux kernel project issued 548 distinct CVE identifiers in a single day on Dec 22, 2026 — 71% more than in the previous two weeks combined — reflecting its policy of assigning CVEs after fixes land in stable branches. Highlighted among them is CVE-2026-146388, a 14-year-old TUN network driver flaw allowing unprivileged local users with namespace and virtual device permissions to read kernel memory. Stable upstream kernels released late last week include the fix, though Debian's security kernels did not yet carry it; no exploitation has been reported.</p><p>Source: <a href="https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html">The Hacker News</a>.</p>]]></description>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>DarkSword and Coruna iOS exploit chains deployed on nine news sites, including Khaleej Times</title>
+      <link>https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</link>
+      <guid isPermaLink="false">darksword-coruna-news-sites-20261223034117</guid>
+      <pubDate>Wed, 23 Dec 2026 03:41:17 -0800</pubDate>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg" alt=""/></p><p>Researchers at iVerify reported that nine news sites across the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia — including Khaleej Times — served the Coruna and DarkSword iOS exploit chains via injected CDN JavaScript iframes between late November and Dec 12, 2026. The payloads targeted iPhones running iOS 18.7.2 or earlier (iOS 26+ devices were unaffected) to steal messages, keychain passwords, and cryptocurrency wallets, also hitting sabis.net. Although the injections were removed by Dec 12, the exploit kit server remained online as of Dec 22.</p><p>Source: <a href="https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html">The Hacker News</a>.</p>]]></description>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Paribu cryptocurrency exchange loses $13.6M in hot wallet breach; $9.9M unmoved</title>
+      <link>https://bitquery.io/investigations/paribu-hack</link>
+      <guid isPermaLink="false">paribu-hot-wallet-hack-20261222160000</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 -0800</pubDate>
+      <description><![CDATA[<p><img src="https://bitquery.io/investigations/paribu-hack/cover.png" alt=""/></p><p>Turkish cryptocurrency exchange Paribu suffered an estimated $13.6 million hot wallet breach on Dec 22, 2026, according to Bitquery's on-chain investigation and Paribu disclosures. After spending 66 minutes sending gas funds to 41 new wallets, the attacker executed 16 of 18 visible thefts across four blockchains in 96 seconds. As of Bitquery's analysis, roughly $9.9 million (73% of the stolen funds) remained unmoved in 17 wallets.</p><p>Source: <a href="https://bitquery.io/investigations/paribu-hack">Bitquery</a>.</p>]]></description>
+      <enclosure url="https://bitquery.io/investigations/paribu-hack/cover.png" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>CISA adds Quantum CatDV Server flaws (CVE-2026-156441, CVE-2026-156442) to KEV</title>
       <link>https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
