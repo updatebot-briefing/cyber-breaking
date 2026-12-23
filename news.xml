@@ -7,7 +7,45 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 18:13:05 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:07:44 -0800</lastBuildDate>
+    <item>
+      <title>Attackers breach Yodeck cloud signage platform, push cryptominer to player screens</title>
+      <link>https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/</link>
+      <guid isPermaLink="false">yodeck-cloud-breach-cryptominer-20261222054811</guid>
+      <pubDate>Tue, 22 Dec 2026 05:48:11 -0800</pubDate>
+      <enclosure url="https://img.helpnetsecurity.com/wp-content/uploads/2026/06/05092050/data_breach-2.webp" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://img.helpnetsecurity.com/wp-content/uploads/2026/06/05092050/data_breach-2.webp" alt=""/></p><p>Digital signage provider Yodeck disclosed that unauthorized attackers breached its cloud infrastructure on Dec 19, 2026, accessed account contact details (names, emails, phone numbers, billing/shipping addresses, and device locations, excluding payment details), and pushed malicious code to customer Player devices.</p><p>According to a customer-posted Yodeck support reply cited by Help Net Security, the injected code ran inside the player browser to mine cryptocurrency and made outbound connections to external servers, causing blank screens and high CPU usage, with no observed local network scanning so far. Read the <a href="https://www.yodeck.com/security-incident-december-2026/">Yodeck security incident report</a> and <a href="https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/">Help Net Security coverage</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>AdvancedMD takes cloud healthcare platform offline after cyberattack affecting 65,000+ US practitioners</title>
+      <link>https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</link>
+      <guid isPermaLink="false">advancedmd-healthcare-outage-20261222041855</guid>
+      <pubDate>Tue, 22 Dec 2026 04:18:55 -0800</pubDate>
+      <enclosure url="https://www.securityweek.com/wp-content/uploads/2024/05/healthcare-medical-data-breach-.jpeg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2024/05/healthcare-medical-data-breach-.jpeg" alt=""/></p><p>Healthcare software vendor AdvancedMD shut down its cloud platform on Dec 17, 2026 after discovering unauthorized system activity, disrupting medical records, scheduling, e-prescribing, telehealth, and billing for more than 65,000 US practitioners across 14,000+ practices and 900+ billing firms.</p><p>The company said the outage was a proactive security measure and that it does not currently believe customer or patient PHI was involved, though users must reset passwords before regaining access and e-prescribing and third-party integrations remain offline in early recovery. See <a href="https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/">SecurityWeek&rsquo;s report</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Click (ClickDimensions) takes platform offline after attackers abuse app secrets across 18 tenants</title>
+      <link>https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</link>
+      <guid isPermaLink="false">clickdimensions-app-secret-abuse-20261221182628</guid>
+      <pubDate>Mon, 21 Dec 2026 18:26:28 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg" alt=""/></p><p>Marketing automation vendor Click (formerly ClickDimensions) took its platform offline as a precaution after Huntress observed attackers abusing customer application secrets across 18 monitored Microsoft 365 and Google Workspace tenants.</p><p>Click instructed online customers to remove the Microsoft Entra ID client secret for its app registration without entering a replacement until further notice, and urged on-premises customers to change the associated service account password. Read <a href="https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html">The Hacker News coverage</a> and the <a href="https://status.clickdimensions.com/incidents/ssjkfrq1f1h4">ClickDimensions status incident</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Crédit Mutuel Arkéa cyber heist preliminary loss estimate jumps to €220 million ($235 million)</title>
+      <link>https://cybernews.com/news/credit-mutuel-arkea-hack-preliminary-loss-estimate/</link>
+      <guid isPermaLink="false">credit-mutuel-arkea-heist-220m-20261221120000</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 -0800</pubDate>
+      <description><![CDATA[<p>French prosecutors confirmed a preliminary estimate of &euro;220 million ($235 million) in losses from the cyberattack on French bank Cr&eacute;dit Mutuel Ark&eacute;a&mdash;more than double the &euro;100 million ($107 million) figure the bank disclosed the previous month&mdash;while emphasizing the total is not final.</p><p>According to Les Echos and Reuters, funds reportedly moved through European bank accounts before conversion into cryptocurrency, nine people have been placed under formal investigation, five are in pre-trial detention, and attackers allegedly exploited a flaw at an IT provider. See <a href="https://cybernews.com/news/credit-mutuel-arkea-hack-preliminary-loss-estimate/">Cybernews&rsquo;s summary of the Reuters report</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Kansas governor declares state of disaster emergency after AI-driven cyberattack hits unemployment system</title>
+      <link>https://www.governor.ks.gov/Home/Components/News/News/1192/56</link>
+      <guid isPermaLink="false">kansas-kdol-ai-cyberattack-emergency-20261221090300</guid>
+      <pubDate>Mon, 21 Dec 2026 09:03:00 -0800</pubDate>
+      <description><![CDATA[<p>Kansas Governor Laura Kelly proclaimed a state of disaster emergency and signed Executive Order 26-08 on Dec 21, 2026 in response to an AI-driven cyberattack on the Kansas Department of Labor (KDOL) unemployment insurance system maintained by a third-party vendor, waiving the two-week claim filing limit while public access remains offline.</p><p>KDOL said it detected suspicious activity Dec 7, disabled public access Dec 8, and confirmed an AI agent accessed personal data that may include names, dates of birth, contact info, and Social Security numbers, noting it was targeted alongside over 30 other US states. Read the <a href="https://www.governor.ks.gov/Home/Components/News/News/1192/56">Kansas Office of the Governor announcement</a>.</p>]]></description>
+    </item>
     <item>
       <title>Adobe patches two critical CVSS 9.9 RCE flaws in Experience Manager Forms (APSB26-240)</title>
       <link>https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-119016/</link>
