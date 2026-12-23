@@ -7,7 +7,29 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 10:04:49 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:05:26 -0800</lastBuildDate>
+    <item>
+      <title>CISA adds Quantum CatDV Server flaws (CVE-2026-156441, CVE-2026-156442) to KEV</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">cisa-kev-quantum-catdv-20261223094801</guid>
+      <pubDate>Wed, 23 Dec 2026 09:48:01 -0800</pubDate>
+      <description><![CDATA[<p>CISA updated its KEV catalog to version 2026.12.23 (1,867 entries) on Dec 23, 2026 PT, adding two actively exploited vulnerabilities in Quantum CatDV Server (formerly Square Box CatDV), a media asset management platform. <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156441">CVE-2026-156441</a> (CVSS 3.1 9.1 Critical) allows remote unauthenticated attackers to create administrator accounts, while <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156442">CVE-2026-156442</a> (CVSS 3.1 7.7 High) enables authenticated SQL injection.</p><p>Both flaws were exploited in the wild in December 2026 and are fixed in CatDV Server 10.8.1 via <a href="https://www.quantum.com/en/service-support/downloads-and-firmware/catdv">Quantum downloads</a>. Federal agencies must patch by Dec 26, 2026 under BOD 26-04 with forensic triage required; see the <a href="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA alert</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>CISA adds Six Apart Movable Type flaws (CVE-2026-125615, CVE-2026-144980) to KEV</title>
+      <link>https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html</link>
+      <guid isPermaLink="false">cisa-kev-movable-type-20261223094801</guid>
+      <pubDate>Wed, 23 Dec 2026 09:48:01 -0800</pubDate>
+      <enclosure url="https://www.sixapart.jp/share/images/ogimage-mt-news.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://www.sixapart.jp/share/images/ogimage-mt-news.png" alt=""/></p><p>Alongside CatDV, CISA's Dec 23, 2026 PT KEV update (catalogVersion 2026.12.23, 1,867 entries) added two Six Apart Movable Type vulnerabilities. <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125615">CVE-2026-125615</a> (CVSS 4.0 9.3 Critical) is an unauthenticated OS command injection flaw in mt-wizard.cgi affecting Movable Type and PowerCMS, patched Dec 1 in <a href="https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html">9.3.2, 9.0.12, and 8.8.8</a>, with forensic triage required.</p><p><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144980">CVE-2026-144980</a> (CVSS 4.0 8.7 High) is an unauthenticated Data API observable discrepancy allowing sensitive information disclosure, fixed Dec 22 in <a href="https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html">9.3.3, 9.0.13, 8.8.9, and 8.3.38</a>. Both carry a Dec 26, 2026 federal remediation deadline under BOD 26-04 per the <a href="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA alert</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>SyncPress campaign targets WordPress admins, visitors, and shoppers</title>
+      <link>https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza</link>
+      <guid isPermaLink="false">syncpress-wordpress-campaign-20261223090531</guid>
+      <pubDate>Wed, 23 Dec 2026 09:05:31 -0800</pubDate>
+      <description><![CDATA[<p>Netskope Threat Labs detailed the multi-stage "SyncPress" campaign targeting WordPress sites, named after malicious wordpress-api-sync and wp-sync-api plugins deployed on compromised sites. Attackers initially lure site administrators with fake WordPress advisories citing a non-existent CVE-2025-54552, using an attached LNK file to fetch a MetaStealer-class loader that steals credentials and access tokens.</p><p>Once inside a WordPress site, the operators install plugins to monetize both visitors and shoppers, including fake Cloudflare CAPTCHA ClickFix prompts and e-commerce payment skimming. Read the full report on <a href="https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza">Dark Reading</a>.</p>]]></description>
+    </item>
     <item>
       <title>QuickFetch supply chain attacks compromise DigiCert checkout and Barnes &amp; Noble sites</title>
       <link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
