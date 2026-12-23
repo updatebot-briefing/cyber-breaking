@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 17:15:59 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:13:05 -0800</lastBuildDate>
+    <item>
+      <title>Adobe patches two critical CVSS 9.9 RCE flaws in Experience Manager Forms (APSB26-240)</title>
+      <link>https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-119016/</link>
+      <guid isPermaLink="false">adobe-aem-forms-apsb26-240-20261222181000</guid>
+      <pubDate>Tue, 22 Dec 2026 18:10:00 -0800</pubDate>
+      <enclosure url="https://brandefense.io/wp-content/uploads/2026/12/pcpub-cover-55022-1024x683.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://brandefense.io/wp-content/uploads/2026/12/pcpub-cover-55022-1024x683.webp" alt=""/></p><p>Adobe published security bulletin APSB26-240 on Dec 22, 2026 PT addressing two critical CVSS 3.1 9.9 vulnerabilities in Adobe Experience Manager (AEM) 6.5 LTS Forms OSGi, AEM 6.5 Forms OSGi, and AEM Forms Cloud Service. Both flaws—CVE-2026-119016 (deserialization of untrusted data, CWE-502) and CVE-2026-121278 (path traversal, CWE-22)—can lead to arbitrary code execution over the network by a low-privileged attacker without user interaction.</p><p>No confirmed in-the-wild exploitation is reported; defenders should inventory reachable AEM Forms OSGi deployments and apply Adobe&rsquo;s fixes. See the <a href="https://helpx.adobe.com/security/products/experience-manager/apsb26-240.html">Adobe APSB26-240 bulletin</a>, <a href="https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-119016/">CVE-2026-119016 analysis</a>, and <a href="https://www.secure.com/cve/cve-2026-121278">CVE-2026-121278 record</a>.</p>]]></description>
+    </item>
     <item>
       <title>CISA adds exploited Apple iOS/iPadOS MobileBackup flaw (CVE-2026-145459) to KEV</title>
       <link>https://support.apple.com/en-us/150281</link>
@@ -61,7 +69,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1700-nu-rw-lo-l85-e365/ms365-deamon.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1700-nu-rw-lo-l85-e365/ms365-deamon.jpg" alt=""/></p><p>ZeroBEC disclosed Dec 22, 2026 PT a previously unreported adversary-in-the-middle phishing kit, Demon Cookies, used to take over Microsoft 365 accounts despite MFA, first seen in a Dec 11, 2026 Adobe Sign-lure campaign. Victims pass a fake locally-generated verification code then sign in on a lookalike Microsoft 365 page; ZeroBEC found two near-simultaneous sign-ins for one compromised account and admin panels in seven countries.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> New AitM phishing kit with confirmed account compromise below breaking bar; disclosed Dec 22 PT, discovered this run, not previously deduped</p><p><b>Affected:</b> Microsoft 365 users targeted by Adobe Sign lures; at least one account compromised</p><p><b>Exploitation evidence:</b> ZeroBEC primary research via The Hacker News Dec 22, 2026; campaign Dec 11, second sign-in from France IP hosting v3.5.9 panel, six more panels identified</p><p><b>Patch remediation:</b> Require phishing-resistant MFA for admins, hunt Entra sign-ins from panel infrastructure and fake Adobe Sign lures since Dec 11, revoke sessions for clickers</p><p><b>Primary url:</b> https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</p><p><b>Dedup subject key:</b> demon-cookies-aitm-phishing-kit-20261222</p><p>Source: <a href="https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html">thehackernews.com</a>.</p>]]></description>
     </item>
-        <item>
+    <item>
       <title>Sompo Japan Insurance warns third-party survey breach exposed up to 27.57 million customer records</title>
       <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
       <guid isPermaLink="false">sompo-japan-scala-breach-20261222170750</guid>
@@ -112,6 +120,54 @@
       <guid isPermaLink="false">yazio-breach-26m-20261222170750</guid>
       <pubDate>Tue, 22 Dec 2026 08:33:51 -0800</pubDate>
       <description><![CDATA[<p>Nutrition and fasting app maker Yazio notified users and US regulators after attackers used compromised technical credentials to breach an internal data analytics environment on Nov 15&ndash;16, 2026. The Thuringian State Commissioner for Data Protection and Freedom of Information (TLfDI) reportedly said the incident impacts roughly 26.5 million users worldwide.</p><p>Potentially exposed fields include names, email addresses, dates of birth, nutrition and fitness profiles, subscription and invoice details, and some postal codes and connected Polar data; passwords, full card numbers, and bank accounts were not affected. Read more at <a href="https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/">SecurityWeek</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Vercel removes 9,100 malicious AI agent skills stealing Windows credentials</title>
+      <link>https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/</link>
+      <guid isPermaLink="false">vercel-skills-9100-malicious-20261222083208</guid>
+      <pubDate>Tue, 22 Dec 2026 08:32:08 -0800</pubDate>
+      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg" alt=""/></p><p>Threat actors flooded the Hot and Trending rankings of Vercel&rsquo;s skills.sh AI agent skills directory with roughly 9,100 malicious packages impersonating legitimate skills. The spoofed skills delivered Windows malware designed to steal browser data, cryptocurrency wallets, and Steam and Roblox sessions.</p><p>Vercel removed the malicious listings from the platform. Read the full report at <a href="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/">BleepingComputer</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Ivanti halts cloud ITSM environments after AI-assisted Storm-3429 attack</title>
+      <link>https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/</link>
+      <guid isPermaLink="false">ivanti-itsm-cloud-storm-3429-20261222074605</guid>
+      <pubDate>Tue, 22 Dec 2026 07:46:05 -0800</pubDate>
+      <enclosure url="https://cyberscoop.com/wp-content/uploads/sites/3/2025/04/WAWPWY.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://cyberscoop.com/wp-content/uploads/sites/3/2025/04/WAWPWY.jpg" alt=""/></p><p>Ivanti suspended all cloud IT Service Management (ITSM) environments after an automated, ARTEX-powered campaign abused legitimate platform functions rather than a known vulnerability, exposing shared credentials tracked by Microsoft as Storm-3429. Microsoft reported unauthorized use of Entra ID service principals and application credentials since Dec 19, 2026 to access Microsoft Graph, search mailboxes, and establish persistence.</p><p>Ivanti stopped VPN, BIDS, and Anonymous User services as a containment step and has not set a restore date. Details at <a href="https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/">CyberScoop</a> and <a href="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html">The Hacker News</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>USPS confirms cyberattack after 'The Cabal' claims customer and employee data theft</title>
+      <link>https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</link>
+      <guid isPermaLink="false">usps-the-cabal-cyberattack-20261222073647</guid>
+      <pubDate>Tue, 22 Dec 2026 07:36:47 -0800</pubDate>
+      <enclosure url="https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg" alt=""/></p><p>The U.S. Postal Service confirmed a cybersecurity incident after extortion group &ldquo;The Cabal&rdquo; claimed to have stolen customer, employee, and financial databases from the agency. USPS said the incident has been contained, remediation measures are in place, and investigators found no indication of a widespread enterprise attack.</p><p>Postal systems remain available and operational through the holiday season. Coverage from <a href="https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/">BleepingComputer</a> and <a href="https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/">CyberScoop</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Attackers hijack PyMilvus release pipeline to push malicious v3.0.6 package</title>
+      <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+      <guid isPermaLink="false">pymilvus-306-supply-chain-20261222065338</guid>
+      <pubDate>Tue, 22 Dec 2026 06:53:38 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg" alt=""/></p><p>Attackers compromised the release pipeline of PyMilvus, the official Python SDK for Zilliz&rsquo;s Milvus vector database, publishing malicious version 3.0.6 to PyPI for roughly 30 minutes on Dec 22, 2026 (along with 3.1.0rc122 to TestPyPI). The embedded credential stealer triggers on <code>import pymilvus</code>, though SafeDep reported a bug caused it to crash while collecting files before exfiltrating data.</p><p>Version 3.0.5 is the latest known-safe release, and teams that installed 3.0.6 should still audit and rotate exposed cloud or AI credentials as a precaution. Full details at <a href="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html">The Hacker News</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>US charges two ShinyHunters members with operating BreachForums</title>
+      <link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
+      <guid isPermaLink="false">doj-shinyhunters-breachforums-indictment-20261222060111</guid>
+      <pubDate>Tue, 22 Dec 2026 06:01:11 -0800</pubDate>
+      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg" alt=""/></p><p>The U.S. Department of Justice unsealed an indictment charging two French nationals—23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir—for alleged roles in the ShinyHunters extortion group and operating the BreachForums cybercrime marketplace. Both defendants were arrested in France in 2025, where they also face prosecution.</p><p>Read more at <a href="https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/">BleepingComputer</a> and the <a href="https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted">DOJ press release</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>OpenWrt 25.12.7 patches critical unauthenticated root RCE in uhttpd (GHSA-788h-w5m4-j5xv)</title>
+      <link>https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html</link>
+      <guid isPermaLink="false">openwrt-uhttpd-ghsa-788h-w5m4-j5xv-20261222005120</guid>
+      <pubDate>Tue, 22 Dec 2026 00:51:20 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg" alt=""/></p><p>OpenWrt released version 25.12.7 to fix a 13-year-old critical flaw (GHSA-788h-w5m4-j5xv, CVSS 9.8) in the default uhttpd web server used by the LuCI interface that allows unauthenticated root command execution. Default firewall rules block internet access to uhttpd, limiting risk under standard settings to attackers who can reach the router&rsquo;s local management network.</p><p>Users running OpenWrt routers should upgrade to 25.12.7, especially if management interfaces are exposed beyond trusted LANs. Details at <a href="https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html">The Hacker News</a>.</p>]]></description>
     </item>
     <item>
       <title>BleepingComputer reported Dec 20, 2026 at 10:53 PM ET (7:53 PM PT) that incident responders are investigating cyberattacks in which critical Keycloak…</title>
