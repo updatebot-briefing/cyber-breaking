@@ -7,7 +7,29 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 13:06:45 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:05:30 -0800</lastBuildDate>
+    <item>
+      <title>Unit 42 tracks 352 fake repositories rotating SalatStealer, Remus, and ZINCCASK infostealers</title>
+      <link>https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-Campaign-switches-from-SalatStealer-to-Remus.txt</link>
+      <guid isPermaLink="false">unit42-salatstealer-remus-352-repos-20261223135102</guid>
+      <pubDate>Wed, 23 Dec 2026 13:51:02 -0800</pubDate>
+      <enclosure url="https://opengraph.githubassets.com/a07fa4b58e33b4234acd2f5b50e35f5aeea47e71e6030a944cfebc743b327d34/PaloAltoNetworks/Unit42-timely-threat-intel" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://opengraph.githubassets.com/a07fa4b58e33b4234acd2f5b50e35f5aeea47e71e6030a944cfebc743b327d34/PaloAltoNetworks/Unit42-timely-threat-intel" alt=""/></p>
+<p>Palo Alto Networks Unit 42 published threat intelligence on December 23, 2026 detailing a coordinated fake Windows software campaign tracked between October 24 and December 15 across 352 historical guide pages, six rotating redirect domains, and 13 release repositories on a hosted source-code platform.</p>
+<p>Captures taken roughly 30 hours apart on the same release path swapped SalatStealer for Remus inside Software.zip while keeping nine decoy file hashes unchanged, and two days later delivered a third installer carrying a ZINCCASK configuration. A separate November 5 branch dropped a child binary that established Startup\JavaUpdate.lnk persistence and communicated over TCP port 30.</p>
+<p>Sources: <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-Campaign-switches-from-SalatStealer-to-Remus.txt">Unit 42 Timely Threat Intel (GitHub)</a> and <a href="https://x.com/Unit42_Intel/status/2135855726085968294">@Unit42_Intel on X</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>MoneyGram agrees to $5 million New York DFS settlement over 2024 cyberattack</title>
+      <link>https://therecord.media/moneygram-new-york-state-5-million-settlement</link>
+      <guid isPermaLink="false">moneygram-ny-dfs-5m-settlement-20261223132500</guid>
+      <pubDate>Wed, 23 Dec 2026 13:25:00 -0800</pubDate>
+      <enclosure url="https://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg" alt=""/></p>
+<p>MoneyGram agreed to pay $5 million under a 15-page consent order with the New York Department of Financial Services resolving regulatory findings from its 2024 cyberattack, which disrupted global money transfers for more than 50 million customers.</p>
+<p>Investigators found that threat actors impersonated employees and convinced MoneyGram's third-party IT help desk to reset MFA credentials without proper verification, enabling widespread network access and theft of Social Security numbers, government IDs, bank account numbers, and transaction records. DFS cited violations involving MFA reset procedures, risk assessment policies, and third-party vendor governance; MoneyGram stated it has completed remediation.</p>
+<p>Source: <a href="https://therecord.media/moneygram-new-york-state-5-million-settlement">The Record</a>.</p>]]></description>
+    </item>
     <item>
       <title>Casio says Yotpo breach exposed 1.35 million customer records</title>
       <link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
@@ -382,22 +404,6 @@
       <pubDate>Tue, 22 Dec 2026 08:32:08 -0800</pubDate>
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg" alt=""/></p><p>Threat actors flooded the Hot and Trending rankings of Vercel&rsquo;s skills.sh AI agent skills directory with roughly 9,100 malicious packages impersonating legitimate skills. The spoofed skills delivered Windows malware designed to steal browser data, cryptocurrency wallets, and Steam and Roblox sessions.</p><p>Vercel removed the malicious listings from the platform. Read the full report at <a href="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/">BleepingComputer</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Ivanti halts cloud ITSM environments after AI-assisted Storm-3429 attack</title>
-      <link>https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/</link>
-      <guid isPermaLink="false">ivanti-itsm-cloud-storm-3429-20261222074605</guid>
-      <pubDate>Tue, 22 Dec 2026 07:46:05 -0800</pubDate>
-      <enclosure url="https://cyberscoop.com/wp-content/uploads/sites/3/2025/04/WAWPWY.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cyberscoop.com/wp-content/uploads/sites/3/2025/04/WAWPWY.jpg" alt=""/></p><p>Ivanti suspended all cloud IT Service Management (ITSM) environments after an automated, ARTEX-powered campaign abused legitimate platform functions rather than a known vulnerability, exposing shared credentials tracked by Microsoft as Storm-3429. Microsoft reported unauthorized use of Entra ID service principals and application credentials since Dec 19, 2026 to access Microsoft Graph, search mailboxes, and establish persistence.</p><p>Ivanti stopped VPN, BIDS, and Anonymous User services as a containment step and has not set a restore date. Details at <a href="https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/">CyberScoop</a> and <a href="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html">The Hacker News</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>USPS confirms cyberattack after 'The Cabal' claims customer and employee data theft</title>
-      <link>https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</link>
-      <guid isPermaLink="false">usps-the-cabal-cyberattack-20261222073647</guid>
-      <pubDate>Tue, 22 Dec 2026 07:36:47 -0800</pubDate>
-      <enclosure url="https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg" alt=""/></p><p>The U.S. Postal Service confirmed a cybersecurity incident after extortion group &ldquo;The Cabal&rdquo; claimed to have stolen customer, employee, and financial databases from the agency. USPS said the incident has been contained, remediation measures are in place, and investigators found no indication of a widespread enterprise attack.</p><p>Postal systems remain available and operational through the holiday season. Coverage from <a href="https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/">BleepingComputer</a> and <a href="https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/">CyberScoop</a>.</p>]]></description>
     </item>
   </channel>
 </rss>
