@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 09:17:46 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:18:21 -0800</lastBuildDate>
     <item>
       <title>PaperCut warned Dec 24, 2026 PT that complex AI-generated multi-step exploit chains are being used in targeted attacks on internet-facing PaperCut…</title>
       <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
@@ -38,6 +38,13 @@
       <guid isPermaLink="false">nhg-health-singapore-breach-1-1m-20261224</guid>
       <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>Singapore's NHG Health and Synapxe disclosed Dec 24, 2026 SGT that unauthorized access to NHG's customer relationship system on three occasions in August-September 2026 may have accessed personal data of about 1.1 million people, including names, contact details, NRIC numbers, ages, and chronic disease codes. It was detected Dec 22, 2026; medical records and banking data were not accessed and no exfiltration evidence was reported.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant healthcare breach, 1.1M people; below breaking bar</p><p><b>Affected:</b> About 1.1M NHG Health CRM records; names, contacts, NRIC, age, chronic disease codes</p><p><b>Exploitation evidence:</b> NHG Health/Synapxe joint statement Dec 24 SGT via Reuters; session key misuse via vendor survey app weakness, suspected AI-assisted</p><p><b>Patch remediation:</b> Account disabled, surveys offline, reported to CSA/PDPC and police; watch for identity fraud/phishing</p><p><b>Primary url:</b> https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/</p><p><b>Dedup subject key:</b> nhg-health-synapxe-crm-breach-20261224</p><p>Source: <a href="https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/">reuters.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Japan Vulnerability Notes updated JVN#87281170 on Dec 24, 2026 JST to add that attacks exploiting Movable Type CVE-2026-139968 have been observed, a…</title>
+      <link>https://jvn.jp/en/jp/JVN87281170/index.html</link>
+      <guid isPermaLink="false">movable-type-cve-2026-139968-exploited-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Japan Vulnerability Notes updated JVN#87281170 on Dec 24, 2026 JST to add that attacks exploiting Movable Type CVE-2026-139968 have been observed, a third Movable Type flaw under attack alongside the two CISA added to KEV Dec 23. CVE-2026-139968 (CVSS 4.0 9.3) lets unauthenticated attackers run arbitrary Perl code via the Listing Framework in mt.cgi/mt-data-api.cgi, affecting versions from 5.1 onward.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material new exploitation evidence for distinct critical RCE not in KEV; below breaking bar</p><p><b>Affected:</b> Movable Type 5.1+ incl. 9.3.2/9.0.12/8.8.8 and Premium; Cloud already patched Dec 22</p><p><b>Exploitation evidence:</b> JVN#87281170 updated Dec 24 JST: developer states attacks exploiting CVE-2026-139968 and CVE-2026-144980 observed</p><p><b>Patch remediation:</b> Upgrade to 9.3.3/9.0.13/8.8.9 (Premium 9.3.3/9.0.13/2.21) or restrict mt.cgi and mt-data-api.cgi to trusted IPs</p><p><b>Primary url:</b> https://jvn.jp/en/jp/JVN87281170/index.html</p><p><b>Dedup subject key:</b> cve-2026-139968-movable-type-exploited</p><p>Source: <a href="https://jvn.jp/en/jp/JVN87281170/index.html">jvn.jp</a>.</p>]]></description>
     </item>
     <item>
   <title>Bank of India, CSB Bank, and SBI Life disclose suspected cyber incidents in India</title>
