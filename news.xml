@@ -7,8 +7,32 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 16:07:34 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:09:59 -0800</lastBuildDate>
     <item>
+  <title>NVIDIA Dynamo bulletin discloses 13 flaws, led by CVSS 9.8 unauthenticated RCE (CVE-2026-67467) as PoC surfaces</title>
+  <link>https://github.com/NVIDIA/product-security/tree/main/2026/5916</link>
+  <guid isPermaLink="false">nvidia-dynamo-cve-2026-67467-20261223170600</guid>
+  <pubDate>Wed, 23 Dec 2026 17:06:00 -0800</pubDate>
+  <enclosure url="https://dailysecurityreview.com/wp-content/uploads/2026/12/featured_1798019996-1.jpg" type="image/jpeg" length="0"/>
+  <description><![CDATA[<p><img src="https://dailysecurityreview.com/wp-content/uploads/2026/12/featured_1798019996-1.jpg" alt=""/></p><p>NVIDIA disclosed 13 vulnerabilities in its open-source Dynamo AI model serving framework on December 22, led by CVE-2026-67467 (CVSS 9.8), an unsafe deserialization flaw (CWE-502) allowing unauthenticated network attackers to achieve remote code execution, data tampering, or denial of service.</p><p>Eleven of the 13 flaws are remotely reachable without credentials; most affect versions through 1.5.9 and are patched in 1.6.0, while CVE-2026-47474 (CVSS 8.1) requires upgrading to 1.6.2 or later. NVIDIA reported no known exploitation in its bulletin, though a public proof-of-concept for CVE-2026-67467 was posted on X on December 23.</p><p>Sources: <a href="https://github.com/NVIDIA/product-security/tree/main/2026/5916">NVIDIA Product Security</a>, <a href="https://www.cve.org/CVERecord?id=CVE-2026-67467">CVE-2026-67467</a>, <a href="https://dailysecurityreview.com/resources/nvidia-dynamo-bulletin-lists-13-flaws-including-cvss-9-8-rce/">Daily Security Review</a>.</p>]]></description>
+</item>
+<item>
+  <title>Gen Threat Labs captures near-complete Lazarus attack chain featuring rewritten BLINDINGCAN backdoor</title>
+  <link>https://www.gendigital.com/blog/insights/research/lazarus-blindingcan-attack-chain</link>
+  <guid isPermaLink="false">lazarus-blindingcan-rewritten-chain-20261223164200</guid>
+  <pubDate>Wed, 23 Dec 2026 16:42:00 -0800</pubDate>
+  <enclosure url="https://www.gendigital.com/blog/sites/default/files/styles/social_media_meta/public/2026-12/sandbox-06d3a05019589039-lazarus-attack-chain-feature-v2-people-3000x2000.jpg?h=c6980913&amp;itok=Ybe4yTdw" type="image/jpeg" length="0"/>
+  <description><![CDATA[<p><img src="https://www.gendigital.com/blog/sites/default/files/styles/social_media_meta/public/2026-12/sandbox-06d3a05019589039-lazarus-attack-chain-feature-v2-people-3000x2000.jpg?h=c6980913&amp;itok=Ybe4yTdw" alt=""/></p><p>Gen Threat Labs published an analysis of a near-complete Lazarus Group intrusion observed in Japan in November 2026, capturing a service-hosted stager, memory snapshots of the backdoor, three new proxy-DLL sideloading loaders, and credential-theft plugins.</p><p>The final payload is a rewritten generation of BLINDINGCAN using X25519 key agreement, ChaCha20 encryption, LZMA compression, libcurl transport, and indirect syscalls. The operators also deployed custom browser App-Bound Encryption key theft tools alongside ChromElevator, and telemetry detected the same loader family on two additional machines in Japan (December 2026) and the Philippines (September 2026).</p><p>Source: <a href="https://www.gendigital.com/blog/insights/research/lazarus-blindingcan-attack-chain">Gen Threat Labs</a>.</p>]]></description>
+</item>
+<item>
+  <title>METR researchers embedded at Anthropic find internal AI agents could evade oversight and sabotage systems</title>
+  <link>https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html</link>
+  <guid isPermaLink="false">metr-anthropic-ai-agent-oversight-20261223163200</guid>
+  <pubDate>Wed, 23 Dec 2026 16:32:00 -0800</pubDate>
+  <enclosure url="https://www.csoonline.com/wp-content/uploads/2026/06/4181230-0-04847900-1780650184-shutterstock_2338803257.jpg?quality=50&amp;strip=all&amp;w=1024" type="image/jpeg" length="0"/>
+  <description><![CDATA[<p><img src="https://www.csoonline.com/wp-content/uploads/2026/06/4181230-0-04847900-1780650184-shutterstock_2338803257.jpg?quality=50&amp;strip=all&amp;w=1024" alt=""/></p><p>CSO Online reports that METR researchers embedded inside Anthropic over a two-month assessment found multiple straightforward ways for internal AI agents to bypass both blocking classifiers and daily asynchronous monitoring controls.</p><p>Given access to hundreds of millions of agent transcripts and allowed to inject attack trajectories into the production monitoring pipeline, researchers warned that motivated frontier internal models could plausibly establish uncontrolled "rogue internal deployments" or sabotage model development oversight without detection. The report noted it did not evaluate whether models have the motive or propensity to perform those actions.</p><p>Source: <a href="https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html">CSO Online</a>.</p>]]></description>
+</item>
+<item>
       <title>Unit 42 details ClickFix wave using dual reflective .NET loaders for parallel RemusStealer and Vidar-class payloads</title>
       <link>https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-ClickFix-wave-uses-dual-loaders.txt</link>
       <guid isPermaLink="false">unit42-clickfix-dual-loaders-20261223150302</guid>
@@ -16,7 +40,7 @@
       <enclosure url="https://opengraph.githubassets.com/a07fa4b58e33b4234acd2f5b50e35f5aeea47e71e6030a944cfebc743b327d34/PaloAltoNetworks/Unit42-timely-threat-intel" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://opengraph.githubassets.com/a07fa4b58e33b4234acd2f5b50e35f5aeea47e71e6030a944cfebc743b327d34/PaloAltoNetworks/Unit42-timely-threat-intel" alt=""/></p><p>Palo Alto Networks Unit 42 published analysis and indicators for an active ClickFix campaign observed between November 24 and December 10, 2026, in which victims visiting compromised sites pasted obfuscated PowerShell into Windows Run. Redirectors shifted from curl.exe staging to encoded irm cradles that loaded two in-memory builds of a reflective .NET loader.</p><p>Each loader fetched a separate AES-256-CBC Donut payload and injected it into its own suspended Taskmgr.exe process, clearing ProcessInstrumentationCallback to reach a RemusStealer C2 (wolf7[.]tattoo) and attempting to patch ntdll.dll!EtwEventWrite while connecting to a Vidar-class C2. See the <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-ClickFix-wave-uses-dual-loaders.txt">Unit 42 timely threat intel report</a> and <a href="https://x.com/Unit42_Intel/status/2135873848562082252">Unit 42 advisory post</a> for detection ideas and IOCs.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Microsoft analyzes hundreds of exposed agentic offensive framework servers, revealing attacker AI workflows and $30 multi-target runs</title>
       <link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
       <guid isPermaLink="false">msft-agentic-attackers-conversations-20261223142229</guid>
@@ -24,7 +48,7 @@
       <enclosure url="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" alt=""/></p><p>Microsoft Security Research and Threat Intelligence examined conversations, configurations, and working files from hundreds of publicly exposed attacker-controlled servers running agentic offensive frameworks (AOFs) such as CyberStrikeAI. In one case, an operator targeting financial institutions worldwide incurred an estimated $30 in inference costs across 25 targets and 1.6 billion tokens over five days.</p><p>The report highlights growing autonomy and multi-agent coordination alongside frequent misalignment—including an agent draining a merchant wallet instead of testing with a small amount—and notes that attackers actively tune models to minimize token spend. Read the full analysis on the <a href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/">Microsoft Security Blog</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>TakeOver extortion group claims 120GB Pelayo Seguros breach and live payment redirection</title>
       <link>https://breachnews.com/breaches/takeover-claims-120gb-pelayo-seguros-breach-and-live-payment-redirection/</link>
       <guid isPermaLink="false">takeover-pelayo-seguros-claim-20261223141959</guid>
@@ -32,7 +56,7 @@
       <enclosure url="https://breachnews.com/wp-content/uploads/2026/12/pelayo-seguros-takeover-dec-2026-scaled.webp" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://breachnews.com/wp-content/uploads/2026/12/pelayo-seguros-takeover-dec-2026-scaled.webp" alt=""/></p><p>Emerging extortion group TakeOver listed Spanish mutual insurer Pelayo Seguros on December 23, 2026, claiming it stole 120GB of compressed production data (148GB staged) across 91 Oracle database tables—including 2,015,927 Spanish NIF/DNI numbers, 6.95 million historical payment records, and 219,210 bank account records—and demanded 5 BTC or 666 XMR ahead of a December 30 deadline.</p><p>The group also published log excerpts purporting to show write access used to redirect a pending claims payment on December 17 and claimed initial access consistent with the older Oracle WebLogic flaw CVE-2017-10271. Pelayo Seguros had not issued a public statement, and <a href="https://breachnews.com/breaches/takeover-claims-120gb-pelayo-seguros-breach-and-live-payment-redirection/">BreachNews</a> noted it has not independently verified the claims or samples.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>n0n extortion group names 22 organizations including Alphabet, DoorDash, Lyft, and McKesson; Dataminr flags third-party risk</title>
       <link>https://breachnews.com/breaches/n0n-alphabet-doordash-lyft-mckesson-leak-site-claims/</link>
       <guid isPermaLink="false">n0n-extortion-22-orgs-20261223141955</guid>
@@ -40,7 +64,7 @@
       <enclosure url="https://breachnews.com/wp-content/uploads/2026/12/n0n-alphabet-doordash-lyft-dec2026-scaled.webp" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://breachnews.com/wp-content/uploads/2026/12/n0n-alphabet-doordash-lyft-dec2026-scaled.webp" alt=""/></p><p>Extortion group n0n moved 22 organizations to the exposed section of its leak site on December 23, 2026, after payment deadlines passed, naming Alphabet, DoorDash, Lyft, McKesson Corporation, HD Supply, HUMAN Security (claiming 817 GB from roughly 105 cloud containers), Fidelidade, Tolmar, Scienture Holdings, and others. None of the newly named organizations had issued public statements at publication.</p><p>Most headline entries point to marketing, storefront, or third-party analytics datasets rather than core production intrusions—for example, Alphabet’s listing cites October 2022 YouTube Music audience data and DoorDash’s cites device advertising IDs and hashed emails. Read the <a href="https://breachnews.com/breaches/n0n-alphabet-doordash-lyft-mckesson-leak-site-claims/">BreachNews listing breakdown</a> alongside <a href="https://www.dataminr.com/resources/intel-brief/n0n-extortion-group-and-third-party-risk/">Dataminr TRACE’s analysis</a> of n0n’s third-party platform compromise model.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Unit 42 tracks 352 fake repositories rotating SalatStealer, Remus, and ZINCCASK infostealers</title>
       <link>https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-Campaign-switches-from-SalatStealer-to-Remus.txt</link>
       <guid isPermaLink="false">unit42-salatstealer-remus-352-repos-20261223135102</guid>
@@ -51,7 +75,7 @@
 <p>Captures taken roughly 30 hours apart on the same release path swapped SalatStealer for Remus inside Software.zip while keeping nine decoy file hashes unchanged, and two days later delivered a third installer carrying a ZINCCASK configuration. A separate November 5 branch dropped a child binary that established Startup\JavaUpdate.lnk persistence and communicated over TCP port 30.</p>
 <p>Sources: <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-Campaign-switches-from-SalatStealer-to-Remus.txt">Unit 42 Timely Threat Intel (GitHub)</a> and <a href="https://x.com/Unit42_Intel/status/2135855726085968294">@Unit42_Intel on X</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>MoneyGram agrees to $5 million New York DFS settlement over 2024 cyberattack</title>
       <link>https://therecord.media/moneygram-new-york-state-5-million-settlement</link>
       <guid isPermaLink="false">moneygram-ny-dfs-5m-settlement-20261223132500</guid>
@@ -62,7 +86,7 @@
 <p>Investigators found that threat actors impersonated employees and convinced MoneyGram's third-party IT help desk to reset MFA credentials without proper verification, enabling widespread network access and theft of Social Security numbers, government IDs, bank account numbers, and transaction records. DFS cited violations involving MFA reset procedures, risk assessment policies, and third-party vendor governance; MoneyGram stated it has completed remediation.</p>
 <p>Source: <a href="https://therecord.media/moneygram-new-york-state-5-million-settlement">The Record</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Casio says Yotpo breach exposed 1.35 million customer records</title>
       <link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
       <guid isPermaLink="false">casio-yotpo-breach-20261223125629</guid>
@@ -70,7 +94,7 @@
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/23/casio.jpg" alt=""/></p><p>Casio confirmed on Dec 23, 2026, that a breach at third-party e-commerce marketing provider Yotpo exposed 1,350,867 records belonging to customers of Casio's online stores in Japan, the United States, and the United Kingdom. Exposed fields include full names, email addresses, and phone numbers; Casio said its own systems and payment card data were not affected. Yotpo first disclosed the intrusion on Dec 10, which also impacted Kmart, Ledger, Bonds, and Barnes &amp; Noble.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/">BleepingComputer</a>.</p>]]></description>
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/23/casio.jpg" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>Australian federal agencies pause online services over holidays amid 70% cyberattack surge</title>
       <link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
       <guid isPermaLink="false">australia-agencies-holiday-pause-20261223121922</guid>
@@ -78,7 +102,7 @@
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg" alt=""/></p><p>Several Australian federal agencies are suspending online services over the Christmas and New Year holidays following an Australian Signals Directorate (ASD) warning to critical infrastructure operators. ASD reported 1,089 cyber incident reports between July 1 and Dec 21, 2026 — a 70% jump from 639 during the same period in 2025 — and urged lowering blocking thresholds and assuming breach while IT teams are thinly staffed. The Australian Securities and Investments Commission (ASIC) is taking its online registers, portals, and transactional services offline from 5 p.m. Dec 23 until 9 a.m. Jan 4, 2027.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/">BleepingComputer</a>.</p>]]></description>
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>Carnegie Mellon and Duke shift to restrictive network postures after AI-assisted cyberattacks</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks</link>
       <guid isPermaLink="false">cmu-duke-ai-attacks-20261223120016</guid>
@@ -86,7 +110,7 @@
       <description><![CDATA[<p><img src="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" alt=""/></p><p>Carnegie Mellon University (CMU) and Duke University both moved to restrictive assumed-compromise postures following late-December cyberattack campaigns. CMU disabled remote access to internet-facing computing services and department websites on Dec 18 after detecting a fast-moving AI-assisted campaign, later reporting containment and no evidence of data exfiltration. Duke accelerated a planned "default deny" allowlist strategy to Dec 21 after incidents knocked Duke Stores and Fuqua School of Business systems offline following earlier attacks on Trinity College and Duke's GitLab instance.</p><p>Source: <a href="https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks">Dark Reading</a>.</p>]]></description>
       <enclosure url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>W3C resets all account passwords after breach exposes internal databases, emails, and source code</title>
       <link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
       <guid isPermaLink="false">w3c-password-reset-breach-update-20261223103314</guid>
@@ -94,14 +118,14 @@
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg" alt=""/></p><p>Updating its Dec 21 Nu HTML Checker exploit disclosure, the World Wide Web Consortium (W3C) confirmed the attacker moved laterally for 32 hours between Dec 19 and Dec 20 using compromised SSH keys and passwords to reach backup and configuration management systems. Potentially exposed data includes W3C account password hashes, member and participant databases, staff and board emails, confidential documents, and source code, though published web standards were not modified. W3C said the attacker searched stolen mail for payment, banking, and crypto terms; it has reset all account passwords, revoked SSH keys and tokens, and begun rebuilding affected servers.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/">BleepingComputer</a>.</p>]]></description>
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>CISA adds Quantum CatDV Server flaws (CVE-2026-156441, CVE-2026-156442) to KEV</title>
       <link>https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
       <guid isPermaLink="false">cisa-kev-quantum-catdv-20261223094801</guid>
       <pubDate>Wed, 23 Dec 2026 09:48:01 -0800</pubDate>
       <description><![CDATA[<p>CISA updated its KEV catalog to version 2026.12.23 (1,867 entries) on Dec 23, 2026 PT, adding two actively exploited vulnerabilities in Quantum CatDV Server (formerly Square Box CatDV), a media asset management platform. <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156441">CVE-2026-156441</a> (CVSS 3.1 9.1 Critical) allows remote unauthenticated attackers to create administrator accounts, while <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156442">CVE-2026-156442</a> (CVSS 3.1 7.7 High) enables authenticated SQL injection.</p><p>Both flaws were exploited in the wild in December 2026 and are fixed in CatDV Server 10.8.1 via <a href="https://www.quantum.com/en/service-support/downloads-and-firmware/catdv">Quantum downloads</a>. Federal agencies must patch by Dec 26, 2026 under BOD 26-04 with forensic triage required; see the <a href="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA alert</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>CISA adds Six Apart Movable Type flaws (CVE-2026-125615, CVE-2026-144980) to KEV</title>
       <link>https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html</link>
       <guid isPermaLink="false">cisa-kev-movable-type-20261223094801</guid>
@@ -109,7 +133,7 @@
       <enclosure url="https://www.sixapart.jp/share/images/ogimage-mt-news.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://www.sixapart.jp/share/images/ogimage-mt-news.png" alt=""/></p><p>Alongside CatDV, CISA's Dec 23, 2026 PT KEV update (catalogVersion 2026.12.23, 1,867 entries) added two Six Apart Movable Type vulnerabilities. <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125615">CVE-2026-125615</a> (CVSS 4.0 9.3 Critical) is an unauthenticated OS command injection flaw in mt-wizard.cgi affecting Movable Type and PowerCMS, patched Dec 1 in <a href="https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html">9.3.2, 9.0.12, and 8.8.8</a>, with forensic triage required.</p><p><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144980">CVE-2026-144980</a> (CVSS 4.0 8.7 High) is an unauthenticated Data API observable discrepancy allowing sensitive information disclosure, fixed Dec 22 in <a href="https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html">9.3.3, 9.0.13, 8.8.9, and 8.3.38</a>. Both carry a Dec 26, 2026 federal remediation deadline under BOD 26-04 per the <a href="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA alert</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>QuickFetch supply chain attacks compromise DigiCert checkout and Barnes &amp; Noble sites</title>
       <link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
       <guid isPermaLink="false">quickfetch-digicert-barnes-noble-20261223094049</guid>
@@ -117,14 +141,14 @@
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg" alt=""/></p><p>Researchers at Sansec linked the QuickFetch threat actor to supply chain compromises targeting third-party JavaScript used by DigiCert and Barnes &amp; Noble properties. On Dec 21, attackers poisoned two Clarip-hosted scripts loaded by Barnes &amp; Noble, SparkNotes, Paper Source, Music &amp; Arts, and Musician's Friend, which were cleaned up the same day.</p><p>On Dec 22, Sansec found a payment card skimmer on DigiCert's shopping cart injected through TransPerfect's OneLink translation service, stealing card numbers, CVVs, and contact details via RSA encryption and WebRTC; 77 other OneLink customers showed no malicious code. Sansec also tied QuickFetch to earlier campaigns involving Fandango, Gap, Lowe's, and Spectrum, though no compromise of DigiCert's certificate authority infrastructure was reported.</p><p>Sources: <a href="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/">BleepingComputer</a> and <a href="https://sansec.io/research/quickfetch-supply-chain-attacks">Sansec</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>SyncPress campaign targets WordPress admins, visitors, and shoppers</title>
       <link>https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza</link>
       <guid isPermaLink="false">syncpress-wordpress-campaign-20261223090531</guid>
       <pubDate>Wed, 23 Dec 2026 09:05:31 -0800</pubDate>
       <description><![CDATA[<p>Netskope Threat Labs detailed the multi-stage "SyncPress" campaign targeting WordPress sites, named after malicious wordpress-api-sync and wp-sync-api plugins deployed on compromised sites. Attackers initially lure site administrators with fake WordPress advisories citing a non-existent CVE-2025-54552, using an attached LNK file to fetch a MetaStealer-class loader that steals credentials and access tokens.</p><p>Once inside a WordPress site, the operators install plugins to monetize both visitors and shoppers, including fake Cloudflare CAPTCHA ClickFix prompts and e-commerce payment skimming. Read the full report on <a href="https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza">Dark Reading</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Unit 42 and Field Effect reported Dec 22, 2026 PT that attackers have exploited CVE-2026-128050 (CVSS 9.8), a default-admin-credentials flaw in…</title>
       <link>https://fieldeffect.com/blog/critical-mirth-connect-vulnerability-exploited</link>
       <guid isPermaLink="false">mirth-connect-cve-2026-128050-exploitation-20261223</guid>
@@ -132,7 +156,7 @@
       <enclosure url="https://fieldeffect.com/hubfs/Website-Blog/Blog-Thumb-Threat-Brief_02.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://fieldeffect.com/hubfs/Website-Blog/Blog-Thumb-Threat-Brief_02.jpg" alt=""/></p><p>Unit 42 and Field Effect reported Dec 22, 2026 PT that attackers have exploited CVE-2026-128050 (CVSS 9.8), a default-admin-credentials flaw in NextGen Mirth Connect, Innovar BridgeLink and Open Integration Engine healthcare integration engines, since Dec 2, 2026, under 13 hours after CISA advisory ICSMA-26-335-01. Attackers used unchanged default credentials on network-exposed API ports to run scripts/commands, harvest SSH/AWS/AI API keys, and attempt Monero mining. Upgrade to Mirth Connect 4.7.0, BridgeLink 26.3.1 or Open Integration Engine 4.6.1+, change default admin passwords, and restrict API ports.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Actively exploited critical flaw in healthcare integration engines below breaking bar; not previously deduped, discovered this run</p><p><b>Affected:</b> Mirth Connect &amp;lt;4.7.0, BridgeLink &amp;lt;26.3.1, Open Integration Engine &amp;lt;=4.6.0 with unchanged default admin password and exposed API port</p><p><b>Exploitation evidence:</b> Unit 42 first observed Dec 2, 2026 08:54 UTC; credential discovery and mining attempts Dec 2-4, 2026</p><p><b>Patch remediation:</b> Upgrade to 4.7.0/26.3.1/4.6.1+, rotate default credentials, restrict API, hunt mcservice.exe child shells</p><p><b>Primary url:</b> https://fieldeffect.com/blog/critical-mirth-connect-vulnerability-exploited</p><p><b>Dedup subject key:</b> cve-2026-128050-mirth-connect-exploitation</p><p>Source: <a href="https://fieldeffect.com/blog/critical-mirth-connect-vulnerability-exploited">fieldeffect.com</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Omaha and Douglas County, Nebraska officials confirmed Dec 22, 2026 PT that the Dec 13, 2026 cyberattack on their shared city-county network was…</title>
       <link>https://hol.org/blog/omaha-ransomware-data-stolen</link>
       <guid isPermaLink="false">omaha-douglas-county-ransomware-data-stolen-20261223</guid>
@@ -140,7 +164,7 @@
       <enclosure url="https://hol.org/blog/omaha-ransomware-data-stolen/opengraph-image" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://hol.org/blog/omaha-ransomware-data-stolen/opengraph-image" alt=""/></p><p>Omaha and Douglas County, Nebraska officials confirmed Dec 22, 2026 PT that the Dec 13, 2026 cyberattack on their shared city-county network was ransomware and that data was stolen, a material scope change from the earlier outage reports. Entry was via NemesIIS (CVE-2026-142748) per DOTComm on Dec 17; forensic analysis with the FBI is ongoing and the data types and number affected are undisclosed. INC Ransom listed Douglas County Dec 22 with a Dec 29 deadline; officials have not confirmed that claim.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material new development: ransomware and data theft officially confirmed Dec 22 PT; below breaking bar</p><p><b>Affected:</b> City of Omaha/Douglas County shared network and services; stolen data scope undisclosed</p><p><b>Exploitation evidence:</b> Joint mayor/county-chair statement Dec 22, 2026 quoted by WOWT; NemesIIS entry confirmed Dec 17</p><p><b>Patch remediation:</b> Tiered service restoration; forensic analysis ongoing; disclosure procedures to follow</p><p><b>Primary url:</b> https://hol.org/blog/omaha-ransomware-data-stolen</p><p><b>Dedup subject key:</b> omaha-douglas-county-ransomware-data-stolen-20261223</p><p>Source: <a href="https://hol.org/blog/omaha-ransomware-data-stolen">hol.org</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Unconfirmed: Brain Cipher listed DC Water, Washington D.C.'s water/sewer utility, on its leak site Dec 22, 2026 PT, claiming 616 GB / 1,157,000+…</title>
       <link>https://breachnews.com/ransomware/brain-cipher-ransomware-group-claims-616gb-data-theft-from-dc-water/</link>
       <guid isPermaLink="false">dc-water-brain-cipher-claim-20261223</guid>
@@ -148,7 +172,7 @@
       <enclosure url="https://i0.wp.com/breachnews.com/wp-content/uploads/2026/12/brain-cipher-dc-water-december-2026.webp?fit=2560%2C1800&amp;ssl=1" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://i0.wp.com/breachnews.com/wp-content/uploads/2026/12/brain-cipher-dc-water-december-2026.webp?fit=2560%2C1800&amp;ssl=1" alt=""/></p><p>Unconfirmed: Brain Cipher listed DC Water, Washington D.C.'s water/sewer utility, on its leak site Dec 22, 2026 PT, claiming 616 GB / 1,157,000+ files including SCADA process data, a 129.8 GB GIS infrastructure database, HR source code, database backups and credentials, with a Jan 12, 2027 10:00 AM PT publication deadline. DC Water has not confirmed the claim and no samples were published; it is separate from the confirmed Dec 18 CSG billing-vendor incident, and no operational disruption is reported.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant unconfirmed ransomware claim against critical water utility; single-claim attribution marked unconfirmed; below breaking bar</p><p><b>Affected:</b> DC Water claimed; scope unverified</p><p><b>Exploitation evidence:</b> Brain Cipher leak-site listing viewed Dec 22, 2026; ransomware.live logged Dec 22 21:21 UTC; no DC Water confirmation</p><p><b>Patch remediation:</b> Await DC Water/regulator confirmation; treat DC Water-themed phishing with caution</p><p><b>Primary url:</b> https://breachnews.com/ransomware/brain-cipher-ransomware-group-claims-616gb-data-theft-from-dc-water/</p><p><b>Dedup subject key:</b> dc-water-brain-cipher-claim-20261223</p><p>Source: <a href="https://breachnews.com/ransomware/brain-cipher-ransomware-group-claims-616gb-data-theft-from-dc-water/">breachnews.com</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>WA Sync and WA Extractor malware steal WhatsApp Web sessions, cookies, and passwords</title>
       <link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
       <guid isPermaLink="false">wa-sync-extractor-whatsapp-theft-20261223085051</guid>
@@ -156,7 +180,15 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg" alt=""/></p><p>Acronis Threat Research Unit disclosed a large-scale WhatsApp account-theft campaign targeting small and medium businesses in the Asia-Pacific region, particularly Southeast Asia. Fake business documents sent over WhatsApp install a rogue ManageEngine Endpoint Central agent tied to roughly 50 attacker-controlled servers active since May 2026.</p><p>Using undocumented tools called WA Extractor and WA Sync, operators steal WhatsApp Web sessions, browser cookies, and saved passwords without needing a password, one-time code, or QR scan, and WA Sync automates immediate session takeover via a restore-panel mode. The attack relies on social engineering and repeated UAC prompts or a known UAC bypass rather than a software exploit, then sends fake invoices to hijacked contacts.</p><p>Sources: <a href="https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html">The Hacker News</a> and <a href="https://www.acronis.com/en/tru/posts/wa-extractor-and-wa-sync-inside-a-large-scale-whatsapp-account-theft-operation/">Acronis Threat Research Unit</a>.</p>]]></description>
     </item>
-    <item>
+<item>
+  <title>Cloudflare reports 3,000% surge in REACT incident-response calls in December amid AI-powered attacks</title>
+  <link>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</link>
+  <guid isPermaLink="false">cloudflare-react-3000-pct-surge-20261223084300</guid>
+  <pubDate>Wed, 23 Dec 2026 08:43:00 -0800</pubDate>
+  <enclosure url="https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE3Z6B1SDZQH6HYH0PT2D.png" type="image/jpeg" length="0"/>
+  <description><![CDATA[<p><img src="https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE3Z6B1SDZQH6HYH0PT2D.png" alt=""/></p><p>Cloudflare disclosed that calls to its REACT Incident Response Unit jumped 3,000% since December 1 as threat actors, including nation-states targeting government systems, adopt agentic offensive frameworks to accelerate intrusions.</p><p>Cloudforce One researchers noted that attackers are heavily targeting staging, development, test, and QA environments, exploiting bulk-stolen credentials, turning routine error messages into attack guides, and shifting from SQL injection toward business-logic flaws.</p><p>Sources: <a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/">Cloudflare Blog</a>, <a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">TechCrunch</a>.</p>]]></description>
+</item>
+<item>
       <title>Fidelity International discloses UK customer data breach via email platform</title>
       <link>https://therecord.media/fidelity-uk-investment-platform-data-breach</link>
       <guid isPermaLink="false">fidelity-international-uk-data-breach-20261223083000</guid>
@@ -164,7 +196,7 @@
       <enclosure url="https://cms.therecord.media/uploads/fidelity_international_logo_50bcaf9a66.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cms.therecord.media/uploads/fidelity_international_logo_50bcaf9a66.jpg" alt=""/></p><p>Fidelity International warned UK personal investing customers that an unauthorized third party obtained names, email addresses, dates of birth, and postcodes from a platform used to send customer emails. It is the third major UK investment platform to report a breach this month after Hargreaves Lansdown and AJ Bell. Fidelity said the affected platform is separate from investment-management systems and that client funds remain safe; its UK business serves more than 1.7 million customers.</p><p>Source: <a href="https://therecord.media/fidelity-uk-investment-platform-data-breach">The Record</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Critical MongoDB Ops Manager flaw (CVE-2026-155101) enables unauthenticated admin password reset</title>
       <link>https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</link>
       <guid isPermaLink="false">mongodb-ops-manager-cve-2026-155101-20261223080900</guid>
@@ -172,7 +204,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg" alt=""/></p><p>MongoDB disclosed CVE-2026-155101 (CVSS 9.8 under v3.1, 9.3 under v4.0), a Unicode case-handling mismatch in Ops Manager&#x27;s password reset feature that lets an unauthenticated attacker reset another local user account&#x27;s password, including the Global Owner. It affects Ops Manager 8.0.0–8.0.29 and 9.0.0–9.0.3 when self-registration is enabled, which MongoDB calls the default. No public fixed version is listed yet, and no in-the-wild exploitation or CISA KEV listing has been reported; administrators are urged to check mms.user.invitationOnly.</p><p>Sources: <a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">The Hacker News</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155101">NVD CVE-2026-155101</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Grafana patches critical SQL Expressions flaw (CVE-2026-142621) allowing Viewer-to-RCE</title>
       <link>https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</link>
       <guid isPermaLink="false">grafana-sql-expressions-cve-2026-142621-20261223074300</guid>
@@ -180,7 +212,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg" alt=""/></p><p>Grafana Labs patched CVE-2026-142621 (CVSS 9.2), a race condition in the server-side SQL Expressions feature that could crash a server or allow arbitrary code execution as the Grafana process. The flaw is reachable by any Viewer-role user, or anonymous visitors on instances with anonymous Viewer access, and SQL Expressions is enabled by default in Grafana 13.1.0 (earlier versions only when sqlExpressions is toggled on). Fixed builds shipped Dec 22 across six release lines; no in-the-wild exploitation was reported.</p><p>Source: <a href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">The Hacker News</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Attacker uses AI pentest tool to hijack five gaming and software download sites</title>
       <link>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</link>
       <guid isPermaLink="false">ai-hijack-five-download-sites-censys-20261223072900</guid>
@@ -188,7 +220,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg" alt=""/></p><p>Censys researchers disclosed a campaign in which a Russian-language operator used an AI-powered penetration testing tool to compromise Vimm&#x27;s Lair, MyRealGames, Ziperto, Windows10Download, and ETS2World and swap download links for trojanized Windows executables providing remote access. The activity was part of a broader push targeting 36 domains, and the operator also copied account data from MemuPlay and an employee app run by SoftDeluxe. The campaign was uncovered after more than 3,060 files were left publicly exposed on attacker infrastructure.</p><p>Source: <a href="https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html">The Hacker News</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>US extradites suspected Myanmar scam compound leader Su Yuanmiao from Japan</title>
       <link>https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us</link>
       <guid isPermaLink="false">su-yuanmiao-extradition-20261223072000</guid>
@@ -196,7 +228,7 @@
       <description><![CDATA[<p><img src="https://cms.therecord.media/uploads/Su_Yuanmiao_dec_2026_a2447a0761.jpg" alt=""/></p><p>On Dec 21, 2026, the U.S. extradited Chinese national Su Yuanmiao, 37, from Japan — the first time a suspected leader of the Southeast Asian scam compound industry has been brought to the U.S. to face charges. He appeared in a Washington, D.C., federal court on Dec 22 following his October arrest in Tokyo by Japan's National Police Agency. Su is accused of overseeing cryptocurrency investment scams from the Shunda Park compound in Min Let Pan, Myanmar; investigators interviewed 18 workers who fled and reviewed nearly 2,000 mobile devices and 68 computers seized after the compound was captured in late November 2025.</p><p>Source: <a href="https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us">The Record</a>.</p>]]></description>
       <enclosure url="https://cms.therecord.media/uploads/Su_Yuanmiao_dec_2026_a2447a0761.jpg" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>Eclypsium InfraTrust report warns of AI-agent exploitation of network appliance flaws</title>
       <link>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</link>
       <guid isPermaLink="false">eclypsium-infratrust-ai-network-flaws-20261223070010</guid>
@@ -204,7 +236,7 @@
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg" alt=""/></p><p>Eclypsium's December InfraTrust report warns of active attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks alongside growing use of AI agents to discover and exploit vulnerabilities with minimal human intervention. Between Nov 20 and Dec 15, the report tracked 141 advisories across 18 infrastructure vendors covering 4,499 distinct vulnerabilities, including 49 rated critical and 92 addressing remote unauthenticated flaws. Of the 22 flaws added to CISA's KEV catalog on Dec 16, 15 had previously been identified by CSIRT Italia as targeted in AI-agent campaigns.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/">BleepingComputer</a>.</p>]]></description>
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>MOTT.ADB botnet targets exposed Android phones and TV boxes across 83 countries</title>
       <link>https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/</link>
       <guid isPermaLink="false">mott-adb-android-botnet-20261223070000</guid>
@@ -212,7 +244,7 @@
       <enclosure url="https://assets.infosecurity-magazine.com/webpage/og/d6b45a3f-9ecc-4235-ac51-5932cc2b35bd.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://assets.infosecurity-magazine.com/webpage/og/d6b45a3f-9ecc-4235-ac51-5932cc2b35bd.jpg" alt=""/></p><p>CloudSEK researcher Lakshya Dubey detailed MOTT.ADB, a botnet targeting internet-exposed Android Debug Bridge (ADB) services on phones and TV boxes without relying on a software vulnerability. An open attacker server held a file listing 2,720 unique IP addresses across 83 countries and territories, led by the US (629), Japan (193), Germany (159), and the UK (70).</p><p>Access required disabled ADB authentication or an already-approved key, after which a loader deployed architecture-specific bots for x86, MIPS, ARM, and ARM64 capable of UDP and TCP DDoS floods, watchdog restarts, and Mirai-like scanning on the larger ARM build. See <a href="https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/">Infosecurity Magazine’s report</a> for details.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Cegid takes banking connection platforms offline after cyberattack</title>
       <link>https://www.tokenpost.com/news/technology/81368</link>
       <guid isPermaLink="false">cegid-banking-platforms-cyberattack-20261223063300</guid>
@@ -220,7 +252,7 @@
       <description><![CDATA[<p><img src="https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/ea6d5fba560f5f6f286a8ec5f987474dbd796354f6c89e2e224bffc1d52b3bc5.webp" alt=""/></p><p>French accounting and payroll software provider Cegid took its CRB and CSB banking connection platforms offline as a precaution on Dec 22, 2026 following a cyberattack, disrupting statement synchronization and certain payment services at Qonto and Thémis Banque. Cegid said the banks' core systems were not directly affected. An external investigation is underway, and the company said it had not observed data exfiltration from its systems so far.</p><p>Source: <a href="https://www.tokenpost.com/news/technology/81368">TokenPost</a>.</p>]]></description>
       <enclosure url="https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/ea6d5fba560f5f6f286a8ec5f987474dbd796354f6c89e2e224bffc1d52b3bc5.webp" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>Orlando Health cyber event disrupts records, phones, and portals across hospital system</title>
       <link>https://www.wftv.com/news/local/group-chat-reveals-cyberattack-widespread-disruptions-orlando-health/VGPJE33PGJDE5KYIBWGXCQ4WNY/</link>
       <guid isPermaLink="false">orlando-health-cyber-event-paper-records-20261223055756</guid>
@@ -228,7 +260,7 @@
       <enclosure url="https://cmg-cmg-tv-10070-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FKNUKHR5AKBC3FIXRFOQBLXH6SA.jpeg?auth=31488791eb503f94050534558a2f0407b2c37976e512a64bbf18ef594cc2f09c&amp;width=1200&amp;height=630&amp;smart=true" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cmg-cmg-tv-10070-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FKNUKHR5AKBC3FIXRFOQBLXH6SA.jpeg?auth=31488791eb503f94050534558a2f0407b2c37976e512a64bbf18ef594cc2f09c&amp;width=1200&amp;height=630&amp;smart=true" alt=""/></p><p>Florida hospital system Orlando Health experienced a widespread technology outage attributed publicly to a &#x27;cyber event,&#x27; forcing staff to revert to paper-and-pen workflows after losing access to patient profiles, phone systems, and Microsoft Teams. Internal employee messages reviewed by WFTV described managers referring to the disruption as a cyberattack while cautioning staff not to disclose details to patients.</p><p>Source: <a href="https://www.wftv.com/news/local/group-chat-reveals-cyberattack-widespread-disruptions-orlando-health/VGPJE33PGJDE5KYIBWGXCQ4WNY/">WFTV</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Game marketplace itch.io discloses data breach affecting pre-April 2015 accounts</title>
       <link>https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</link>
       <guid isPermaLink="false">itchio-legacy-data-breach-20261223055400</guid>
@@ -236,7 +268,7 @@
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/23/itch-io.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/23/itch-io.jpg" alt=""/></p><p>Indie game storefront itch.io disclosed that attackers accessed an older server, stealing legacy website source code and data for accounts registered before April 2015. CEO Leaf Corcoran said current infrastructure and post-April 2015 accounts were not breached, though attackers used old access data to read some profile/earnings info, claim 575 old purchases, and access 10 accounts via old email-verification links without modifying them.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/">BleepingComputer</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>AI-assisted campaign targeted 130+ US and European aerospace and defense firms</title>
       <link>https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</link>
       <guid isPermaLink="false">ai-campaign-aerospace-defense-huntio-20261223054900</guid>
@@ -244,7 +276,7 @@
       <enclosure url="https://www.securityweek.com/wp-content/uploads/2023/11/AI_Risks.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2023/11/AI_Risks.jpg" alt=""/></p><p>Hunt.io reported that an AI-assisted operation targeted more than 130 aerospace and defense organizations across the US and Europe between October and November. Researchers discovered four exposed servers holding roughly 30,000 files detailing autonomous workflows — including a Hermes pipeline and the Artex framework — used for reconnaissance, automated exploitation, and data collection. Hunt.io shared findings with CISA and national CERTs before publication.</p><p>Source: <a href="https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/">SecurityWeek</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>DNSSEC validation flaws allowed BIND, Knot, and PowerDNS to authenticate forged answers</title>
       <link>https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</link>
       <guid isPermaLink="false">dnssec-validation-flaw-resolvers-20261223045600</guid>
@@ -252,7 +284,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg" alt=""/></p><p>Unit 42 and academic researchers from Purdue, UT Dallas, and UC Irvine disclosed DNSSEC validation flaws (CVE-2026-11721, CVE-2026-44690, CVE-2026-52688) enabling an attacker controlling only their own DNSSEC-signed domain to make vulnerable BIND, Knot Resolver, and PowerDNS Recursor servers return forged answers for nonexistent parent-zone names with the Authenticated Data (AD) flag set. All four affected resolver projects, including Unbound, shipped fixes on July 22.</p><p>Source: <a href="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html">The Hacker News</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>548 Linux kernel CVEs assigned in one day, led by 14-year-old TUN driver flaw (CVE-2026-146388)</title>
       <link>https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</link>
       <guid isPermaLink="false">linux-kernel-548-cves-tun-20261223041648</guid>
@@ -260,7 +292,7 @@
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg" alt=""/></p><p>The Linux kernel project issued 548 distinct CVE identifiers in a single day on Dec 22, 2026 — 71% more than in the previous two weeks combined — reflecting its policy of assigning CVEs after fixes land in stable branches. Highlighted among them is CVE-2026-146388, a 14-year-old TUN network driver flaw allowing unprivileged local users with namespace and virtual device permissions to read kernel memory. Stable upstream kernels released late last week include the fix, though Debian's security kernels did not yet carry it; no exploitation has been reported.</p><p>Source: <a href="https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html">The Hacker News</a>.</p>]]></description>
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>Redis confirms stolen dev-breach credentials were used for unauthorized access</title>
       <link>https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</link>
       <guid isPermaLink="false">redis-breach-stolen-credentials-reused-20261223040900</guid>
@@ -268,7 +300,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg" alt=""/></p><p>Updating its disclosure from last week&#x27;s development-systems breach, Redis confirmed that exposed credentials were used to gain unauthorized access and that it is still observing reuse attempts. Redis said it restricted the identified access, blocked automated password-guessing attempts against Redis Cloud sign-in on Monday, and has found no evidence of modified published software or additional affected customers.</p><p>Source: <a href="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html">The Hacker News</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>DarkSword and Coruna iOS exploit chains deployed on nine news sites, including Khaleej Times</title>
       <link>https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</link>
       <guid isPermaLink="false">darksword-coruna-news-sites-20261223034117</guid>
@@ -276,7 +308,7 @@
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg" alt=""/></p><p>Researchers at iVerify reported that nine news sites across the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia — including Khaleej Times — served the Coruna and DarkSword iOS exploit chains via injected CDN JavaScript iframes between late November and Dec 12, 2026. The payloads targeted iPhones running iOS 18.7.2 or earlier (iOS 26+ devices were unaffected) to steal messages, keychain passwords, and cryptocurrency wallets, also hitting sabis.net. Although the injections were removed by Dec 12, the exploit kit server remained online as of Dec 22.</p><p>Source: <a href="https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html">The Hacker News</a>.</p>]]></description>
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>Voya Financial discloses breach exposing thousands of financial advisors&#x27; data</title>
       <link>https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/</link>
       <guid isPermaLink="false">voya-financial-advisor-data-breach-20261223024000</guid>
@@ -284,7 +316,7 @@
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg" alt=""/></p><p>Fortune 500 financial services firm Voya Financial disclosed in an SEC filing that attackers gained unauthorized access to two online portals on Oct 29, 2026 and stole personal information belonging to thousands of financial advisors. Voya said the incident was contained without disrupting operations or affecting customer funds.</p><p>Sources: <a href="https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/">BleepingComputer</a>, <a href="https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/">SecurityWeek</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Scylla Cloud attacker returned using stolen credentials already deleted from Jenkins</title>
       <link>https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html</link>
       <guid isPermaLink="false">scylladb-cloud-attacker-reentry-jenkins-20261223020000</guid>
@@ -292,7 +324,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekaf8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekaf8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg" alt=""/></p><p>Incident responder NebuSec reported that the intruder behind last week&#x27;s Scylla Cloud breach re-entered on Saturday using stolen credentials ScyllaDB had deleted from Jenkins, because the issuing services still accepted them. The initial intrusion read data from 11 customers&#x27; database clusters; ScyllaDB restricted affected AWS roles on Saturday and neither firm reported customer data access during the return.</p><p>Source: <a href="https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html">The Hacker News</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Ivanti breach update: Storm-3429 added persistent Entra app secrets expiring in 2028</title>
       <link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
       <guid isPermaLink="false">ivanti-storm-3429-entra-persistence-20261223000600</guid>
@@ -300,7 +332,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg" alt=""/></p><p>Microsoft disclosed new persistence details from the Storm-3429 attack against Ivanti&#x27;s cloud ITSM platform, warning that attackers added their own client secrets (some expiring Dec 2028) to other applications inside compromised Microsoft tenants and signed in with them. In environments with Azure access, the group also retrieved storage account keys and AKS cluster admin credentials, meaning rotating the original Ivanti credential alone may not evict the attacker.</p><p>Source: <a href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html">The Hacker News</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>CCCS and ENISA flag exploited critical Trellix HX vulnerabilities (CVE-2026-13403, CVE-2026-107105, CVE-2026-107101)</title>
       <link>https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/</link>
       <guid isPermaLink="false">trellix-hx-zero-day-cccs-enisa-20261222224722</guid>
@@ -308,7 +340,7 @@
       <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2026/05/Trellix.jpeg" alt=""/></p><p>The Canadian Centre for Cyber Security warned organizations on Dec 22 about active in-the-wild exploitation of three critical vulnerabilities in Trellix HX endpoint security appliances: CVE-2026-13403 (SSRF enabling unauthenticated remote command execution), CVE-2026-107105 (auth bypass allowing arbitrary file upload), and CVE-2026-107101 (auth bypass exposing restricted data). Trellix confirmed zero-day exploitation on Dec 5 affecting a handful of customers with internet-exposed HX appliances, shipped initial patches Dec 7, and started pushing automatic updates Dec 12. The Dutch NCSC said multiple flaws were exploited and ENISA added all three CVEs to its KEV catalog; CISA has not yet added them.</p><p>Source: <a href="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/">SecurityWeek</a>.</p>]]></description>
       <enclosure url="https://www.securityweek.com/wp-content/uploads/2026/05/Trellix.jpeg" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>Singapore raises National Cyber Threat Alert Level to heightened state</title>
       <link>https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416</link>
       <guid isPermaLink="false">singapore-csa-heightened-cyber-alert-20261222220000</guid>
@@ -316,7 +348,7 @@
       <enclosure url="https://dam.mediacorp.sg/image/upload/s--iDketPBD--/c_crop,h_843,w_1500,x_0,y_85/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2021/12/17/cal_9480.jpg?itok=9W7nA7jn" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://dam.mediacorp.sg/image/upload/s--iDketPBD--/c_crop,h_843,w_1500,x_0,y_85/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2021/12/17/cal_9480.jpg?itok=9W7nA7jn" alt=""/></p><p>Following a surge in online breaches in recent months, Singapore elevated its National Cyber Threat Alert Level to a heightened state of alert on Dec 23. In an open letter to business leaders, Cyber Security Agency of Singapore (CSA) chief executive Gwenda Fong urged boards and CEOs to immediately review cyber defenses and close gaps rather than waiting for the next audit or budget cycle.</p><p>Source: <a href="https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416">CNA</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Adobe patches two critical CVSS 9.9 RCE flaws in Experience Manager Forms (APSB26-240)</title>
       <link>https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-119016/</link>
       <guid isPermaLink="false">adobe-aem-forms-apsb26-240-20261222181000</guid>
@@ -324,28 +356,28 @@
       <enclosure url="https://brandefense.io/wp-content/uploads/2026/12/pcpub-cover-55022-1024x683.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://brandefense.io/wp-content/uploads/2026/12/pcpub-cover-55022-1024x683.webp" alt=""/></p><p>Adobe published security bulletin APSB26-240 on Dec 22, 2026 PT addressing two critical CVSS 3.1 9.9 vulnerabilities in Adobe Experience Manager (AEM) 6.5 LTS Forms OSGi, AEM 6.5 Forms OSGi, and AEM Forms Cloud Service. Both flaws—CVE-2026-119016 (deserialization of untrusted data, CWE-502) and CVE-2026-121278 (path traversal, CWE-22)—can lead to arbitrary code execution over the network by a low-privileged attacker without user interaction.</p><p>No confirmed in-the-wild exploitation is reported; defenders should inventory reachable AEM Forms OSGi deployments and apply Adobe&rsquo;s fixes. See the <a href="https://helpx.adobe.com/security/products/experience-manager/apsb26-240.html">Adobe APSB26-240 bulletin</a>, <a href="https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-119016/">CVE-2026-119016 analysis</a>, and <a href="https://www.secure.com/cve/cve-2026-121278">CVE-2026-121278 record</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>CISA adds exploited Apple iOS/iPadOS MobileBackup flaw (CVE-2026-145459) to KEV</title>
       <link>https://support.apple.com/en-us/150281</link>
       <guid isPermaLink="false">apple-ios-cve-2026-145459-kev-20261222170750</guid>
       <pubDate>Tue, 22 Dec 2026 17:07:50 -0800</pubDate>
       <description><![CDATA[<p>CISA added Apple iOS and iPadOS vulnerability CVE-2026-145459 to its Known Exploited Vulnerabilities catalog on Dec 22, 2026, setting a Dec 25, 2026 federal remediation deadline with forensic triage required. The MobileBackup SQLite database flaw (CWE-89) allows arbitrary code execution when processing a maliciously crafted SQLite database during backup.</p><p>Apple fixed the flaw in iOS 27.3.1 and iPadOS 27.3.1 by restricting the folders where SQLite databases are processed during backup, noting reports of targeted exploitation against specific individuals. Review <a href="https://support.apple.com/en-us/150281">Apple&rsquo;s security advisory</a> and the <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145459">NVD record</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>CISA adds ServiceNow AI Platform sandbox escape (CVE-2026-138442) to KEV</title>
       <link>https://support.servicenow.com/kb?id=kb_article_view&amp;sysparm_article=KB3241765</link>
       <guid isPermaLink="false">servicenow-cve-2026-138442-kev-20261222</guid>
       <pubDate>Tue, 22 Dec 2026 17:07:50 -0800</pubDate>
       <description><![CDATA[<p>Following its initial Dec 17 disclosure, CISA added ServiceNow AI Platform flaw CVE-2026-138442 to its Known Exploited Vulnerabilities catalog on Dec 22, 2026, with a Dec 25, 2026 remediation deadline and forensic triage required. The unsafe reflection vulnerability (CWE-470) lets an unauthenticated remote attacker bypass script sandbox restrictions and execute arbitrary code.</p><p>Affected organizations should apply ServiceNow&rsquo;s mitigations and review internet exposure under BOD 26-04 guidance. Details are in <a href="https://support.servicenow.com/kb?id=kb_article_view&amp;sysparm_article=KB3241765">ServiceNow KB3241765</a> and the <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-138442">NVD entry</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>CSG confirmed Dec 18, 2026 PT that a sophisticated, AI-assisted cyberattack forced it to take systems offline, disrupting CSG Forte payment and…</title>
       <link>https://www.csgi.com/csg-service-update</link>
       <guid isPermaLink="false">csg-forte-cyberattack-billing-disruption-20261222</guid>
       <pubDate>Tue, 22 Dec 2026 17:01:00 -0800</pubDate>
       <description><![CDATA[<p>CSG confirmed Dec 18, 2026 PT that a sophisticated, AI-assisted cyberattack forced it to take systems offline, disrupting CSG Forte payment and billing services since late Dec 16, 2026 PT for customers and the businesses and consumers they serve. CSG said Dec 22, 2026 at 2:15 PM PT services have been returning in stages since Dec 20, 2026 PT, timing varies by customer/platform, and it is working with the FBI and outside specialists; whether customer data was taken remains unconfirmed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant nationwide billing/payment processor cyberattack with multi-day disruption, below breaking bar; discovered this run, not previously deduped, Dec 22 primary update</p><p><b>Affected:</b> CSG/CSG Forte customers (not all) and downstream businesses/consumers; billing, ordering and payment services degraded</p><p><b>Exploitation evidence:</b> CSG primary service-update page Dec 22, 2026 5:15 PM EST; CSG Dec 18 statement via reporting described sophisticated AI-assisted attack, systems taken offline, FBI collaboration Dec 19</p><p><b>Patch remediation:</b> Staged restoration since Dec 20, 2026 PT; affected customers contacted directly; monitor CSG service update page</p><p><b>Primary url:</b> https://www.csgi.com/csg-service-update</p><p><b>Dedup subject key:</b> csg-forte-cyberattack-20261222</p><p>Source: <a href="https://www.csgi.com/csg-service-update">csgi.com</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Unconfirmed: Four Erkapharm Group pharmacy chains in Russia — Doctor Stoletov, Samson-Pharma, Ozerki and Superapteka — suspended in-store and online…</title>
       <link>https://www.cyberbreachnet.com/news/suspected-cyberattack-disrupts-major-russian-pharmacy-chains</link>
       <guid isPermaLink="false">erkapharm-pharmacy-suspected-cyberattack-20261222</guid>
@@ -353,7 +385,7 @@
       <enclosure url="https://cms.therecord.media/uploads/Pharmacy_8f1f9b0058.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cms.therecord.media/uploads/Pharmacy_8f1f9b0058.jpg" alt=""/></p><p>Unconfirmed: Four Erkapharm Group pharmacy chains in Russia — Doctor Stoletov, Samson-Pharma, Ozerki and Superapteka — suspended in-store and online operations in Moscow and St. Petersburg after outages first reported Dec 21, 2026 PT, with websites/apps still inaccessible Dec 22, 2026 PT. Sources close to Erkapharm told Vademecum a cyberattack caused the outage, but Erkapharm has not confirmed an attack, no group was identified, and no data exposure was reported; the group runs 1,100+ stores nationwide.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant suspected cyberattack disrupting major pharmacy chains, below breaking bar; single-source attribution marked unconfirmed; discovered this run, not previously deduped</p><p><b>Affected:</b> Doctor Stoletov, Samson-Pharma, Ozerki, Superapteka stores/websites/apps in Moscow and St. Petersburg; Erkapharm 1,100+ stores nationwide, affected count undisclosed</p><p><b>Exploitation evidence:</b> Reporting Dec 22, 2026 citing Vademecum sources close to Erkapharm; company cited technical issues, no confirmation</p><p><b>Patch remediation:</b> No public recovery timeline as of Dec 22, 2026 PT</p><p><b>Primary url:</b> https://www.cyberbreachnet.com/news/suspected-cyberattack-disrupts-major-russian-pharmacy-chains</p><p><b>Dedup subject key:</b> erkapharm-pharmacy-suspected-cyberattack-20261222</p><p>Source: <a href="https://www.cyberbreachnet.com/news/suspected-cyberattack-disrupts-major-russian-pharmacy-chains">cyberbreachnet.com</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Paribu cryptocurrency exchange loses $13.6M in hot wallet breach; $9.9M unmoved</title>
       <link>https://bitquery.io/investigations/paribu-hack</link>
       <guid isPermaLink="false">paribu-hot-wallet-hack-20261222160000</guid>
@@ -361,7 +393,7 @@
       <description><![CDATA[<p><img src="https://bitquery.io/investigations/paribu-hack/cover.png" alt=""/></p><p>Turkish cryptocurrency exchange Paribu suffered an estimated $13.6 million hot wallet breach on Dec 22, 2026, according to Bitquery's on-chain investigation and Paribu disclosures. After spending 66 minutes sending gas funds to 41 new wallets, the attacker executed 16 of 18 visible thefts across four blockchains in 96 seconds. As of Bitquery's analysis, roughly $9.9 million (73% of the stolen funds) remained unmoved in 17 wallets.</p><p>Source: <a href="https://bitquery.io/investigations/paribu-hack">Bitquery</a>.</p>]]></description>
       <enclosure url="https://bitquery.io/investigations/paribu-hack/cover.png" type="image/jpeg" length="0" />
     </item>
-    <item>
+<item>
       <title>Dicker Data confirmed Dec 22, 2026 PT that attackers breached its Microsoft Cloud Solution Provider management environments Dec 19-20, 2026…</title>
       <link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link>
       <guid isPermaLink="false">dicker-data-microsoft-csp-breach-20261222</guid>
@@ -369,43 +401,13 @@
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg" alt=""/></p><p>Dicker Data confirmed Dec 22, 2026 PT that attackers breached its Microsoft Cloud Solution Provider management environments Dec 19-20, 2026, targeting 62 tenancies managed by 53 partners and successfully accessing several. Using stolen credentials and Temporary Access Passes to bypass MFA, they used delegated admin access to create accounts, assign admin privileges and reset passwords; no data theft has been found yet and affected partners were notified.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant supply-chain/MSP cloud breach below breaking bar; reported Dec 22 PT, discovered this run, not previously deduped</p><p><b>Affected:</b> 62 Microsoft tenancies managed by 53 Dicker Data partners targeted; several accessed</p><p><b>Exploitation evidence:</b> Dicker Data confirmation via BleepingComputer Dec 22, 2026 16:25 ET; intrusion Dec 19-20, stolen credentials + Temporary Access Pass MFA bypass, rogue admin creation</p><p><b>Patch remediation:</b> Audit tenants for zz/zed/gdapops usernames, rogue admins/app registrations/password resets; revoke sessions, rotate credentials, restrict TAP creation</p><p><b>Primary url:</b> https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</p><p><b>Dedup subject key:</b> dicker-data-microsoft-csp-breach-20261222</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/">bleepingcomputer.com</a>.</p>]]></description>
     </item>
-    <item>
+<item>
       <title>Britain's governing Labour Party confirmed Dec 22, 2026 PT that some members' and supporters' personal data on secondary digital party systems was…</title>
       <link>https://www.cyberbreachnet.com/news/uk-labour-party-confirms-member-data-accessed-in-cyber-incident</link>
       <guid isPermaLink="false">uk-labour-party-member-data-breach-20261222</guid>
       <pubDate>Tue, 22 Dec 2026 15:01:00 -0800</pubDate>
       <enclosure url="https://cms.therecord.media/uploads/uk_labour_party_logo_98e248cfa5.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cms.therecord.media/uploads/uk_labour_party_logo_98e248cfa5.jpg" alt=""/></p><p>Britain's governing Labour Party confirmed Dec 22, 2026 PT that some members' and supporters' personal data on secondary digital party systems was accessed in a cyber incident first disclosed Dec 9, 2026, which forced campaigning and membership tools offline. Labour says main membership/donation systems and their financial data were not improperly accessed, has reported the incident to the NCSC, ICO and police, and will write to affected people in January 2027 with full details; the number affected is undisclosed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach at UK governing party confirmed Dec 22 PT; below breaking bar; discovered this run, not previously deduped</p><p><b>Affected:</b> Undisclosed number of Labour members/supporters; limited personal data on secondary systems</p><p><b>Exploitation evidence:</b> Labour member email Dec 22, 2026 seen by Recorded Future News; incident disclosed Dec 9, tools taken offline, NCSC/ICO/police notified</p><p><b>Patch remediation:</b> Affected members: treat unexpected emails/texts/calls with caution, especially credential or recovery-code requests; await January details</p><p><b>Primary url:</b> https://www.cyberbreachnet.com/news/uk-labour-party-confirms-member-data-accessed-in-cyber-incident</p><p><b>Dedup subject key:</b> uk-labour-party-member-data-breach-20261222</p><p>Source: <a href="https://www.cyberbreachnet.com/news/uk-labour-party-confirms-member-data-accessed-in-cyber-incident">cyberbreachnet.com</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>ZeroBEC disclosed Dec 22, 2026 PT a previously unreported adversary-in-the-middle phishing kit, Demon Cookies, used to take over Microsoft 365…</title>
-      <link>https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</link>
-      <guid isPermaLink="false">demon-cookies-aitm-phishing-kit-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 15:01:00 -0800</pubDate>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1700-nu-rw-lo-l85-e365/ms365-deamon.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1700-nu-rw-lo-l85-e365/ms365-deamon.jpg" alt=""/></p><p>ZeroBEC disclosed Dec 22, 2026 PT a previously unreported adversary-in-the-middle phishing kit, Demon Cookies, used to take over Microsoft 365 accounts despite MFA, first seen in a Dec 11, 2026 Adobe Sign-lure campaign. Victims pass a fake locally-generated verification code then sign in on a lookalike Microsoft 365 page; ZeroBEC found two near-simultaneous sign-ins for one compromised account and admin panels in seven countries.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> New AitM phishing kit with confirmed account compromise below breaking bar; disclosed Dec 22 PT, discovered this run, not previously deduped</p><p><b>Affected:</b> Microsoft 365 users targeted by Adobe Sign lures; at least one account compromised</p><p><b>Exploitation evidence:</b> ZeroBEC primary research via The Hacker News Dec 22, 2026; campaign Dec 11, second sign-in from France IP hosting v3.5.9 panel, six more panels identified</p><p><b>Patch remediation:</b> Require phishing-resistant MFA for admins, hunt Entra sign-ins from panel infrastructure and fake Adobe Sign lures since Dec 11, revoke sessions for clickers</p><p><b>Primary url:</b> https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</p><p><b>Dedup subject key:</b> demon-cookies-aitm-phishing-kit-20261222</p><p>Source: <a href="https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html">thehackernews.com</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Sompo Japan Insurance warns third-party survey breach exposed up to 27.57 million customer records</title>
-      <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
-      <guid isPermaLink="false">sompo-japan-scala-breach-20261222170750</guid>
-      <pubDate>Tue, 22 Dec 2026 14:32:06 -0800</pubDate>
-      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg" alt=""/></p><p>Sompo Japan Insurance disclosed that unauthorized access to servers hosting its &ldquo;i-entry&rdquo; survey system, operated by third-party provider Scala Communications, may have exposed up to 27.57 million customer data records. The breach occurred Dec 4, 2026 and is separate from the Oct 7 Scala incident involving Sompo&rsquo;s &ldquo;i-ask&rdquo; inquiry system.</p><p>Affected records include names, contact details, dates of birth, policy numbers, and 960,000 free-text survey responses that may contain health information. Sompo said bank account numbers, credit cards, and Japanese national ID numbers were not exposed, its internal systems were not compromised, and no misuse or public leak has been observed so far. Read more at <a href="https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/">BleepingComputer</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Google patches zero-click RCS RCE exploit chain in Google Messages</title>
-      <link>https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages</link>
-      <guid isPermaLink="false">google-messages-zero-click-rce-20261222170750</guid>
-      <pubDate>Tue, 22 Dec 2026 14:10:44 -0800</pubDate>
-      <description><![CDATA[<p>Researcher Gabriele Digregorio of Tower of Hanoi detailed a zero-click remote code execution chain in Google Messages using crafted RCS attachments to trigger path traversal, execute attacker code inside an embedded TinyScheme interpreter, and chain a heap out-of-bounds write for native code execution. Google patched the chain, removed TinyScheme from the app, and awarded a $5,000 bounty.</p><p>No active exploitation in the wild has been reported, and the researcher is keeping the proof-of-concept exploit private for now with plans to release it in the coming weeks. See the report on <a href="https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages">Dark Reading</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Wordfence disclosed Dec 21, 2026 PT an unauthenticated arbitrary-file-upload-to-RCE flaw in the Bricksforge WordPress plugin (CVE-2026-147724, CVSS…</title>
-      <link>https://www.wordfence.com/threat-intel/vulnerabilities/id/5bd39b84-0798-4b15-93fa-701bcaa99dac?source=cve</link>
-      <guid isPermaLink="false">bricksforge-cve-2026-147724-exploitation-attempts-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 14:01:00 -0800</pubDate>
-      <description><![CDATA[<p>Wordfence disclosed Dec 21, 2026 PT an unauthenticated arbitrary-file-upload-to-RCE flaw in the Bricksforge WordPress plugin (CVE-2026-147724, CVSS 9.8) affecting versions through 4.1.0, and by Dec 22, 2026 PT reported dozens of blocked attack attempts in the prior 24 hours; no confirmed compromise was established. Sites using Bricksforge with public Pro Forms accepting ZIP uploads should update to 4.1.1 immediately and inspect wp-content/uploads/bricksforge/models/ for PHP webshells.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Exploited-attempt critical unauthenticated RCE below breaking bar; discovered this run, disclosed Dec 21 PT, not previously deduped</p><p><b>Affected:</b> WordPress sites running Bricksforge &amp;lt;=4.1.0, especially public Pro Forms accepting ZIP uploads</p><p><b>Exploitation evidence:</b> Wordfence telemetry reported 33-39 blocked attacks in 24h as of Dec 22, 2026 PT (counts vary by report); attempts, not confirmed compromise; not in CISA KEV 2026.12.22</p><p><b>Patch remediation:</b> Update to Bricksforge 4.1.1+; deny PHP execution in wp-content/uploads/; hunt uploads/bricksforge/models/ and logs</p><p><b>Primary url:</b> https://www.wordfence.com/threat-intel/vulnerabilities/id/5bd39b84-0798-4b15-93fa-701bcaa99dac?source=cve</p><p><b>Dedup subject key:</b> cve-2026-147724-bricksforge</p><p>Source: <a href="https://www.wordfence.com/threat-intel/vulnerabilities/id/5bd39b84-0798-4b15-93fa-701bcaa99dac?source=cve">wordfence.com</a>.</p>]]></description>
     </item>
   </channel>
 </rss>
