@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 17:09:59 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:04:13 -0800</lastBuildDate>
     <item>
   <title>NVIDIA Dynamo bulletin discloses 13 flaws, led by CVSS 9.8 unauthenticated RCE (CVE-2026-67467) as PoC surfaces</title>
   <link>https://github.com/NVIDIA/product-security/tree/main/2026/5916</link>
@@ -74,6 +74,14 @@
 <p>Palo Alto Networks Unit 42 published threat intelligence on December 23, 2026 detailing a coordinated fake Windows software campaign tracked between October 24 and December 15 across 352 historical guide pages, six rotating redirect domains, and 13 release repositories on a hosted source-code platform.</p>
 <p>Captures taken roughly 30 hours apart on the same release path swapped SalatStealer for Remus inside Software.zip while keeping nine decoy file hashes unchanged, and two days later delivered a third installer carrying a ZINCCASK configuration. A separate November 5 branch dropped a child binary that established Startup\JavaUpdate.lnk persistence and communicated over TCP port 30.</p>
 <p>Sources: <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-Campaign-switches-from-SalatStealer-to-Remus.txt">Unit 42 Timely Threat Intel (GitHub)</a> and <a href="https://x.com/Unit42_Intel/status/2135855726085968294">@Unit42_Intel on X</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Unconfirmed: MetaEncryptor claims 169GB data theft from UK digital forensics firm Detego Global</title>
+      <link>https://www.hookphish.com/blog/ransomware-group-metaencryptor-hits-detego-global/</link>
+      <guid isPermaLink="false">detego-global-metaencryptor-20261223180413</guid>
+      <pubDate>Wed, 23 Dec 2026 13:42:13 -0800</pubDate>
+      <enclosure url="https://www.hookphish.com/wp-content/uploads/feeds/hookphish-post-1798077022-ransomware-group-metaencryptor-hits-detego-global.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.hookphish.com/wp-content/uploads/feeds/hookphish-post-1798077022-ransomware-group-metaencryptor-hits-detego-global.jpg" alt=""/></p><p>The MetaEncryptor extortion group listed UK digital forensics firm Detego Global on its leak site on December 23, 2026 (around 1:42 PM PT), claiming to have stolen 169 GB of data from an incident dated December 22. Detego Global supplies digital forensics and case management tools to military, law enforcement, intelligence, and enterprise organizations.</p><p>The claim has not been independently confirmed by Detego Global. Sources: <a href="https://www.hookphish.com/blog/ransomware-group-metaencryptor-hits-detego-global/">HookPhish incident record</a> and <a href="https://breachnews.com/">BreachNews</a>.</p>]]></description>
     </item>
 <item>
       <title>MoneyGram agrees to $5 million New York DFS settlement over 2024 cyberattack</title>
@@ -204,6 +212,14 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg" alt=""/></p><p>MongoDB disclosed CVE-2026-155101 (CVSS 9.8 under v3.1, 9.3 under v4.0), a Unicode case-handling mismatch in Ops Manager&#x27;s password reset feature that lets an unauthenticated attacker reset another local user account&#x27;s password, including the Global Owner. It affects Ops Manager 8.0.0–8.0.29 and 9.0.0–9.0.3 when self-registration is enabled, which MongoDB calls the default. No public fixed version is listed yet, and no in-the-wild exploitation or CISA KEV listing has been reported; administrators are urged to check mms.user.invitationOnly.</p><p>Sources: <a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">The Hacker News</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155101">NVD CVE-2026-155101</a>.</p>]]></description>
     </item>
+    <item>
+      <title>YOOtheme Pro for Joomla patches critical unauthenticated GraphQL RCE (CVE-2026-154967)</title>
+      <link>https://mysites.guru/blog/yootheme-pro-5-0-60-security-release/</link>
+      <guid isPermaLink="false">yootheme-pro-cve-2026-154967-20261223180413</guid>
+      <pubDate>Wed, 23 Dec 2026 08:07:58 -0800</pubDate>
+      <enclosure url="https://mysites.guru/img/og/blog/yootheme-pro-5-0-60-security-release.png?v=20261116" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://mysites.guru/img/og/blog/yootheme-pro-5-0-60-security-release.png?v=20261116" alt=""/></p><p>YOOtheme patched CVE-2026-154967 (CVSS 4.0: 9.3 Critical) in YOOtheme Pro for Joomla versions 4.5.37 and 5.0.60 on December 23, 2026. Insufficient validation of directives in GraphQL layout queries, combined with customizer preview handling, allowed unauthenticated attackers to execute arbitrary PHP functions on affected 4.5.0–4.5.36 and 5.0.0–5.0.59 installations.</p><p>No widespread active exploitation has been reported so far, and administrators are urged to upgrade immediately. Sources: <a href="https://mysites.guru/blog/yootheme-pro-5-0-60-security-release/">mySites.guru</a>, <a href="https://yootheme.com/support/yootheme-pro/changelog">YOOtheme Pro changelog</a>, and <a href="https://www.cve.org/CVERecord?id=CVE-2026-154967">CVE-2026-154967</a>.</p>]]></description>
+    </item>
 <item>
       <title>Grafana patches critical SQL Expressions flaw (CVE-2026-142621) allowing Viewer-to-RCE</title>
       <link>https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</link>
@@ -251,6 +267,14 @@
       <pubDate>Wed, 23 Dec 2026 06:33:00 -0800</pubDate>
       <description><![CDATA[<p><img src="https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/ea6d5fba560f5f6f286a8ec5f987474dbd796354f6c89e2e224bffc1d52b3bc5.webp" alt=""/></p><p>French accounting and payroll software provider Cegid took its CRB and CSB banking connection platforms offline as a precaution on Dec 22, 2026 following a cyberattack, disrupting statement synchronization and certain payment services at Qonto and Thémis Banque. Cegid said the banks' core systems were not directly affected. An external investigation is underway, and the company said it had not observed data exfiltration from its systems so far.</p><p>Source: <a href="https://www.tokenpost.com/news/technology/81368">TokenPost</a>.</p>]]></description>
       <enclosure url="https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/ea6d5fba560f5f6f286a8ec5f987474dbd796354f6c89e2e224bffc1d52b3bc5.webp" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Milvus discloses critical management-port auth bypass (CVE-2026-158813, CVSS 9.8)</title>
+      <link>https://github.com/milvus-io/milvus/security/advisories/GHSA-v48h-wg8v-4qxq</link>
+      <guid isPermaLink="false">milvus-cve-2026-158813-20261223180413</guid>
+      <pubDate>Wed, 23 Dec 2026 06:15:32 -0800</pubDate>
+      <enclosure url="https://opengraph.githubassets.com/c4fd18c2133a1e0172ca0b00806ac1bc33e682dc9f3a3868407c7c6b0e3e701e/milvus-io/milvus/security/advisories/GHSA-v48h-wg8v-4qxq" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://opengraph.githubassets.com/c4fd18c2133a1e0172ca0b00806ac1bc33e682dc9f3a3868407c7c6b0e3e701e/milvus-io/milvus/security/advisories/GHSA-v48h-wg8v-4qxq" alt=""/></p><p>Milvus published GHSA-v48h-wg8v-4qxq (CVE-2026-158813, CVSS 3.1: 9.8 Critical / CVSS 4.0: 9.3) affecting vector database versions 2.6.16 before 2.6.25 and 3.0.0 before 3.0.3. Missing authentication in HandleAlterConfig() lets unauthenticated attackers who can reach management port 9091 write arbitrary etcd configuration keys via /management/config/alter, potentially disabling authorizationEnabled, changing superUsers, and redirecting access logs.</p><p>No widespread active exploitation is confirmed; upgrade to 2.6.25 or 3.0.3 and restrict access to port 9091. Sources: <a href="https://github.com/milvus-io/milvus/security/advisories/GHSA-v48h-wg8v-4qxq">Milvus advisory GHSA-v48h-wg8v-4qxq</a> and <a href="https://www.cve.org/CVERecord?id=CVE-2026-158813">CVE-2026-158813</a>.</p>]]></description>
     </item>
 <item>
       <title>Orlando Health cyber event disrupts records, phones, and portals across hospital system</title>
@@ -384,30 +408,6 @@
       <pubDate>Tue, 22 Dec 2026 17:01:00 -0800</pubDate>
       <enclosure url="https://cms.therecord.media/uploads/Pharmacy_8f1f9b0058.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cms.therecord.media/uploads/Pharmacy_8f1f9b0058.jpg" alt=""/></p><p>Unconfirmed: Four Erkapharm Group pharmacy chains in Russia — Doctor Stoletov, Samson-Pharma, Ozerki and Superapteka — suspended in-store and online operations in Moscow and St. Petersburg after outages first reported Dec 21, 2026 PT, with websites/apps still inaccessible Dec 22, 2026 PT. Sources close to Erkapharm told Vademecum a cyberattack caused the outage, but Erkapharm has not confirmed an attack, no group was identified, and no data exposure was reported; the group runs 1,100+ stores nationwide.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant suspected cyberattack disrupting major pharmacy chains, below breaking bar; single-source attribution marked unconfirmed; discovered this run, not previously deduped</p><p><b>Affected:</b> Doctor Stoletov, Samson-Pharma, Ozerki, Superapteka stores/websites/apps in Moscow and St. Petersburg; Erkapharm 1,100+ stores nationwide, affected count undisclosed</p><p><b>Exploitation evidence:</b> Reporting Dec 22, 2026 citing Vademecum sources close to Erkapharm; company cited technical issues, no confirmation</p><p><b>Patch remediation:</b> No public recovery timeline as of Dec 22, 2026 PT</p><p><b>Primary url:</b> https://www.cyberbreachnet.com/news/suspected-cyberattack-disrupts-major-russian-pharmacy-chains</p><p><b>Dedup subject key:</b> erkapharm-pharmacy-suspected-cyberattack-20261222</p><p>Source: <a href="https://www.cyberbreachnet.com/news/suspected-cyberattack-disrupts-major-russian-pharmacy-chains">cyberbreachnet.com</a>.</p>]]></description>
-    </item>
-<item>
-      <title>Paribu cryptocurrency exchange loses $13.6M in hot wallet breach; $9.9M unmoved</title>
-      <link>https://bitquery.io/investigations/paribu-hack</link>
-      <guid isPermaLink="false">paribu-hot-wallet-hack-20261222160000</guid>
-      <pubDate>Tue, 22 Dec 2026 16:00:00 -0800</pubDate>
-      <description><![CDATA[<p><img src="https://bitquery.io/investigations/paribu-hack/cover.png" alt=""/></p><p>Turkish cryptocurrency exchange Paribu suffered an estimated $13.6 million hot wallet breach on Dec 22, 2026, according to Bitquery's on-chain investigation and Paribu disclosures. After spending 66 minutes sending gas funds to 41 new wallets, the attacker executed 16 of 18 visible thefts across four blockchains in 96 seconds. As of Bitquery's analysis, roughly $9.9 million (73% of the stolen funds) remained unmoved in 17 wallets.</p><p>Source: <a href="https://bitquery.io/investigations/paribu-hack">Bitquery</a>.</p>]]></description>
-      <enclosure url="https://bitquery.io/investigations/paribu-hack/cover.png" type="image/jpeg" length="0" />
-    </item>
-<item>
-      <title>Dicker Data confirmed Dec 22, 2026 PT that attackers breached its Microsoft Cloud Solution Provider management environments Dec 19-20, 2026…</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</link>
-      <guid isPermaLink="false">dicker-data-microsoft-csp-breach-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 15:01:00 -0800</pubDate>
-      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg" alt=""/></p><p>Dicker Data confirmed Dec 22, 2026 PT that attackers breached its Microsoft Cloud Solution Provider management environments Dec 19-20, 2026, targeting 62 tenancies managed by 53 partners and successfully accessing several. Using stolen credentials and Temporary Access Passes to bypass MFA, they used delegated admin access to create accounts, assign admin privileges and reset passwords; no data theft has been found yet and affected partners were notified.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant supply-chain/MSP cloud breach below breaking bar; reported Dec 22 PT, discovered this run, not previously deduped</p><p><b>Affected:</b> 62 Microsoft tenancies managed by 53 Dicker Data partners targeted; several accessed</p><p><b>Exploitation evidence:</b> Dicker Data confirmation via BleepingComputer Dec 22, 2026 16:25 ET; intrusion Dec 19-20, stolen credentials + Temporary Access Pass MFA bypass, rogue admin creation</p><p><b>Patch remediation:</b> Audit tenants for zz/zed/gdapops usernames, rogue admins/app registrations/password resets; revoke sessions, rotate credentials, restrict TAP creation</p><p><b>Primary url:</b> https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/</p><p><b>Dedup subject key:</b> dicker-data-microsoft-csp-breach-20261222</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/">bleepingcomputer.com</a>.</p>]]></description>
-    </item>
-<item>
-      <title>Britain's governing Labour Party confirmed Dec 22, 2026 PT that some members' and supporters' personal data on secondary digital party systems was…</title>
-      <link>https://www.cyberbreachnet.com/news/uk-labour-party-confirms-member-data-accessed-in-cyber-incident</link>
-      <guid isPermaLink="false">uk-labour-party-member-data-breach-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 15:01:00 -0800</pubDate>
-      <enclosure url="https://cms.therecord.media/uploads/uk_labour_party_logo_98e248cfa5.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cms.therecord.media/uploads/uk_labour_party_logo_98e248cfa5.jpg" alt=""/></p><p>Britain's governing Labour Party confirmed Dec 22, 2026 PT that some members' and supporters' personal data on secondary digital party systems was accessed in a cyber incident first disclosed Dec 9, 2026, which forced campaigning and membership tools offline. Labour says main membership/donation systems and their financial data were not improperly accessed, has reported the incident to the NCSC, ICO and police, and will write to affected people in January 2027 with full details; the number affected is undisclosed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach at UK governing party confirmed Dec 22 PT; below breaking bar; discovered this run, not previously deduped</p><p><b>Affected:</b> Undisclosed number of Labour members/supporters; limited personal data on secondary systems</p><p><b>Exploitation evidence:</b> Labour member email Dec 22, 2026 seen by Recorded Future News; incident disclosed Dec 9, tools taken offline, NCSC/ICO/police notified</p><p><b>Patch remediation:</b> Affected members: treat unexpected emails/texts/calls with caution, especially credential or recovery-code requests; await January details</p><p><b>Primary url:</b> https://www.cyberbreachnet.com/news/uk-labour-party-confirms-member-data-accessed-in-cyber-incident</p><p><b>Dedup subject key:</b> uk-labour-party-member-data-breach-20261222</p><p>Source: <a href="https://www.cyberbreachnet.com/news/uk-labour-party-confirms-member-data-accessed-in-cyber-incident">cyberbreachnet.com</a>.</p>]]></description>
     </item>
   </channel>
 </rss>
