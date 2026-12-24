@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 09:18:21 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:19:14 -0800</lastBuildDate>
     <item>
       <title>PaperCut warned Dec 24, 2026 PT that complex AI-generated multi-step exploit chains are being used in targeted attacks on internet-facing PaperCut…</title>
       <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
@@ -45,6 +45,14 @@
       <guid isPermaLink="false">movable-type-cve-2026-139968-exploited-20261224</guid>
       <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>Japan Vulnerability Notes updated JVN#87281170 on Dec 24, 2026 JST to add that attacks exploiting Movable Type CVE-2026-139968 have been observed, a third Movable Type flaw under attack alongside the two CISA added to KEV Dec 23. CVE-2026-139968 (CVSS 4.0 9.3) lets unauthenticated attackers run arbitrary Perl code via the Listing Framework in mt.cgi/mt-data-api.cgi, affecting versions from 5.1 onward.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material new exploitation evidence for distinct critical RCE not in KEV; below breaking bar</p><p><b>Affected:</b> Movable Type 5.1+ incl. 9.3.2/9.0.12/8.8.8 and Premium; Cloud already patched Dec 22</p><p><b>Exploitation evidence:</b> JVN#87281170 updated Dec 24 JST: developer states attacks exploiting CVE-2026-139968 and CVE-2026-144980 observed</p><p><b>Patch remediation:</b> Upgrade to 9.3.3/9.0.13/8.8.9 (Premium 9.3.3/9.0.13/2.21) or restrict mt.cgi and mt-data-api.cgi to trusted IPs</p><p><b>Primary url:</b> https://jvn.jp/en/jp/JVN87281170/index.html</p><p><b>Dedup subject key:</b> cve-2026-139968-movable-type-exploited</p><p>Source: <a href="https://jvn.jp/en/jp/JVN87281170/index.html">jvn.jp</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Guardio Labs reported Dec 24, 2026 PT that the QuickFetch/PartyLine card-skimming operation now spans more than 300 payment pages in eight countries…</title>
+      <link>http://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</link>
+      <guid isPermaLink="false">partyline-quickfetch-skimmer-300-pages-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1700-nu-rw-lo-l85-e365/payment-skimmer.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1700-nu-rw-lo-l85-e365/payment-skimmer.jpg" alt=""/></p><p>Guardio Labs reported Dec 24, 2026 PT that the QuickFetch/PartyLine card-skimming operation now spans more than 300 payment pages in eight countries, including tax, utility, parking-fine, and social security portals and a platform behind 220+ furniture stores, a major expansion from the DigiCert/Barnes &amp;amp; Noble compromises reported Dec 23. Guardio counted over 1.69 million loader requests Nov 10-Dec 18, 2026, with new deployments this week.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material scope expansion of confirmed skimmer campaign to 300+ payment pages; below breaking bar</p><p><b>Affected:</b> 300+ payment pages in 8 countries; card number, expiry, CVV, name, email, phone, address at risk</p><p><b>Exploitation evidence:</b> Guardio Labs via The Hacker News Dec 24; Sansec tracks actor as QuickFetch, active since at least June 2026</p><p><b>Patch remediation:</b> Search pages for injector, audit hosted libraries/scripts, monitor WebRTC UDP 40000, pin/verify dependencies, restrict dynamic code execution</p><p><b>Primary url:</b> http://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</p><p><b>Dedup subject key:</b> partyline-quickfetch-skimmer-scope-20261224</p><p>Source: <a href="http://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html">thehackernews.com</a>.</p>]]></description>
     </item>
     <item>
   <title>Bank of India, CSB Bank, and SBI Life disclose suspected cyber incidents in India</title>
