@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 09:15:45 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:16:19 -0800</lastBuildDate>
     <item>
       <title>PaperCut warned Dec 24, 2026 PT that complex AI-generated multi-step exploit chains are being used in targeted attacks on internet-facing PaperCut…</title>
       <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
@@ -15,6 +15,14 @@
       <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg" alt=""/></p><p>PaperCut warned Dec 24, 2026 PT that complex AI-generated multi-step exploit chains are being used in targeted attacks on internet-facing PaperCut NG/MF servers, including current 26.0.7 and 25.0.14. Fixes 26.0.8 and 25.0.15 are scheduled Dec 28, 2026 at 23:00 UTC; until then PaperCut urges taking internet-facing servers offline and hunting for rogue admins, plugins, and tampered logs.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Actively exploited zero-day chain in widely deployed print servers, patch not yet out; below breaking bar, no mass exploitation confirmed</p><p><b>Affected:</b> PaperCut NG/MF incl. 26.0.7/25.0.14; v24 and earlier cannot be backported; Hive/Pocket/Mobility Print/Print Deploy not affected</p><p><b>Exploitation evidence:</b> PaperCut Dec 24 advisory via BleepingComputer/THN: confidential briefings from security intelligence groups and Anthropic; targeted exploitation of internet-reachable servers</p><p><b>Patch remediation:</b> Block internet access/take offline until Dec 28 23:00 UTC, then upgrade to 26.0.8/25.0.15; check rogue admins, lib-ext plugins, log tampering, outbound connections</p><p><b>Primary url:</b> https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</p><p><b>Dedup subject key:</b> papercut-ng-mf-ai-zero-day-20261224</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/">bleepingcomputer.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>KFC Japan disclosed Dec 23, 2026 JST (reported Dec 24, 6:00 AM PT) that hackers breached a third-party cloud analytics service on Dec 18, 2026 and…</title>
+      <link>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</link>
+      <guid isPermaLink="false">kfc-japan-breach-17-45m-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg" alt=""/></p><p>KFC Japan disclosed Dec 23, 2026 JST (reported Dec 24, 6:00 AM PT) that hackers breached a third-party cloud analytics service on Dec 18, 2026 and extracted customer data, potentially affecting up to 17.45 million app members. Exposed data may include names, phone numbers, dates of birth, emails, and KFC prepaid card numbers/PINs; no credit card numbers were stored.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach, up to 17.45M records under investigation; below breaking bar</p><p><b>Affected:</b> KFC Japan app members (up to 17.45M, actual count unconfirmed) and possibly employees</p><p><b>Exploitation evidence:</b> KFC Japan notice Dec 23 JST via BleepingComputer Dec 24; unauthorized access Dec 18, extraction found Dec 19</p><p><b>Patch remediation:</b> Access route blocked, some prepaid card functions suspended, reported to Japan Personal Information Protection Commission; watch for phishing</p><p><b>Primary url:</b> https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</p><p><b>Dedup subject key:</b> kfc-japan-third-party-breach-20261224</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/">bleepingcomputer.com</a>.</p>]]></description>
     </item>
     <item>
   <title>Bank of India, CSB Bank, and SBI Life disclose suspected cyber incidents in India</title>
