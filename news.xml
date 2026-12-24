@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 09:17:02 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:17:46 -0800</lastBuildDate>
     <item>
       <title>PaperCut warned Dec 24, 2026 PT that complex AI-generated multi-step exploit chains are being used in targeted attacks on internet-facing PaperCut…</title>
       <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
@@ -31,6 +31,13 @@
       <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg" alt=""/></p><p>Microsoft warned Dec 23, 2026 PT in advisory ADV260003 of unpatched SMB 3.1.1 flaw CVE-2026-126983, a nonce-reuse weakness letting a man-in-the-middle attacker forge AES-GMAC signatures and read, modify, or delete shared files without valid credentials on Windows 11 23H2+ and Server 2022/2025. No patch is out yet and no exploitation is reported; Samba fixed its implementation Dec 10, 2026.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major unpatched Windows flaw with vendor mitigations; below breaking bar, high-complexity MitM, not exploited</p><p><b>Affected:</b> Windows 11 23H2-26H2, Windows Server 2022/2025 using AES-GMAC SMB signing</p><p><b>Exploitation evidence:</b> Microsoft ADV260003 Dec 23 via BleepingComputer Dec 24 2:50 AM PT; publicly disclosed, not exploited per Microsoft</p><p><b>Patch remediation:</b> Enforce SMB encryption (only option for SMB over RDMA), or remove AES-GMAC from signing order, or disable SMB Multichannel; restrict TCP 445; patch when released</p><p><b>Primary url:</b> https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</p><p><b>Dedup subject key:</b> cve-2026-126983-windows-smb-signing</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/">bleepingcomputer.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Singapore's NHG Health and Synapxe disclosed Dec 24, 2026 SGT that unauthorized access to NHG's customer relationship system on three occasions in…</title>
+      <link>https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/</link>
+      <guid isPermaLink="false">nhg-health-singapore-breach-1-1m-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Singapore's NHG Health and Synapxe disclosed Dec 24, 2026 SGT that unauthorized access to NHG's customer relationship system on three occasions in August-September 2026 may have accessed personal data of about 1.1 million people, including names, contact details, NRIC numbers, ages, and chronic disease codes. It was detected Dec 22, 2026; medical records and banking data were not accessed and no exfiltration evidence was reported.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant healthcare breach, 1.1M people; below breaking bar</p><p><b>Affected:</b> About 1.1M NHG Health CRM records; names, contacts, NRIC, age, chronic disease codes</p><p><b>Exploitation evidence:</b> NHG Health/Synapxe joint statement Dec 24 SGT via Reuters; session key misuse via vendor survey app weakness, suspected AI-assisted</p><p><b>Patch remediation:</b> Account disabled, surveys offline, reported to CSA/PDPC and police; watch for identity fraud/phishing</p><p><b>Primary url:</b> https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/</p><p><b>Dedup subject key:</b> nhg-health-synapxe-crm-breach-20261224</p><p>Source: <a href="https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/">reuters.com</a>.</p>]]></description>
     </item>
     <item>
   <title>Bank of India, CSB Bank, and SBI Life disclose suspected cyber incidents in India</title>
