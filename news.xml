@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 09:12:00 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:15:45 -0800</lastBuildDate>
+    <item>
+      <title>PaperCut warned Dec 24, 2026 PT that complex AI-generated multi-step exploit chains are being used in targeted attacks on internet-facing PaperCut…</title>
+      <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
+      <guid isPermaLink="false">papercut-ng-mf-ai-zero-day-attacks-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg" alt=""/></p><p>PaperCut warned Dec 24, 2026 PT that complex AI-generated multi-step exploit chains are being used in targeted attacks on internet-facing PaperCut NG/MF servers, including current 26.0.7 and 25.0.14. Fixes 26.0.8 and 25.0.15 are scheduled Dec 28, 2026 at 23:00 UTC; until then PaperCut urges taking internet-facing servers offline and hunting for rogue admins, plugins, and tampered logs.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Actively exploited zero-day chain in widely deployed print servers, patch not yet out; below breaking bar, no mass exploitation confirmed</p><p><b>Affected:</b> PaperCut NG/MF incl. 26.0.7/25.0.14; v24 and earlier cannot be backported; Hive/Pocket/Mobility Print/Print Deploy not affected</p><p><b>Exploitation evidence:</b> PaperCut Dec 24 advisory via BleepingComputer/THN: confidential briefings from security intelligence groups and Anthropic; targeted exploitation of internet-reachable servers</p><p><b>Patch remediation:</b> Block internet access/take offline until Dec 28 23:00 UTC, then upgrade to 26.0.8/25.0.15; check rogue admins, lib-ext plugins, log tampering, outbound connections</p><p><b>Primary url:</b> https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</p><p><b>Dedup subject key:</b> papercut-ng-mf-ai-zero-day-20261224</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/">bleepingcomputer.com</a>.</p>]]></description>
+    </item>
     <item>
   <title>Bank of India, CSB Bank, and SBI Life disclose suspected cyber incidents in India</title>
   <link>https://www.livemint.com/industry/banking/bank-of-india-suspends-fund-transfers-qr-payments-after-cyber-threat-which-services-are-affected-11798128011427.html</link>
