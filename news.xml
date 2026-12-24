@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 09:20:01 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:20:45 -0800</lastBuildDate>
     <item>
       <title>PaperCut warned Dec 24, 2026 PT that complex AI-generated multi-step exploit chains are being used in targeted attacks on internet-facing PaperCut…</title>
       <link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
@@ -60,6 +60,13 @@
       <guid isPermaLink="false">nemesiis-cve-2026-142748-hyperv-update-gap-20261224</guid>
       <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>Microsoft revised its CVE-2026-142748 NemesIIS advisory Dec 23, 2026 PT after correcting update-offering metadata that had prevented December 2026 security updates from being offered to Hyper-V systems, leaving some hosts unpatched against the actively exploited classic ASP.NET RCE. Shadowserver recorded 406,697 exploit attempts over the 12 days ending Dec 20, 2026.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material patch-delivery change for breaking-scale exploited flaw; news-only update, not a new breaking incident</p><p><b>Affected:</b> Hyper-V systems and classic ASP.NET/.NET Framework IIS servers that skipped December updates</p><p><b>Exploitation evidence:</b> Microsoft MSRC revision Dec 23; Shadowserver honeypots 406,697 attempts Dec 9-20, 2026</p><p><b>Patch remediation:</b> Re-scan Hyper-V/IIS hosts, install December .NET Framework update and restart, rotate machine keys and hunt w3wp.exe child shells where exposure possible</p><p><b>Primary url:</b> https://www.shadowserver.org/news/nemesiis-cve-2026-142748-nearly-2-weeks-on-a-look-back-at-the-data/</p><p><b>Dedup subject key:</b> cve-2026-142748-nemesiis-hyperv-gap-20261224</p><p>Source: <a href="https://www.shadowserver.org/news/nemesiis-cve-2026-142748-nearly-2-weeks-on-a-look-back-at-the-data/">shadowserver.org</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Socket Threat Research reported Dec 23, 2026 PT that the campaign behind the compromised pyxcp PyPI releases remains active, with the same UCX…</title>
+      <link>https://cyberpress.org/hackers-weaponize-github-releases/</link>
+      <guid isPermaLink="false">socket-pyxcp-github-release-malware-20261224</guid>
+      <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Socket Threat Research reported Dec 23, 2026 PT that the campaign behind the compromised pyxcp PyPI releases remains active, with the same UCX Windows malware executable still downloadable from GitHub release pages across 24 maintainer repositories and found in 49 of 52 repositories examined. Malicious pyxcp 0.31.1/0.31.2 were published Dec 9, 2026 and removed; 0.31.0 is unaffected.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant active supply-chain campaign with malware still hosted on GitHub releases; below breaking bar</p><p><b>Affected:</b> GitHub release downloaders and pyxcp users; developer secrets via Actions workflows targeted Nov 24-Dec 8</p><p><b>Exploitation evidence:</b> Socket report Dec 23 via CyberPress Dec 24; executable still on all 24 maintainer repos Dec 23</p><p><b>Patch remediation:</b> Remove pyxcp 0.31.1/0.31.2, use 0.31.0, audit GitHub release assets by hash, rotate CI/PyPI secrets if workflows ran</p><p><b>Primary url:</b> https://cyberpress.org/hackers-weaponize-github-releases/</p><p><b>Dedup subject key:</b> socket-pyxcp-github-ucx-campaign-20261224</p><p>Source: <a href="https://cyberpress.org/hackers-weaponize-github-releases/">cyberpress.org</a>.</p>]]></description>
     </item>
     <item>
   <title>Bank of India, CSB Bank, and SBI Life disclose suspected cyber incidents in India</title>
