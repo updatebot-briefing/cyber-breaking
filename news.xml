@@ -7,7 +7,23 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 12:06:32 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:10:32 -0800</lastBuildDate>
+  <item>
+    <title>WalletConnect confirms internal breach exposing user and partner contact details</title>
+    <link>https://cryptobriefing.com/walletconnect-confirms-data-breach-user-details/</link>
+    <guid isPermaLink="false">walletconnect-data-breach-20261224131032</guid>
+    <pubDate>Thu, 24 Dec 2026 11:43:00 -0800</pubDate>
+    <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24151243/1_fgRGbOjhoJMHqh9czHETZQ.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24151243/1_fgRGbOjhoJMHqh9czHETZQ.jpg" alt=""/></p><p>WalletConnect disclosed on Dec 24, 2026 that an unauthorized party accessed certain internal systems on Dec 21–22, exposing personal and contact information for some users, customers, partners, and developers—including WalletConnect Pay users. The company said it shut down the unauthorized access and is contacting affected parties directly.</p><p>WalletConnect reported no evidence that wallet connections, transactions, private keys, or recovery phrases were compromised, and the WalletConnect Network remained operational. Because leaked contact details heighten targeted phishing risk, users should watch for spoofed breach notifications. Sources: <a href="https://cryptobriefing.com/walletconnect-confirms-data-breach-user-details/">Crypto Briefing</a> and <a href="https://x.com/i/status/2136175101548884334">WalletConnect on X</a>.</p>]]></description>
+  </item>
+  <item>
+    <title>IBM patches 27 Verify Identity Access flaws, led by unauthenticated CVSS 9.8 auth bypass (CVE-2026-17205)</title>
+    <link>https://dailysecurityreview.com/resources/ibm-fixes-critical-authentication-bypass-in-verify-identity-access/</link>
+    <guid isPermaLink="false">ibm-verify-cve-2026-17205-20261224131032</guid>
+    <pubDate>Thu, 24 Dec 2026 03:19:56 -0800</pubDate>
+    <enclosure url="https://dailysecurityreview.com/wp-content/uploads/2026/12/featured_1798109033-1.jpg" type="image/jpeg" length="0"/>
+    <description><![CDATA[<p><img src="https://dailysecurityreview.com/wp-content/uploads/2026/12/featured_1798109033-1.jpg" alt=""/></p><p>IBM released fixes for 27 vulnerabilities across IBM Verify Identity Access and IBM Security Verify Access (five critical, 10 high, nine medium, three low), led by CVE-2026-17205 (CVSS 9.8), an improper authentication and certificate validation flaw allowing unauthenticated remote authentication bypass. All five critical flaws are reachable remotely without an account, and no workaround is available; other notable fixes include impersonation flaw CVE-2026-16820 and Java deserialization flaw CVE-2026-16995.</p><p>IBM fixed the issues in versions 11.0.4 and 10.0.9.5, covering 10.0 through 10.0.9.4 IF001 and 11.0 through 11.0.3.2 IF001. No active exploitation, public exploit, or CISA KEV listing has been reported. Sources: <a href="https://dailysecurityreview.com/resources/ibm-fixes-critical-authentication-bypass-in-verify-identity-access/">Daily Security Review</a>, <a href="https://www.ibm.com/support/pages/node/7301977">IBM Security Bulletin</a>, and <a href="https://securityonline.info/cve-watchtower/cve-2026-17205/">SecurityOnline</a>.</p>]]></description>
+  </item>
   <item>
     <title>SOCRadar details five ARTEX AI agent campaigns targeting 51 U.S. government orgs and DoD platform</title>
     <link>https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429</link>
@@ -390,22 +406,6 @@
       <pubDate>Wed, 23 Dec 2026 08:30:00 -0800</pubDate>
       <enclosure url="https://cms.therecord.media/uploads/fidelity_international_logo_50bcaf9a66.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cms.therecord.media/uploads/fidelity_international_logo_50bcaf9a66.jpg" alt=""/></p><p>Fidelity International warned UK personal investing customers that an unauthorized third party obtained names, email addresses, dates of birth, and postcodes from a platform used to send customer emails. It is the third major UK investment platform to report a breach this month after Hargreaves Lansdown and AJ Bell. Fidelity said the affected platform is separate from investment-management systems and that client funds remain safe; its UK business serves more than 1.7 million customers.</p><p>Source: <a href="https://therecord.media/fidelity-uk-investment-platform-data-breach">The Record</a>.</p>]]></description>
-    </item>
-  <item>
-      <title>Critical MongoDB Ops Manager flaw (CVE-2026-155101) enables unauthenticated admin password reset</title>
-      <link>https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</link>
-      <guid isPermaLink="false">mongodb-ops-manager-cve-2026-155101-20261223080900</guid>
-      <pubDate>Wed, 23 Dec 2026 08:09:00 -0800</pubDate>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg" alt=""/></p><p>MongoDB disclosed CVE-2026-155101 (CVSS 9.8 under v3.1, 9.3 under v4.0), a Unicode case-handling mismatch in Ops Manager&#x27;s password reset feature that lets an unauthenticated attacker reset another local user account&#x27;s password, including the Global Owner. It affects Ops Manager 8.0.0–8.0.29 and 9.0.0–9.0.3 when self-registration is enabled, which MongoDB calls the default. No public fixed version is listed yet, and no in-the-wild exploitation or CISA KEV listing has been reported; administrators are urged to check mms.user.invitationOnly.</p><p>Sources: <a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">The Hacker News</a>, <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155101">NVD CVE-2026-155101</a>.</p>]]></description>
-    </item>
-  <item>
-      <title>YOOtheme Pro for Joomla patches critical unauthenticated GraphQL RCE (CVE-2026-154967)</title>
-      <link>https://mysites.guru/blog/yootheme-pro-5-0-60-security-release/</link>
-      <guid isPermaLink="false">yootheme-pro-cve-2026-154967-20261223180413</guid>
-      <pubDate>Wed, 23 Dec 2026 08:07:58 -0800</pubDate>
-      <enclosure url="https://mysites.guru/img/og/blog/yootheme-pro-5-0-60-security-release.png?v=20261116" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://mysites.guru/img/og/blog/yootheme-pro-5-0-60-security-release.png?v=20261116" alt=""/></p><p>YOOtheme patched CVE-2026-154967 (CVSS 4.0: 9.3 Critical) in YOOtheme Pro for Joomla versions 4.5.37 and 5.0.60 on December 23, 2026. Insufficient validation of directives in GraphQL layout queries, combined with customizer preview handling, allowed unauthenticated attackers to execute arbitrary PHP functions on affected 4.5.0–4.5.36 and 5.0.0–5.0.59 installations.</p><p>No widespread active exploitation has been reported so far, and administrators are urged to upgrade immediately. Sources: <a href="https://mysites.guru/blog/yootheme-pro-5-0-60-security-release/">mySites.guru</a>, <a href="https://yootheme.com/support/yootheme-pro/changelog">YOOtheme Pro changelog</a>, and <a href="https://www.cve.org/CVERecord?id=CVE-2026-154967">CVE-2026-154967</a>.</p>]]></description>
     </item>
   </channel>
 </rss>
