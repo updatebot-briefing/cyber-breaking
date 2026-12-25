@@ -7,7 +7,23 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 14:08:30 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:09:21 -0800</lastBuildDate>
+    <item>
+      <title>INTERPOL-led Operation HAECHI VII seizes ~$142M and identifies 5,760 cyber-fraud suspects</title>
+      <link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
+      <guid isPermaLink="false">interpol-haechi-vii-142m-20261225141054</guid>
+      <pubDate>Fri, 25 Dec 2026 14:10:54 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png" alt=""/></p><p>INTERPOL announced provisional results from Operation HAECHI VII (July–November 2026), a five-month effort across 48 jurisdictions targeting voice phishing, romance scams, online sextortion, investment fraud, illegal online gambling laundering, BEC fraud, and e-commerce fraud. Authorities identified 5,760 suspects, blocked roughly 163,000 bank accounts, froze 50 virtual asset wallets, and seized about $142 million ($132 million in fiat, $8 million in virtual assets, and $2 million in physical assets). Highlights included Palau freezing roughly $1.6 million in stablecoins and Cambodia recovering close to $13 million via I-GRIP after a BEC scam against a Singaporean company.</p><p>Sources: <a href="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html">The Hacker News</a>, <a href="https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets">INTERPOL</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Almerys French health insurance breach dump (~14.1M people, 1.58M children) leaked free on hacking forum</title>
+      <link>https://ransomnews.com/almerys-data-leak-children-2026/</link>
+      <guid isPermaLink="false">almerys-health-data-leak-20261224020655</guid>
+      <pubDate>Thu, 24 Dec 2026 02:06:55 -0800</pubDate>
+      <enclosure url="https://ransomnews.com/wp-content/uploads/2026/12/almerys-data-leak-children-2026-cover-v2.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://ransomnews.com/wp-content/uploads/2026/12/almerys-data-leak-children-2026-cover-v2.png" alt=""/></p><p>A 7.8 GB database containing 33 million rows of French health insurance records was posted for free on a hacking forum on December 24, 2026. Ransomnews verified 33,074,784 rows and 12,768,562 social security numbers matching the eight-field schema stolen in the May 2026 breach of payment processor Almerys, covering roughly 14.1 million people—including about 1.58 million under 18. The leaked file does not include addresses, emails, phone numbers, bank details, or medical records, and half of affected records reflect coverage that had already ended before the May disclosure.</p><p>Sources: <a href="https://ransomnews.com/almerys-data-leak-children-2026/">Ransomnews</a>.</p>]]></description>
+    </item>
     <item>
       <title>Springer Nature platforms including Nature.com and SpringerLink hit by global 503 outage amid cybersecurity probe</title>
       <link>https://www.the-geyser.com/http-503-at-springer-nature/</link>
@@ -382,20 +398,5 @@
       <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>Microsoft revised its CVE-2026-142748 NemesIIS advisory Dec 23, 2026 PT after correcting update-offering metadata that had prevented December 2026 security updates from being offered to Hyper-V systems, leaving some hosts unpatched against the actively exploited classic ASP.NET RCE. Shadowserver recorded 406,697 exploit attempts over the 12 days ending Dec 20, 2026.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material patch-delivery change for breaking-scale exploited flaw; news-only update, not a new breaking incident</p><p><b>Affected:</b> Hyper-V systems and classic ASP.NET/.NET Framework IIS servers that skipped December updates</p><p><b>Exploitation evidence:</b> Microsoft MSRC revision Dec 23; Shadowserver honeypots 406,697 attempts Dec 9-20, 2026</p><p><b>Patch remediation:</b> Re-scan Hyper-V/IIS hosts, install December .NET Framework update and restart, rotate machine keys and hunt w3wp.exe child shells where exposure possible</p><p><b>Primary url:</b> https://www.shadowserver.org/news/nemesiis-cve-2026-142748-nearly-2-weeks-on-a-look-back-at-the-data/</p><p><b>Dedup subject key:</b> cve-2026-142748-nemesiis-hyperv-gap-20261224</p><p>Source: <a href="https://www.shadowserver.org/news/nemesiis-cve-2026-142748-nearly-2-weeks-on-a-look-back-at-the-data/">shadowserver.org</a>.</p>]]></description>
     </item>
-    <item>
-      <title>Socket Threat Research reported Dec 23, 2026 PT that the campaign behind the compromised pyxcp PyPI releases remains active, with the same UCX…</title>
-      <link>https://cyberpress.org/hackers-weaponize-github-releases/</link>
-      <guid isPermaLink="false">socket-pyxcp-github-release-malware-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 09:01:00 -0800</pubDate>
-      <description><![CDATA[<p>Socket Threat Research reported Dec 23, 2026 PT that the campaign behind the compromised pyxcp PyPI releases remains active, with the same UCX Windows malware executable still downloadable from GitHub release pages across 24 maintainer repositories and found in 49 of 52 repositories examined. Malicious pyxcp 0.31.1/0.31.2 were published Dec 9, 2026 and removed; 0.31.0 is unaffected.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant active supply-chain campaign with malware still hosted on GitHub releases; below breaking bar</p><p><b>Affected:</b> GitHub release downloaders and pyxcp users; developer secrets via Actions workflows targeted Nov 24-Dec 8</p><p><b>Exploitation evidence:</b> Socket report Dec 23 via CyberPress Dec 24; executable still on all 24 maintainer repos Dec 23</p><p><b>Patch remediation:</b> Remove pyxcp 0.31.1/0.31.2, use 0.31.0, audit GitHub release assets by hash, rotate CI/PyPI secrets if workflows ran</p><p><b>Primary url:</b> https://cyberpress.org/hackers-weaponize-github-releases/</p><p><b>Dedup subject key:</b> socket-pyxcp-github-ucx-campaign-20261224</p><p>Source: <a href="https://cyberpress.org/hackers-weaponize-github-releases/">cyberpress.org</a>.</p>]]></description>
-    </item>
-    <item>
-  <title>Bank of India, CSB Bank, and SBI Life disclose suspected cyber incidents in India</title>
-  <link>https://www.livemint.com/industry/banking/bank-of-india-suspends-fund-transfers-qr-payments-after-cyber-threat-which-services-are-affected-11798128011427.html</link>
-  <guid isPermaLink="false">india-banks-boi-csb-sbilife-20261224084200</guid>
-  <pubDate>Thu, 24 Dec 2026 08:42:00 -0800</pubDate>
-  <enclosure url="https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/cyberattack_1798128327307_dAwZ_1798128327511_Pq45_d82b72ce-327c-4c25-9666-8c5f946ba6d5_bcFR.png" type="image/jpeg" length="0"/>
-  <description><![CDATA[<p><img src="https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/cyberattack_1798128327307_dAwZ_1798128327511_Pq45_d82b72ce-327c-4c25-9666-8c5f946ba6d5_bcFR.png" alt=""/></p><p>State-owned Bank of India suspended fund transfers, adding new beneficiaries, Omni Retail and Omni Biz internet banking, mobile transactions, and QR payments on December 24 after a suspected cyberattack targeting its transaction systems in which some customer credentials are believed to have been compromised.</p><p>Private-sector lender CSB Bank separately flagged unauthorized transactions in some customer accounts and temporarily paused digital banking services before restoring them, while SBI Life Insurance disclosed a suspected incident affecting an internet-facing application.</p><p>Sources: <a href="https://www.livemint.com/industry/banking/bank-of-india-suspends-fund-transfers-qr-payments-after-cyber-threat-which-services-are-affected-11798128011427.html">Mint</a>, <a href="https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html">Business Standard</a>.</p>]]></description>
-</item>
   </channel>
 </rss>
