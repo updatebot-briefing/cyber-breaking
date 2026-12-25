@@ -7,7 +7,31 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 13:05:41 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:08:30 -0800</lastBuildDate>
+    <item>
+      <title>Springer Nature platforms including Nature.com and SpringerLink hit by global 503 outage amid cybersecurity probe</title>
+      <link>https://www.the-geyser.com/http-503-at-springer-nature/</link>
+      <guid isPermaLink="false">springer-nature-cyber-outage-20261225140830</guid>
+      <pubDate>Fri, 25 Dec 2026 14:08:30 -0800</pubDate>
+      <enclosure url="https://storage.ghost.io/c/1a/b9/1ab97af1-2e61-435d-92ab-17aad24cb4ad/content/images/2026/12/Screenshot-2026-12-25-at-10-44-05-Springer-Nature.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://storage.ghost.io/c/1a/b9/1ab97af1-2e61-435d-92ab-17aad24cb4ad/content/images/2026/12/Screenshot-2026-12-25-at-10-44-05-Springer-Nature.png" alt=""/></p><p>Academic publisher Springer Nature's major platforms, including Nature.com and SpringerLink, have been returning HTTP 503 errors worldwide since Christmas Eve (Dec 24), preventing university libraries and researchers from accessing subscription and open-access journals and e-books. Checks at roughly 2:08 PM PT on Dec 25 confirmed HTTP 503 responses on springernature.com and nature.com and an HTTP 500 error on status.springernature.com.</p><p>On Dec 25, Springer Nature acknowledged in a LinkedIn update cited by researchers and librarians that it is investigating a cybersecurity incident with external cybersecurity specialists to determine its scope. No restoration timeline has been publicly provided yet.</p><p>Sources: <a href="https://www.the-geyser.com/http-503-at-springer-nature/">The Geyser</a>, <a href="https://www.kulib.kyoto-u.ac.jp/bulletin/1410514">Kyoto University Library</a></p>]]></description>
+    </item>
+    <item>
+      <title>Italian multiutility A2A takes website, customer portal, and MyA2A app offline after attempted cyberattack</title>
+      <link>https://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/</link>
+      <guid isPermaLink="false">a2a-italy-cyberattack-outage-20261225140830</guid>
+      <pubDate>Fri, 25 Dec 2026 01:10:00 -0800</pubDate>
+      <enclosure url="https://www.quibrescia.it/photogallery_new/images/2025/11/sede-a2a-brescia-621351.660x368.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.quibrescia.it/photogallery_new/images/2025/11/sede-a2a-brescia-621351.660x368.jpg" alt=""/></p><p>Italian energy and utilities company A2A notified customers that an attempted cyberattack began affecting its digital services on the evening of Dec 24, rendering the a2a.it website, online customer area, and MyA2A mobile app inaccessible. Customers use those platforms to view bills, check payment status, monitor consumption, and submit meter readings.</p><p>A2A says technical checks are underway to secure and restore the platforms, with no firm restoration timeline announced. Based on official disclosures so far, no breach or theft of customer personal data has been confirmed.</p><p>Sources: <a href="https://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/">QuiBrescia</a>, <a href="https://www.dday.it/redazione/60022/a2a-sotto-attacco-giu-sito-e-app-il-2027-sara-lanno-dellinsicurezza-informatica">DDay.it</a></p>]]></description>
+    </item>
+    <item>
+      <title>UC Berkeley RDI audit finds 198 flaws (63 critical/high) across 9 open-source AI agent sandboxes</title>
+      <link>https://blog.verina.io/agent-sandbox-layers/</link>
+      <guid isPermaLink="false">uc-berkeley-rdi-agent-sandbox-audit-20261225140830</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:37 -0800</pubDate>
+      <enclosure url="https://blog.verina.io/agent-sandbox-layers/og.png?v=e4c284b1af" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blog.verina.io/agent-sandbox-layers/og.png?v=e4c284b1af" alt=""/></p><p>Researchers at UC Berkeley RDI published the first part of an AI-assisted security audit of nine open-source AI agent sandboxes, including projects from Anthropic, AWS, ByteDance, NVIDIA, and Tencent Cloud. The auditing agents recorded 198 security findings, 63 of them rated critical or high.</p><p>Using a five-layer sandbox model, the researchers reported that 170 of the 198 findings (and 60 of the 63 critical or high flaws) occurred in policy, enforcement, and trusted services rather than in shared isolation layers such as virtual machine monitors or the host kernel.</p><p>Source: <a href="https://blog.verina.io/agent-sandbox-layers/">UC Berkeley RDI / Verina Blog</a></p>]]></description>
+    </item>
     <item>
       <title>Iberia cyberattack exposes passenger data in lost-luggage system breach</title>
       <link>https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach</link>
@@ -373,29 +397,5 @@
   <enclosure url="https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/cyberattack_1798128327307_dAwZ_1798128327511_Pq45_d82b72ce-327c-4c25-9666-8c5f946ba6d5_bcFR.png" type="image/jpeg" length="0"/>
   <description><![CDATA[<p><img src="https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/cyberattack_1798128327307_dAwZ_1798128327511_Pq45_d82b72ce-327c-4c25-9666-8c5f946ba6d5_bcFR.png" alt=""/></p><p>State-owned Bank of India suspended fund transfers, adding new beneficiaries, Omni Retail and Omni Biz internet banking, mobile transactions, and QR payments on December 24 after a suspected cyberattack targeting its transaction systems in which some customer credentials are believed to have been compromised.</p><p>Private-sector lender CSB Bank separately flagged unauthorized transactions in some customer accounts and temporarily paused digital banking services before restoring them, while SBI Life Insurance disclosed a suspected incident affecting an internet-facing application.</p><p>Sources: <a href="https://www.livemint.com/industry/banking/bank-of-india-suspends-fund-transfers-qr-payments-after-cyber-threat-which-services-are-affected-11798128011427.html">Mint</a>, <a href="https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html">Business Standard</a>.</p>]]></description>
 </item>
-    <item>
-  <title>PaperCut warns of AI-generated zero-day attacks targeting internet-facing NG/MF servers; patch set for Dec 28</title>
-  <link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
-  <guid isPermaLink="false">papercut-ng-mf-ai-zeroday-20261224080230</guid>
-  <pubDate>Thu, 24 Dec 2026 08:02:30 -0800</pubDate>
-  <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbOO2nAWAvhFG6OYJGzXgjFJDSiMdB-qNelq428tTButcyPqXPxsDvjRi9aCaVgJaLQQXqj4dx_yZMvOIH1_76Ut_U6dLCd3zKozwE6_5Od9hY9rGg4rqW_9v7b3hKYw0M09v149dhCfhUUp2KPhjHsfEeIse29ijqsnl0tSOS3fgF58TdD0K4mF4dTIhW/s1600/1000132130.png" type="image/jpeg" length="0"/>
-  <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbOO2nAWAvhFG6OYJGzXgjFJDSiMdB-qNelq428tTButcyPqXPxsDvjRi9aCaVgJaLQQXqj4dx_yZMvOIH1_76Ut_U6dLCd3zKozwE6_5Od9hY9rGg4rqW_9v7b3hKYw0M09v149dhCfhUUp2KPhjHsfEeIse29ijqsnl0tSOS3fgF58TdD0K4mF4dTIhW/s1600/1000132130.png" alt=""/></p><p>PaperCut issued an advance security warning on December 24 that threat actors are developing and using complex AI-generated multi-step exploit chains in targeted attacks against internet-facing PaperCut NG and MF servers, including versions 26.0.7 and 25.0.14. The vendor cited confidential briefings from security intelligence groups and Anthropic's security research lab and did not disclose CVE identifiers or technical details.</p><p>Fixes in PaperCut NG/MF 26.0.8 and 25.0.15 are scheduled for Monday, December 28 at 3:00 PM PT (23:00 UTC), and version 24 and earlier will not receive backports. Until then, PaperCut urges admins to block inbound internet access (including reverse proxies) and inspect servers for rogue accounts, unexpected configuration changes, unfamiliar plugins, tampered logs, and suspicious outbound connections; Hive, Pocket, Mobility Print, and Print Deploy are not affected.</p><p>Sources: <a href="https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/">PaperCut Security Notice</a>, <a href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html">The Hacker News</a>, <a href="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/">BleepingComputer</a>.</p>]]></description>
-</item>
-    <item>
-  <title>Guardio Labs: PartyLine card-skimming campaign spans 300+ payment pages across eight countries</title>
-  <link>https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</link>
-  <guid isPermaLink="false">guardio-partyline-300-payment-skimmers-20261224060937</guid>
-  <pubDate>Thu, 24 Dec 2026 06:09:37 -0800</pubDate>
-  <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg" type="image/jpeg" length="0"/>
-  <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg" alt=""/></p><p>Guardio Labs disclosed that last month's Payway checkout compromise affecting roughly 80 U.S. newspaper websites is part of a broader operation, codenamed PartyLine, spanning more than 300 payment pages across eight countries. Affected portals include parking fines, utility bills, county property taxes, social security, prison phone credits, ticketing, and a platform supporting more than 220 furniture stores.</p><p>The campaign overlaps with recent findings from Sansec, Source Defense, Reflectiz, Report URI, and Jscrambler, abusing hijacked scripts such as UserWay's widget and RenCommerce jQuery files to load skimmers over WebRTC data channels on UDP port 40000 and bypass standard Content Security Policy monitoring.</p><p>Source: <a href="https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html">The Hacker News</a>.</p>]]></description>
-</item>
-    <item>
-    <title>IBM patches 27 Verify Identity Access flaws, led by unauthenticated CVSS 9.8 auth bypass (CVE-2026-17205)</title>
-    <link>https://dailysecurityreview.com/resources/ibm-fixes-critical-authentication-bypass-in-verify-identity-access/</link>
-    <guid isPermaLink="false">ibm-verify-cve-2026-17205-20261224131032</guid>
-    <pubDate>Thu, 24 Dec 2026 03:19:56 -0800</pubDate>
-    <enclosure url="https://dailysecurityreview.com/wp-content/uploads/2026/12/featured_1798109033-1.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p><img src="https://dailysecurityreview.com/wp-content/uploads/2026/12/featured_1798109033-1.jpg" alt=""/></p><p>IBM released fixes for 27 vulnerabilities across IBM Verify Identity Access and IBM Security Verify Access (five critical, 10 high, nine medium, three low), led by CVE-2026-17205 (CVSS 9.8), an improper authentication and certificate validation flaw allowing unauthenticated remote authentication bypass. All five critical flaws are reachable remotely without an account, and no workaround is available; other notable fixes include impersonation flaw CVE-2026-16820 and Java deserialization flaw CVE-2026-16995.</p><p>IBM fixed the issues in versions 11.0.4 and 10.0.9.5, covering 10.0 through 10.0.9.4 IF001 and 11.0 through 11.0.3.2 IF001. No active exploitation, public exploit, or CISA KEV listing has been reported. Sources: <a href="https://dailysecurityreview.com/resources/ibm-fixes-critical-authentication-bypass-in-verify-identity-access/">Daily Security Review</a>, <a href="https://www.ibm.com/support/pages/node/7301977">IBM Security Bulletin</a>, and <a href="https://securityonline.info/cve-watchtower/cve-2026-17205/">SecurityOnline</a>.</p>]]></description>
-  </item>
-      </channel>
+  </channel>
 </rss>
