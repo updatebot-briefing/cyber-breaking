@@ -7,7 +7,31 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 15:07:40 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:07:27 -0800</lastBuildDate>
+    <item>
+      <title>Calif details zero-click AirDrop RCE chain on iOS 27.3 and credential-reuse bypass on 27.3.1</title>
+      <link>https://calif.io/research/airdrop</link>
+      <guid isPermaLink="false">calif-airdrop-0click-20261224160727</guid>
+      <pubDate>Thu, 24 Dec 2026 16:07:27 -0800</pubDate>
+      <enclosure url="https://calif.io/og/airdrop.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://calif.io/og/airdrop.jpg" alt=""/></p><p>Security research firm <a href="https://calif.io/research/airdrop">Calif</a> published details on Dec 24 of a full zero-click AirDrop exploit chain against iOS 27.3 (including with AirDrop set to "Contacts Only") built on <a href="https://support.apple.com/en-us/150281">CVE-2026-114015</a>, a TLS certificate validation flaw in BoringSSL that Apple patched on Dec 21 in iOS 27.3.1.</p><p>Calif demonstrated a nearby attacker using a malformed certificate chain to spoof the victim's own Apple Account so a PDF is auto-accepted and opened, then chaining undisclosed PDF viewer, sandbox-escape, and kernel exploits for code execution. Researchers also showed a second variant using stolen device credentials (private key, certificate, and validation record) that still works on patched iOS 27.3.1; turning AirDrop receiving off or enabling Lockdown Mode prevents automatic acceptance.</p>]]></description>
+    </item>
+    <item>
+      <title>MongoDB publishes critical Ops Manager backup API credential-exposure flaw (CVE-2026-159612, CVSS 9.6)</title>
+      <link>https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8027</link>
+      <guid isPermaLink="false">mongodb-ops-manager-cve-2026-159612-20261224160727</guid>
+      <pubDate>Thu, 24 Dec 2026 14:15:35 -0800</pubDate>
+      <enclosure url="https://www.mongodb.com/docs/icons/icon-512x512.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.mongodb.com/docs/icons/icon-512x512.png" alt=""/></p><p>MongoDB published <a href="https://www.cve.org/CVERecord?id=CVE-2026-159612">CVE-2026-159612</a> on Dec 24 (CVSS 3.1 9.6 Critical; CVSS 4.0 7.6 High), disclosing an information-exposure flaw in the Ops Manager public administrative backup API affecting versions 7.0.0 before 7.0.23 and 8.0.0 before 8.0.25.</p><p>Users holding a global read-only role may receive stored backing-store database usernames and passwords in cleartext rather than masked in API responses, exposing backup database credentials. MongoDB's CVE record references the <a href="https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8027">Ops Manager 8.0.27</a> and <a href="https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-900">9.0.0</a> release notes.</p>]]></description>
+    </item>
+    <item>
+      <title>South Korea's KEPCO confirms breach leaked 6 confidential Air Force documents and 1.52 million people's data</title>
+      <link>https://biz.chosun.com/en/en-industry/2026/12/23/TFKCBUPV4FA7ZB7TMMYHNNMWWE/</link>
+      <guid isPermaLink="false">kepco-airforce-docs-breach-20261224160727</guid>
+      <pubDate>Wed, 23 Dec 2026 05:56:00 -0800</pubDate>
+      <enclosure url="https://biz.chosun.com/resizer/v2/MY3TSZLFGM4TQOJRMMZDMZRVMM.jpg?auth=82689dbd71ab20d51b9421aa6cb956ee967f2708aea3809fa19c25c59594c43a&amp;width=1200&amp;height=630&amp;smart=true" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://biz.chosun.com/resizer/v2/MY3TSZLFGM4TQOJRMMZDMZRVMM.jpg?auth=82689dbd71ab20d51b9421aa6cb956ee967f2708aea3809fa19c25c59594c43a&amp;width=1200&amp;height=630&amp;smart=true" alt=""/></p><p>State-owned utility Korea Electric Power Corp. (KEPCO) apologized after confirming that a November breach of its KEPCO ON customer platform and electronic procurement system leaked six confidential military documents alongside personal information of roughly 1.52 million people, according to <a href="https://biz.chosun.com/en/en-industry/2026/12/23/TFKCBUPV4FA7ZB7TMMYHNNMWWE/">ChosunBiz</a>, <a href="https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/">Reuters</a>, and <a href="https://oodaloop.com/briefs/cyber/data-breach-at-south-koreas-state-power-corp-leaks-classified-military-documents/">OODAloop</a>.</p><p>Of 466 leaked files referencing Air Force terms, KEPCO said five power-receiving layout plans and one electrical equipment design drawing tied to joint Air Force projects were confidential, while the remaining 460 were standard bidding materials. KEPCO said the leak was discovered Nov 20 and acknowledged its security screening of bidding materials had been inadequate, after initially asserting the military facility details were publicly available.</p>]]></description>
+    </item>
     <item>
       <title>Navient investigates extortion claim alleging theft of 1.1 million loan records</title>
       <link>https://www.reuters.com/legal/government/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-2026-12-24/</link>
@@ -383,28 +407,5 @@
   <enclosure url="https://www.americanbanker.com/wp-content/uploads/sites/4/2026/12/lead-image_2f3e22.jpeg?resize=1200,630" type="image/jpeg" length="0"/>
   <description><![CDATA[<p><img src="https://www.americanbanker.com/wp-content/uploads/sites/4/2026/12/lead-image_2f3e22.jpeg?resize=1200,630" alt=""/></p><p>American Banker reported on December 23 that the Rhysida ransomware group listed First Community Credit Union, North Dakota's largest credit union, on its extortion leak site. Rhysida is offering what it claims are the full contents of the credit union's file, email, and database servers to a single buyer for 70 bitcoin.</p><p>The group alleges the stolen dataset includes Social Security numbers for 54,076 people, debit card numbers, and online-banking logins. The claims remain unverified pending official confirmation from First Community Credit Union.</p><p>Sources: <a href="https://www.americanbanker.com/news/ransomware-gang-claims-54-000-ssns-from-n-d-credit-union">American Banker</a>.</p>]]></description>
 </item>
-    <item>
-      <title>W3C resets all account passwords after breach exposes internal databases, emails, and source code</title>
-      <link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
-      <guid isPermaLink="false">w3c-password-reset-breach-update-20261223103314</guid>
-      <pubDate>Wed, 23 Dec 2026 10:33:14 -0800</pubDate>
-      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg" alt=""/></p><p>Updating its Dec 21 Nu HTML Checker exploit disclosure, the World Wide Web Consortium (W3C) confirmed the attacker moved laterally for 32 hours between Dec 19 and Dec 20 using compromised SSH keys and passwords to reach backup and configuration management systems. Potentially exposed data includes W3C account password hashes, member and participant databases, staff and board emails, confidential documents, and source code, though published web standards were not modified. W3C said the attacker searched stolen mail for payment, banking, and crypto terms; it has reset all account passwords, revoked SSH keys and tokens, and begun rebuilding affected servers.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/">BleepingComputer</a>.</p>]]></description>
-      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>CISA adds Quantum CatDV Server flaws (CVE-2026-156441, CVE-2026-156442) to KEV</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
-      <guid isPermaLink="false">cisa-kev-quantum-catdv-20261223094801</guid>
-      <pubDate>Wed, 23 Dec 2026 09:48:01 -0800</pubDate>
-      <description><![CDATA[<p>CISA updated its KEV catalog to version 2026.12.23 (1,867 entries) on Dec 23, 2026 PT, adding two actively exploited vulnerabilities in Quantum CatDV Server (formerly Square Box CatDV), a media asset management platform. <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156441">CVE-2026-156441</a> (CVSS 3.1 9.1 Critical) allows remote unauthenticated attackers to create administrator accounts, while <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156442">CVE-2026-156442</a> (CVSS 3.1 7.7 High) enables authenticated SQL injection.</p><p>Both flaws were exploited in the wild in December 2026 and are fixed in CatDV Server 10.8.1 via <a href="https://www.quantum.com/en/service-support/downloads-and-firmware/catdv">Quantum downloads</a>. Federal agencies must patch by Dec 26, 2026 under BOD 26-04 with forensic triage required; see the <a href="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA alert</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>CISA adds Six Apart Movable Type flaws (CVE-2026-125615, CVE-2026-144980) to KEV</title>
-      <link>https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html</link>
-      <guid isPermaLink="false">cisa-kev-movable-type-20261223094801</guid>
-      <pubDate>Wed, 23 Dec 2026 09:48:01 -0800</pubDate>
-      <enclosure url="https://www.sixapart.jp/share/images/ogimage-mt-news.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://www.sixapart.jp/share/images/ogimage-mt-news.png" alt=""/></p><p>Alongside CatDV, CISA's Dec 23, 2026 PT KEV update (catalogVersion 2026.12.23, 1,867 entries) added two Six Apart Movable Type vulnerabilities. <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125615">CVE-2026-125615</a> (CVSS 4.0 9.3 Critical) is an unauthenticated OS command injection flaw in mt-wizard.cgi affecting Movable Type and PowerCMS, patched Dec 1 in <a href="https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html">9.3.2, 9.0.12, and 8.8.8</a>, with forensic triage required.</p><p><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144980">CVE-2026-144980</a> (CVSS 4.0 8.7 High) is an unauthenticated Data API observable discrepancy allowing sensitive information disclosure, fixed Dec 22 in <a href="https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html">9.3.3, 9.0.13, 8.8.9, and 8.3.38</a>. Both carry a Dec 26, 2026 federal remediation deadline under BOD 26-04 per the <a href="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA alert</a>.</p>]]></description>
-    </item>
   </channel>
 </rss>
