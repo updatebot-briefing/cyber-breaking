@@ -7,7 +7,31 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 17:13:13 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:13:21 -0800</lastBuildDate>
+    <item>
+      <title>PyMilvus Python SDK compromised in PyPI supply chain attack (3.0.6 and 3.1.0rc122); payload failed to exfiltrate</title>
+      <link>https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md</link>
+      <guid isPermaLink="false">pymilvus-pypi-supply-chain-20261224181321</guid>
+      <pubDate>Thu, 24 Dec 2026 18:13:21 -0800</pubDate>
+      <enclosure url="https://zilliz-cms.s3.us-west-2.amazonaws.com/pc_blog_2_9e3f35962c.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://zilliz-cms.s3.us-west-2.amazonaws.com/pc_blog_2_9e3f35962c.jpg" alt=""/></p><p><a href="https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md">Milvus published a security advisory</a> (updated Dec 24) confirming that an unauthorized party used a PyMilvus CI account on Dec 22 to publish malicious versions <code>pymilvus==3.0.6</code> to PyPI (live for under 40 minutes) and <code>3.1.0rc122</code> to TestPyPI, alongside brief contamination of the <code>master</code> branch between 07:06 and 07:25 UTC. The import-time payload tried to harvest environment variables, cloud keys, Git tokens, Vault tokens, and AI tool credentials.</p><p>Both Milvus and independent sandbox testing by <a href="https://semgrep.dev/blog/2026/on-the-first-day-of-christmas-attackers-gave-to-me-a-pymilvus-cred-stealer/">Semgrep</a> found that bugs in the attacker's code prevented any data from being transmitted before removal. Users who installed affected releases—including via dependencies like <code>langchain-milvus</code>—should check with <code>python -m pip show pymilvus</code> (without importing it), upgrade to <code>3.0.7</code>, rebuild affected environments, and rotate accessible credentials as a precaution.</p>]]></description>
+    </item>
+    <item>
+      <title>Everest ransomware lists 16 organizations, mostly U.S. law firms and insurers</title>
+      <link>https://ransomnews.com/everest-law-insurance-firms-16-claims-2026/</link>
+      <guid isPermaLink="false">everest-16-law-insurance-20261224181321</guid>
+      <pubDate>Thu, 24 Dec 2026 18:13:21 -0800</pubDate>
+      <enclosure url="https://ransomnews.com/wp-content/uploads/2026/12/everest-law-insurance-firms-16-claims-2026-cover.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://ransomnews.com/wp-content/uploads/2026/12/everest-law-insurance-firms-16-claims-2026-cover.png" alt=""/></p><p><a href="https://ransomnews.com/everest-law-insurance-firms-16-claims-2026/">Ransomnews</a> reports that the Everest ransomware group listed 16 new entries between 01:22 and 03:19 UTC on Dec 24 (Dec 23 evening PT), its second-largest single-day batch on record. Twelve of the entries name law firms, insurers, a title company, or legal-support vendors—including Raines Feldman Littrell LLP, Lancer Insurance, Southern Oak Insurance, and Esquire Deposition Solutions.</p><p>The spike comes 13 days after Everest listed insurer Markel, which confirmed an outsider obtained some data. Ransomnews found no public confirmations yet from the newly named organizations checked, and four entries were too ambiguous to tie cleanly to a single organization.</p>]]></description>
+    </item>
+    <item>
+      <title>Open WebUI patches critical terminal preview path-traversal RCE (CVE-2026-154786, CVSS 9.6)</title>
+      <link>https://blog.ostorlab.co/open-webui-terminal-preview-rce-cve-2026-154786.html</link>
+      <guid isPermaLink="false">open-webui-cve-2026-154786-20261224181321</guid>
+      <pubDate>Thu, 24 Dec 2026 18:13:21 -0800</pubDate>
+      <enclosure url="https://blog.ostorlab.co/static/img/2026-12-24_open_webui_terminal_preview_rce_cve_2026_154786/cover.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blog.ostorlab.co/static/img/2026-12-24_open_webui_terminal_preview_rce_cve_2026_154786/cover.png" alt=""/></p><p><a href="https://blog.ostorlab.co/open-webui-terminal-preview-rce-cve-2026-154786.html">Ostorlab</a> analyzed CVE-2026-154786 (CVSS 3.1 9.6), a path-traversal vulnerability in Open WebUI versions 0.13.0 through 0.13.4 disclosed Dec 24 that lets a malicious page opened in the Browser preview tab escape its proxy prefix and call the configured terminal server API. That allows reading/writing files and executing commands as the terminal service account.</p><p>Default installs without a configured terminal server connection are not affected, and no in-the-wild exploitation has been reported. Administrators should upgrade to Open WebUI 0.13.5 or disable Tool Servers / remove the terminal server connection if unable to patch immediately.</p>]]></description>
+    </item>
     <item>
       <title>AdalFlow PyPI package compromised in supply chain attack (versions 1.1.5–1.1.13)</title>
       <link>https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack</link>
@@ -376,36 +400,6 @@
       <pubDate>Wed, 23 Dec 2026 14:19:55 -0800</pubDate>
       <enclosure url="https://breachnews.com/wp-content/uploads/2026/12/n0n-alphabet-doordash-lyft-dec2026-scaled.webp" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://breachnews.com/wp-content/uploads/2026/12/n0n-alphabet-doordash-lyft-dec2026-scaled.webp" alt=""/></p><p>Extortion group n0n moved 22 organizations to the exposed section of its leak site on December 23, 2026, after payment deadlines passed, naming Alphabet, DoorDash, Lyft, McKesson Corporation, HD Supply, HUMAN Security (claiming 817 GB from roughly 105 cloud containers), Fidelidade, Tolmar, Scienture Holdings, and others. None of the newly named organizations had issued public statements at publication.</p><p>Most headline entries point to marketing, storefront, or third-party analytics datasets rather than core production intrusions—for example, Alphabet’s listing cites October 2022 YouTube Music audience data and DoorDash’s cites device advertising IDs and hashed emails. Read the <a href="https://breachnews.com/breaches/n0n-alphabet-doordash-lyft-mckesson-leak-site-claims/">BreachNews listing breakdown</a> alongside <a href="https://www.dataminr.com/resources/intel-brief/n0n-extortion-group-and-third-party-risk/">Dataminr TRACE’s analysis</a> of n0n’s third-party platform compromise model.</p>]]></description>
-    </item>
-    <item>
-      <title>Unit 42 tracks 352 fake repositories rotating SalatStealer, Remus, and ZINCCASK infostealers</title>
-      <link>https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-Campaign-switches-from-SalatStealer-to-Remus.txt</link>
-      <guid isPermaLink="false">unit42-salatstealer-remus-352-repos-20261223135102</guid>
-      <pubDate>Wed, 23 Dec 2026 13:51:02 -0800</pubDate>
-      <enclosure url="https://opengraph.githubassets.com/a07fa4b58e33b4234acd2f5b50e35f5aeea47e71e6030a944cfebc743b327d34/PaloAltoNetworks/Unit42-timely-threat-intel" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://opengraph.githubassets.com/a07fa4b58e33b4234acd2f5b50e35f5aeea47e71e6030a944cfebc743b327d34/PaloAltoNetworks/Unit42-timely-threat-intel" alt=""/></p>
-<p>Palo Alto Networks Unit 42 published threat intelligence on December 23, 2026 detailing a coordinated fake Windows software campaign tracked between October 24 and December 15 across 352 historical guide pages, six rotating redirect domains, and 13 release repositories on a hosted source-code platform.</p>
-<p>Captures taken roughly 30 hours apart on the same release path swapped SalatStealer for Remus inside Software.zip while keeping nine decoy file hashes unchanged, and two days later delivered a third installer carrying a ZINCCASK configuration. A separate November 5 branch dropped a child binary that established Startup\JavaUpdate.lnk persistence and communicated over TCP port 30.</p>
-<p>Sources: <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-Campaign-switches-from-SalatStealer-to-Remus.txt">Unit 42 Timely Threat Intel (GitHub)</a> and <a href="https://x.com/Unit42_Intel/status/2135855726085968294">@Unit42_Intel on X</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Unconfirmed: MetaEncryptor claims 169GB data theft from UK digital forensics firm Detego Global</title>
-      <link>https://www.hookphish.com/blog/ransomware-group-metaencryptor-hits-detego-global/</link>
-      <guid isPermaLink="false">detego-global-metaencryptor-20261223180413</guid>
-      <pubDate>Wed, 23 Dec 2026 13:42:13 -0800</pubDate>
-      <enclosure url="https://www.hookphish.com/wp-content/uploads/feeds/hookphish-post-1798077022-ransomware-group-metaencryptor-hits-detego-global.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.hookphish.com/wp-content/uploads/feeds/hookphish-post-1798077022-ransomware-group-metaencryptor-hits-detego-global.jpg" alt=""/></p><p>The MetaEncryptor extortion group listed UK digital forensics firm Detego Global on its leak site on December 23, 2026 (around 1:42 PM PT), claiming to have stolen 169 GB of data from an incident dated December 22. Detego Global supplies digital forensics and case management tools to military, law enforcement, intelligence, and enterprise organizations.</p><p>The claim has not been independently confirmed by Detego Global. Sources: <a href="https://www.hookphish.com/blog/ransomware-group-metaencryptor-hits-detego-global/">HookPhish incident record</a> and <a href="https://breachnews.com/">BreachNews</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>MoneyGram agrees to $5 million New York DFS settlement over 2024 cyberattack</title>
-      <link>https://therecord.media/moneygram-new-york-state-5-million-settlement</link>
-      <guid isPermaLink="false">moneygram-ny-dfs-5m-settlement-20261223132500</guid>
-      <pubDate>Wed, 23 Dec 2026 13:25:00 -0800</pubDate>
-      <enclosure url="https://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg" alt=""/></p>
-<p>MoneyGram agreed to pay $5 million under a 15-page consent order with the New York Department of Financial Services resolving regulatory findings from its 2024 cyberattack, which disrupted global money transfers for more than 50 million customers.</p>
-<p>Investigators found that threat actors impersonated employees and convinced MoneyGram's third-party IT help desk to reset MFA credentials without proper verification, enabling widespread network access and theft of Social Security numbers, government IDs, bank account numbers, and transaction records. DFS cited violations involving MFA reset procedures, risk assessment policies, and third-party vendor governance; MoneyGram stated it has completed remediation.</p>
-<p>Source: <a href="https://therecord.media/moneygram-new-york-state-5-million-settlement">The Record</a>.</p>]]></description>
     </item>
   </channel>
 </rss>
