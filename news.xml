@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 09:12:36 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:15:29 -0800</lastBuildDate>
+    <item>
+      <title>ZeroTier disclosed on Dec 24, 2026 (evening ET) that unauthorized access Dec 18-22, 2026, detected Dec 21, reached its internal network, databases…</title>
+      <link>https://cyberinsider.com/zerotier-data-breach-network-security/</link>
+      <guid isPermaLink="false">zerotier-breach-controller-keys-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://cyberinsider.com/wp-content/uploads/2026/12/ZeroTier-confirms-data-breach-urges-users-to-recreate-their-networks.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://cyberinsider.com/wp-content/uploads/2026/12/ZeroTier-confirms-data-breach-urges-users-to-recreate-their-networks.png" alt=""/></p><p>ZeroTier disclosed on Dec 24, 2026 (evening ET) that unauthorized access Dec 18-22, 2026, detected Dec 21, reached its internal network, databases, limited billing data and potentially code repositories, and may have exposed ZeroTier-hosted controller keys. ZeroTier cannot confirm key access and has no evidence of misuse, but urges users to recreate networks (new networks use new keys), migrate devices and reset MFA. Traffic remains end-to-end encrypted.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach of virtual networking provider with possible hosted controller key exposure; below breaking bar, no confirmed misuse or mass exploitation.</p><p><b>Affected:</b> Legacy/New Central Dashboard, Controller Pool, Identity Management; hosted-controller networks created before notice.</p><p><b>Exploitation evidence:</b> ZeroTier status notice Dec 24 2026 evening ET: access Dec 18-22, detected Dec 21; credentials/keys rotated, vulns patched, new servers deployed.</p><p><b>Patch remediation:</b> Recreate ZeroTier networks and migrate devices, reset MFA, monitor for unexpected devices/admins/settings.</p><p><b>Primary source:</b> https://cyberinsider.com/zerotier-data-breach-network-security/</p><p><b>Dedup subject key:</b> zerotier-breach-controller-keys-20261225</p><p>Source: <a href="https://cyberinsider.com/zerotier-data-breach-network-security/">cyberinsider.com</a>.</p>]]></description>
+    </item>
     <item>
       <title>Adminer patches critical pre-auth RCE (GHSA-ppcf-545x-q33p, CVSS 9.8); official Docker image still ships vulnerable 6.3.2</title>
       <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
@@ -39,13 +47,6 @@
       <pubDate>Fri, 25 Dec 2026 01:10:24 -0800</pubDate>
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg" alt=""/></p><p>Following the Dec 24 compromise of two Adoptium bot accounts, <a href="https://x.com/adoptium/status/2136177602809225510">Eclipse Adoptium confirmed the incident</a>, rotated all affected secrets, and temporarily took the Adoptium API offline to verify build systems and Temurin releases. At 1:10 AM PT on Dec 25, <a href="https://x.com/adoptium/status/2136389083517567181">Adoptium announced</a> the API was back online and that integrity checks to date found no evidence of tampering with Eclipse Temurin release binaries, though <a href="https://status.adoptium.net/">status.adoptium.net</a> still showed API/V3/TRSS as major outages during the morning check.</p><p><a href="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html">The Hacker News noted</a> that the leaked marketplace signing key is separate from the GPG key signing Temurin binaries and that the altered Temurin 17 listing kept the original SHA-256 checksum, so checksum-verifying clients would reject external downloads.</p>]]></description>
-    </item>
-    <item>
-      <title>ZeroTier discloses Dec 18–22 breach, warns hosted controller keys may be exposed and urges network recreation</title>
-      <link>https://status.zerotier.com/posts/details/PEAUZTB</link>
-      <guid isPermaLink="false">zerotier-dec-2026-breach-recreate-networks-20261224170000</guid>
-      <pubDate>Thu, 24 Dec 2026 17:00:00 -0800</pubDate>
-      <description><![CDATA[<p>In an <a href="https://status.zerotier.com/posts/details/PEAUZTB">official Dec 24 security notice</a> (widely covered Dec 25 by <a href="https://cyberinsider.com/zerotier-data-breach-network-security/">CyberInsider</a>), virtual networking provider ZeroTier disclosed unauthorized access detected Dec 21 spanning Dec 18–22. Attackers reached internal networks, databases, limited billing data, and potentially code repositories.</p><p>ZeroTier rotated credentials and keys, patched vulnerabilities, and deployed new servers. While traffic stays end-to-end encrypted, the company warned the intruder could have accessed ZeroTier-hosted controller keys—potentially allowing unauthorized devices or network-config changes—with no confirmed evidence of abuse yet. Users are urged to recreate ZeroTier networks (picking up new controller keys), reset MFA, and monitor accounts for unexpected devices or admins.</p>]]></description>
     </item>
     <item>
       <title>OX Security tracks five-wave PyGhost PyPI campaign targeting PyHost Cloud (40+ malicious packages)</title>
@@ -102,6 +103,13 @@
       <pubDate>Thu, 24 Dec 2026 18:13:21 -0800</pubDate>
       <enclosure url="https://blog.ostorlab.co/static/img/2026-12-24_open_webui_terminal_preview_rce_cve_2026_154786/cover.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blog.ostorlab.co/static/img/2026-12-24_open_webui_terminal_preview_rce_cve_2026_154786/cover.png" alt=""/></p><p><a href="https://blog.ostorlab.co/open-webui-terminal-preview-rce-cve-2026-154786.html">Ostorlab</a> analyzed CVE-2026-154786 (CVSS 3.1 9.6), a path-traversal vulnerability in Open WebUI versions 0.13.0 through 0.13.4 disclosed Dec 24 that lets a malicious page opened in the Browser preview tab escape its proxy prefix and call the configured terminal server API. That allows reading/writing files and executing commands as the terminal service account.</p><p>Default installs without a configured terminal server connection are not affected, and no in-the-wild exploitation has been reported. Administrators should upgrade to Open WebUI 0.13.5 or disable Tool Servers / remove the terminal server connection if unable to patch immediately.</p>]]></description>
+    </item>
+    <item>
+      <title>ZeroTier discloses Dec 18–22 breach, warns hosted controller keys may be exposed and urges network recreation</title>
+      <link>https://status.zerotier.com/posts/details/PEAUZTB</link>
+      <guid isPermaLink="false">zerotier-dec-2026-breach-recreate-networks-20261224170000</guid>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 -0800</pubDate>
+      <description><![CDATA[<p>In an <a href="https://status.zerotier.com/posts/details/PEAUZTB">official Dec 24 security notice</a> (widely covered Dec 25 by <a href="https://cyberinsider.com/zerotier-data-breach-network-security/">CyberInsider</a>), virtual networking provider ZeroTier disclosed unauthorized access detected Dec 21 spanning Dec 18–22. Attackers reached internal networks, databases, limited billing data, and potentially code repositories.</p><p>ZeroTier rotated credentials and keys, patched vulnerabilities, and deployed new servers. While traffic stays end-to-end encrypted, the company warned the intruder could have accessed ZeroTier-hosted controller keys—potentially allowing unauthorized devices or network-config changes—with no confirmed evidence of abuse yet. Users are urged to recreate ZeroTier networks (picking up new controller keys), reset MFA, and monitor accounts for unexpected devices or admins.</p>]]></description>
     </item>
     <item>
       <title>Calif details zero-click AirDrop RCE chain on iOS 27.3 and credential-reuse bypass on 27.3.1</title>
