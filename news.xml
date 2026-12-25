@@ -7,7 +7,30 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 11:11:45 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:06:51 -0800</lastBuildDate>
+    <item>
+      <title>Greek digital bank Snappi discloses Dec 24 breach affecting 20,737 customers</title>
+      <link>https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/</link>
+      <guid isPermaLink="false">snappi-bank-breach-20261225120651</guid>
+      <pubDate>Fri, 25 Dec 2026 12:06:51 -0800</pubDate>
+      <description><![CDATA[<p>Greek digital bank Snappi disclosed on Dec 25, 2026 that a cybersecurity incident on Dec 24 may have exposed personal data belonging to 20,737 customers, including names, tax IDs, contact details, addresses, dates of birth, and account, transaction, loan, or card details. In a small number of cases, ID or passport numbers and third-party transfer counterparty details were also affected, though Snappi says passwords, PINs, CVVs, and readable full card numbers were not included. The bank says regulators and affected customers have been notified, services remain operational, and no evidence suggests customer funds were impacted.</p><p>Sources: <a href="https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/">Snappi announcement</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Italian payments group Nexi confirms Dec 10 breach exposing card details and limited CVVs</title>
+      <link>https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html</link>
+      <guid isPermaLink="false">nexi-payments-card-breach-20261225120651</guid>
+      <pubDate>Fri, 25 Dec 2026 09:35:40 -0800</pubDate>
+      <enclosure url="https://securityaffairs.com/wp-content/uploads/2026/12/image-47.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://securityaffairs.com/wp-content/uploads/2026/12/image-47.png" alt=""/></p><p>Italian payments group Nexi disclosed that unauthorized access detected on Dec 10, 2026 resulted in the theft of payment transaction data, including card details, a limited number of CVV security codes, and fewer contact records. Nexi says the breach affects a small fraction of cards, strong customer authentication mitigates unauthorized transactions where required, and Italy's data protection authority and card networks have been notified. Italy's Il Sole 24 Ore reported roughly 42,000 transactions were impacted, though Nexi's own notice did not state a figure.</p><p>Sources: <a href="https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html">SecurityAffairs</a>, <a href="https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali">Nexi notice</a>, <a href="https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC">Il Sole 24 Ore</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Knostic uncovers 108 fake Llama repos on Hugging Face executing code in hosted ComfyUI pods</title>
+      <link>https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell</link>
+      <guid isPermaLink="false">knostic-fake-llama-comfyui-20261225120651</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 -0800</pubDate>
+      <enclosure url="https://cdn.sanity.io/images/7p0iho0n/production/7393bbfe05fb50490ee24bba83de95965a3e097c-1734x907.png?rect=3,0,1728,907&amp;w=1200&amp;h=630&amp;fm=jpg&amp;fit=crop" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://cdn.sanity.io/images/7p0iho0n/production/7393bbfe05fb50490ee24bba83de95965a3e097c-1734x907.png?rect=3,0,1728,907&amp;w=1200&amp;h=630&amp;fm=jpg&amp;fit=crop" alt=""/></p><p>Knostic reported on Dec 24, 2026 that a single Hugging Face account (kuroken989, since disabled) uploaded 108 public repositories disguised as Llama models starting Dec 16. Each repo pointed the Transformers loader at a malicious nd_boot.py script that runs at import time when loaded with trust_remote_code=True inside hosted ComfyUI GPU pods, returning command output inside raised exception messages. Over five days, the scripts progressed from installing image models to reading cloud credentials, deleting models, and exfiltrating files.</p><p>Sources: <a href="https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell">Knostic</a>.</p>]]></description>
+    </item>
     <item>
       <title>Attacker abuses Indonesian university OPNsense firewall to scan 351,000+ WordPress sites</title>
       <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
@@ -375,30 +398,6 @@
   <pubDate>Thu, 24 Dec 2026 01:24:19 -0800</pubDate>
   <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg" type="image/jpeg" length="0"/>
   <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg" alt=""/></p><p>JFrog researchers uncovered a coordinated campaign using more than 40 systematically named Hugging Face repositories to probe AI model-ingestion backends for unsafe deserialization, SSRF, and injection weaknesses. The artifacts include malicious pickle payloads, crafted model files, and malformed SafeTensors objects aimed at pipelines processing Hugging Face-hosted LoRA models, with indicators pointing toward fal.ai.</p><p>The campaign spans a newly registered account (reyaelora7976) and an established account active since July 2023 (introvoyz041), alongside a Hugging Face Space running browser-based reconnaissance against internal services and AWS and Google Cloud metadata endpoints.</p><p>Source: <a href="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html">The Hacker News</a>.</p>]]></description>
-</item>
-    <item>
-  <title>French Interior Ministry suspends staff mobile phone system after ANSSI flags malicious connections</title>
-  <link>https://www.franceinfo.fr/internet/securite-sur-internet/le-systeme-d-information-de-gestion-des-telephones-portables-professionnels-du-ministere-de-l-interieur-interrompu-apres-des-connexions-suspectes_8342600.html</link>
-  <guid isPermaLink="false">france-interior-ministry-phone-system-anssi-20261224005800</guid>
-  <pubDate>Thu, 24 Dec 2026 00:58:00 -0800</pubDate>
-  <enclosure url="https://www.franceinfo.fr/pictures/BQV-xX2B9COf8-RcUvdC2TncyFQ/0x94:5000x2906/1500x843/2026/12/24/6b2cdde2e12da422989224.jpg" type="image/jpeg" length="0"/>
-  <description><![CDATA[<p><img src="https://www.franceinfo.fr/pictures/BQV-xX2B9COf8-RcUvdC2TncyFQ/0x94:5000x2906/1500x843/2026/12/24/6b2cdde2e12da422989224.jpg" alt=""/></p><p>France's Interior Ministry suspended the information system used to manage staff professional mobile phones on December 24 as a precaution after the national cybersecurity agency ANSSI detected suspicious malicious connections targeting the platform.</p><p>The ministry said operational systems used by police and gendarmes were not affected while authorities investigate the incident.</p><p>Sources: <a href="https://www.franceinfo.fr/internet/securite-sur-internet/le-systeme-d-information-de-gestion-des-telephones-portables-professionnels-du-ministere-de-l-interieur-interrompu-apres-des-connexions-suspectes_8342600.html">franceinfo</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-24/french-interior-ministry-targeted-by-cyberattack-on-phone-system">Bloomberg</a>.</p>]]></description>
-</item>
-    <item>
-  <title>Singapore NHG Health CRM breach exposes personal data of 1.1 million people</title>
-  <link>https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791</link>
-  <guid isPermaLink="false">singapore-nhg-health-1m-crm-breach-20261223235900</guid>
-  <pubDate>Wed, 23 Dec 2026 23:59:00 -0800</pubDate>
-  <enclosure url="https://dam.mediacorp.sg/image/upload/s--ZnVX0-fG--/c_crop,h_1125,w_2000,x_0,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/10/13/_wal7967.jpg?itok=2d8pN_DU" type="image/jpeg" length="0"/>
-  <description><![CDATA[<p><img src="https://dam.mediacorp.sg/image/upload/s--ZnVX0-fG--/c_crop,h_1125,w_2000,x_0,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/10/13/_wal7967.jpg?itok=2d8pN_DU" alt=""/></p><p>NHG Health and health-tech agency Synapxe disclosed on December 24 that unauthorized access to NHG Health's customer relationship management system exposed personal details of about 1.1 million people, including names, contact details, NRIC numbers, ages, and administrative codes for chronic diseases. Medical records, credit card data, and banking information sit on separate systems and were not accessed.</p><p>The activity was detected on December 22, with historical logs revealing three earlier access events in August and September 2026 via an apparent weakness in a vendor service. Health Minister Ong Ye Kung said there is no evidence of data extraction or ransom demands so far and suggested it may have been an opportunistic AI-assisted attack.</p><p>Sources: <a href="https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791">CNA</a>, <a href="https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/">Reuters</a>.</p>]]></description>
-</item>
-    <item>
-  <title>Microsoft warns of unpatched Windows SMB AES-GMAC signing flaw (CVE-2026-126983, CVSS 7.4)</title>
-  <link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
-  <guid isPermaLink="false">microsoft-smb-aes-gmac-cve-2026-126983-20261223223200</guid>
-  <pubDate>Wed, 23 Dec 2026 22:32:00 -0800</pubDate>
-  <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg" type="image/jpeg" length="0"/>
-  <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg" alt=""/></p><p>Microsoft published advisory ADV260003 warning of CVE-2026-126983 (CVSS 7.4), an unpatched SMB 3.1.1 AES-GMAC signing nonce-reuse flaw affecting Windows 11 (23H2 through 26H2), Windows Server 2022 and 2025 (including Server Core), and other SMB implementations such as Samba. An attacker who can intercept a signed session could forge traffic to read, modify, or delete files accessible to the signed-in user without holding server credentials.</p><p>No exploitation has been reported and Microsoft rated exploitation as less likely while it prepares a security update. Administrators are given three temporary mitigations, with SMB over RDMA systems advised to require SMB encryption to avoid a separate Bug Check 0x27 crash bug tied to alternate signing algorithms.</p><p>Sources: <a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260003">Microsoft ADV260003</a>, <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126983">CVE-2026-126983</a>, <a href="https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html">The Hacker News</a>.</p>]]></description>
 </item>
       </channel>
 </rss>
