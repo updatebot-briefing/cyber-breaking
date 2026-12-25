@@ -7,7 +7,29 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 12:06:51 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:05:41 -0800</lastBuildDate>
+    <item>
+      <title>Iberia cyberattack exposes passenger data in lost-luggage system breach</title>
+      <link>https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach</link>
+      <guid isPermaLink="false">iberia-lost-luggage-breach-20261225130541</guid>
+      <pubDate>Fri, 25 Dec 2026 08:26:28 -0800</pubDate>
+      <enclosure url="https://images.euronews.com/articles/stories/10/04/84/62/1200x675_cmsv2_c994defc-a858-59b5-9920-0aa20d20c4b5-10048462.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://images.euronews.com/articles/stories/10/04/84/62/1200x675_cmsv2_c994defc-a858-59b5-9920-0aa20d20c4b5-10048462.jpg" alt=""/></p><p>Spanish airline Iberia notified affected travelers starting Christmas Eve that attackers gained unauthorized access to its lost-luggage management system, exposing names, email addresses, phone numbers, passenger IDs, ticket numbers, flight routes, baggage tags, and delivery addresses. Iberia says passwords and payment card details were not compromised and characterizes the incident as small-scale without disclosing a victim count.</p><p>The airline warns affected passengers to watch for targeted phishing using stolen ticket and route details and says it has reported the breach to data protection authorities. Iberia previously disclosed a November 2025 supplier breach and received a 650,000 euro penalty in March 2026 over earlier security shortcomings.</p><p>Source: <a href="https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach">Euronews</a></p>]]></description>
+    </item>
+    <item>
+      <title>CleverReach discloses Dec 22 breach via zero-day; DKIM keys, OAuth tokens, and bcrypt hashes exposed</title>
+      <link>https://support.cleverreach.com/hc/en-us/articles/42002378710930-Important-Information-About-a-Security-Incident</link>
+      <guid isPermaLink="false">cleverreach-breach-dec22-20261225130541</guid>
+      <pubDate>Fri, 25 Dec 2026 01:45:00 -0800</pubDate>
+      <description><![CDATA[<p>German email-marketing and newsletter provider CleverReach disclosed that attackers exploited a previously unknown vulnerability during the night leading into Tuesday, December 22, 2026, gaining temporary access to part of its systems. Depending on the account, exposed data includes usernames, email addresses, mailing addresses, phone numbers, bcrypt password hashes, DKIM keys, REST API OAuth tokens, and in some cases recipient email lists; payment data, PayPal data, and SEPA mandates were unaffected.</p><p>CleverReach says it deleted all OAuth tokens as a precaution, temporarily suspended and later restored email sending for some accounts, and reported the intrusion to data protection regulators and the Cybercrime Division of the Lower Saxony State Criminal Police Office. Customers are urged to change passwords, enable two-factor authentication, regenerate DKIM keys and DNS records, and reconnect REST API integrations.</p><p>Source: <a href="https://support.cleverreach.com/hc/en-us/articles/42002378710930-Important-Information-About-a-Security-Incident">CleverReach Security Incident Notice</a> (updated Dec 25, 2026, 10:45 a.m. local time)</p>]]></description>
+    </item>
+    <item>
+      <title>Total Waste Solutions breach expands to 143 Belgian municipalities, exposing national register and ID numbers</title>
+      <link>https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/</link>
+      <guid isPermaLink="false">total-waste-solutions-belgium-143-20261225130541</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 -0800</pubDate>
+      <description><![CDATA[<p>A breach at Total Waste Solutions (TWS), an IT software provider for municipal waste management and recycling centers in Belgium, now affects 143 municipalities according to a list published by Flemish authorities. Compromised personal information includes names, addresses, dates of birth, national register numbers, and identity card numbers.</p><p>The incident was reported to the Centre for Cybersecurity Belgium (CCB) on November 16, 2026. Investigators found that attackers exploited an unpatched critical vulnerability to reach TWS infrastructure and access a storage server.</p><p>Source: <a href="https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/">DataBreaches.net</a> (citing French Breaches)</p>]]></description>
+    </item>
     <item>
       <title>Greek digital bank Snappi discloses Dec 24 breach affecting 20,737 customers</title>
       <link>https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/</link>
@@ -375,29 +397,5 @@
     <enclosure url="https://dailysecurityreview.com/wp-content/uploads/2026/12/featured_1798109033-1.jpg" type="image/jpeg" length="0"/>
     <description><![CDATA[<p><img src="https://dailysecurityreview.com/wp-content/uploads/2026/12/featured_1798109033-1.jpg" alt=""/></p><p>IBM released fixes for 27 vulnerabilities across IBM Verify Identity Access and IBM Security Verify Access (five critical, 10 high, nine medium, three low), led by CVE-2026-17205 (CVSS 9.8), an improper authentication and certificate validation flaw allowing unauthenticated remote authentication bypass. All five critical flaws are reachable remotely without an account, and no workaround is available; other notable fixes include impersonation flaw CVE-2026-16820 and Java deserialization flaw CVE-2026-16995.</p><p>IBM fixed the issues in versions 11.0.4 and 10.0.9.5, covering 10.0 through 10.0.9.4 IF001 and 11.0 through 11.0.3.2 IF001. No active exploitation, public exploit, or CISA KEV listing has been reported. Sources: <a href="https://dailysecurityreview.com/resources/ibm-fixes-critical-authentication-bypass-in-verify-identity-access/">Daily Security Review</a>, <a href="https://www.ibm.com/support/pages/node/7301977">IBM Security Bulletin</a>, and <a href="https://securityonline.info/cve-watchtower/cve-2026-17205/">SecurityOnline</a>.</p>]]></description>
   </item>
-    <item>
-      <title>Spanish utility giant Endesa confirms customer data theft in third-party vendor breach</title>
-      <link>https://es.euronews.com/2026/12/24/endesa-confirma-el-robo-de-datos-personales-de-clientes-tras-un-ciberataque-a-un-proveedor</link>
-      <guid isPermaLink="false">endesa-supplier-data-breach-20261224141130</guid>
-      <pubDate>Thu, 24 Dec 2026 03:01:00 -0800</pubDate>
-      <enclosure url="https://images.euronews.com/articles/stories/10/04/73/24/1200x675_cmsv2_836e96c7-5468-5736-9734-afd0aa26cff9-10047324.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://images.euronews.com/articles/stories/10/04/73/24/1200x675_cmsv2_836e96c7-5468-5736-9734-afd0aa26cff9-10047324.jpg" alt=""/></p><p>Spain's largest electric utility, Endesa, notified customers on Dec 24 that a cyberattack against an external digital contract-signing provider exposed personal data including full names, phone numbers, email addresses, and national ID (DNI) numbers. Endesa said it learned of the incident on Dec 9 and notified Spain's data protection authority (AEPD).</p><p>Endesa stated that banking details were not compromised, its own infrastructure remained unaffected, and services are operating normally. The company has not disclosed how many customers were impacted or named the vendor, and warned customers to watch for phishing and impersonation attempts.</p><p>Sources: <a href="https://es.euronews.com/2026/12/24/endesa-confirma-el-robo-de-datos-personales-de-clientes-tras-un-ciberataque-a-un-proveedor">Euronews</a></p>]]></description>
-    </item>
-    <item>
-    <title>MongoDB Ops Manager CVE-2026-155101 update: versions 8.0.29 and 9.0.3 confirmed patched</title>
-    <link>https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</link>
-    <guid isPermaLink="false">mongodb-ops-manager-cve-2026-155101-patch-update-20261224014951</guid>
-    <pubDate>Thu, 24 Dec 2026 01:49:51 -0800</pubDate>
-    <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg" alt=""/></p><p>MongoDB revised the CVE record and release notes on December 24, 2026 for CVE-2026-155101 (CVSS 9.8 v3.1 / 9.3 v4.0), clarifying that Ops Manager 8.0.29 and 9.0.3 (released December 3) actually fix the critical Unicode case-handling password-reset flaw rather than being affected by it. Affected installations are 8.0.0–8.0.28 and 9.0.0–9.0.2 when self-registration is enabled (the default), allowing unauthenticated attackers to reset any local user password including Global Owner.</p><p>Sources: <a href="https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/">BleepingComputer</a>, <a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">The Hacker News</a></p>]]></description>
-  </item>
-    <item>
-  <title>JFrog uncovers 40+ Hugging Face repositories testing attacks on AI model infrastructure</title>
-  <link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
-  <guid isPermaLink="false">jfrog-40-huggingface-lora-repos-20261224012419</guid>
-  <pubDate>Thu, 24 Dec 2026 01:24:19 -0800</pubDate>
-  <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg" type="image/jpeg" length="0"/>
-  <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg" alt=""/></p><p>JFrog researchers uncovered a coordinated campaign using more than 40 systematically named Hugging Face repositories to probe AI model-ingestion backends for unsafe deserialization, SSRF, and injection weaknesses. The artifacts include malicious pickle payloads, crafted model files, and malformed SafeTensors objects aimed at pipelines processing Hugging Face-hosted LoRA models, with indicators pointing toward fal.ai.</p><p>The campaign spans a newly registered account (reyaelora7976) and an established account active since July 2023 (introvoyz041), alongside a Hugging Face Space running browser-based reconnaissance against internal services and AWS and Google Cloud metadata endpoints.</p><p>Source: <a href="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html">The Hacker News</a>.</p>]]></description>
-</item>
       </channel>
 </rss>
