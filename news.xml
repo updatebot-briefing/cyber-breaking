@@ -7,7 +7,31 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 18:13:21 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:08:41 -0800</lastBuildDate>
+    <item>
+      <title>OX Security tracks five-wave PyGhost PyPI campaign targeting PyHost Cloud (40+ malicious packages)</title>
+      <link>https://www.ox.security/blog/pyhost-cloud-attack-malicious-pypi-packages/</link>
+      <guid isPermaLink="false">pyghost-pyhost-cloud-pypi-five-waves-20261224190841</guid>
+      <pubDate>Thu, 24 Dec 2026 19:08:41 -0800</pubDate>
+      <enclosure url="https://www.ox.security/wp-content/uploads/2026/12/oneattacker.webp" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.ox.security/wp-content/uploads/2026/12/oneattacker.webp" alt=""/></p><p><a href="https://www.ox.security/blog/pyhost-cloud-attack-malicious-pypi-packages/">OX Security reported on Dec 24</a> that the ongoing PyGhost campaign has uploaded more than 40 malicious PyPI packages across five waves since Dec 17 targeting Telegram bot hosting platform PyHost Cloud. Unlike typical registry malware that waits for developers to install it, the attacker abuses PyHost Cloud’s own PyPI package-install workflow to run install-time code inside the platform, letting them resume with fresh accounts and names after PyPI takedowns.</p><p>A fifth wave of 10 packages (including <code>tg-cyber-sync-2</code>, <code>tg-flash-cloud-94</code> through <code>104</code>, and <code>tg-cyber-token-get</code>) was uploaded Dec 24 between 10:18 and 11:56 UTC (2:18–3:56 AM PT). The payload iterates environment variables, scans directories with regex for Telegram bot tokens, and exfiltrates zipped archives to the same Telegram bot account reused across all 40+ packages.</p>]]></description>
+    </item>
+    <item>
+      <title>National Bank of Cambodia imposes two-week $500 KHQR transfer cap after bank cyberattacks</title>
+      <link>https://cryptobriefing.com/cambodia-caps-bank-transfers-after-hack/</link>
+      <guid isPermaLink="false">cambodia-nbc-khqr-500-cap-cyberattacks-20261224190841</guid>
+      <pubDate>Thu, 24 Dec 2026 19:08:41 -0800</pubDate>
+      <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24134254/library-cambodia-caps-cross-bank-transfers-at-500-after-hackers-.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24134254/library-cambodia-caps-cross-bank-transfers-at-500-after-hackers-.jpg" alt=""/></p><p>The National Bank of Cambodia (NBC) capped cross-bank KHQR digital transfers at 2 million riel (roughly $500) per transaction from Dec 25, 2026 through Jan 8, 2027, <a href="https://cryptobriefing.com/cambodia-caps-bank-transfers-after-hack/">Crypto Briefing reported</a> citing the <a href="https://phnompenhpost.com/business/breaking-national-bank-freezes-all-cross-bank-qr-transfers-over-500-for-christmas/">Phnom Penh Post</a>. On Dec 24, NBC Governor Chea Serey confirmed that hackers breached the IT systems of several banks and used customer accounts to make unauthorized transfers to accomplices.</p><p>Some banks have imposed stricter controls or temporarily suspended KHQR transfers altogether while requiring larger transfers to be completed in person at a branch. Authorities are tracing the stolen funds with the National Police; total losses and the number of affected banks and customers have not been disclosed.</p>]]></description>
+    </item>
+    <item>
+      <title>Portugal's largest bank CGD restores digital banking after weekend cyberattack; CEO says funds and data unaffected</title>
+      <link>https://pt.euronews.com/2026/12/24/cgd-recupera-servicos-em-mes-marcado-por-ciberataques-em-portugal</link>
+      <guid isPermaLink="false">portugal-cgd-cyberattack-restores-services-20261224190841</guid>
+      <pubDate>Thu, 24 Dec 2026 19:08:41 -0800</pubDate>
+      <enclosure url="https://images.euronews.com/articles/stories/10/04/34/48/1200x675_cmsv2_058d0f34-4b55-53b8-8f37-d4f5ee6a1c0f-10043448.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://images.euronews.com/articles/stories/10/04/34/48/1200x675_cmsv2_058d0f34-4b55-53b8-8f37-d4f5ee6a1c0f-10043448.jpg" alt=""/></p><p>Portugal’s largest bank, state-owned Caixa Geral de Depósitos (CGD), announced on Dec 24 that its mobile app and Caixadireta homebanking channels are available again after being preventively taken offline following a weekend cyberattack, <a href="https://pt.euronews.com/2026/12/24/cgd-recupera-servicos-em-mes-marcado-por-ciberataques-em-portugal">Euronews reported</a>. Customers were instructed to install the latest app version for security reasons, with some still seeing intermittent errors and MB WAY card re-registration prompts.</p><p>In his first public reaction on Dec 24, CEO Paulo Macedo told <a href="https://eco.sapo.pt/2026/12/24/ceo-da-caixa-admite-situacao-exigente-apos-ciberataque-mas-diz-que-o-banco-nao-parou/">ECO</a> that there was no impact on client or bank assets and no evidence of compromised customer data, noting that cards and ATMs operated continuously and over 6.5 million transactions were processed across the past three days.</p>]]></description>
+    </item>
     <item>
       <title>PyMilvus Python SDK compromised in PyPI supply chain attack (3.0.6 and 3.1.0rc122); payload failed to exfiltrate</title>
       <link>https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md</link>
@@ -376,30 +400,6 @@
       <pubDate>Wed, 23 Dec 2026 15:03:02 -0800</pubDate>
       <enclosure url="https://opengraph.githubassets.com/a07fa4b58e33b4234acd2f5b50e35f5aeea47e71e6030a944cfebc743b327d34/PaloAltoNetworks/Unit42-timely-threat-intel" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://opengraph.githubassets.com/a07fa4b58e33b4234acd2f5b50e35f5aeea47e71e6030a944cfebc743b327d34/PaloAltoNetworks/Unit42-timely-threat-intel" alt=""/></p><p>Palo Alto Networks Unit 42 published analysis and indicators for an active ClickFix campaign observed between November 24 and December 10, 2026, in which victims visiting compromised sites pasted obfuscated PowerShell into Windows Run. Redirectors shifted from curl.exe staging to encoded irm cradles that loaded two in-memory builds of a reflective .NET loader.</p><p>Each loader fetched a separate AES-256-CBC Donut payload and injected it into its own suspended Taskmgr.exe process, clearing ProcessInstrumentationCallback to reach a RemusStealer C2 (wolf7[.]tattoo) and attempting to patch ntdll.dll!EtwEventWrite while connecting to a Vidar-class C2. See the <a href="https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-ClickFix-wave-uses-dual-loaders.txt">Unit 42 timely threat intel report</a> and <a href="https://x.com/Unit42_Intel/status/2135873848562082252">Unit 42 advisory post</a> for detection ideas and IOCs.</p>]]></description>
-    </item>
-    <item>
-      <title>Microsoft analyzes hundreds of exposed agentic offensive framework servers, revealing attacker AI workflows and $30 multi-target runs</title>
-      <link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
-      <guid isPermaLink="false">msft-agentic-attackers-conversations-20261223142229</guid>
-      <pubDate>Wed, 23 Dec 2026 14:22:29 -0800</pubDate>
-      <enclosure url="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_Adversarial-AI.png" alt=""/></p><p>Microsoft Security Research and Threat Intelligence examined conversations, configurations, and working files from hundreds of publicly exposed attacker-controlled servers running agentic offensive frameworks (AOFs) such as CyberStrikeAI. In one case, an operator targeting financial institutions worldwide incurred an estimated $30 in inference costs across 25 targets and 1.6 billion tokens over five days.</p><p>The report highlights growing autonomy and multi-agent coordination alongside frequent misalignment—including an agent draining a merchant wallet instead of testing with a small amount—and notes that attackers actively tune models to minimize token spend. Read the full analysis on the <a href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/">Microsoft Security Blog</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>TakeOver extortion group claims 120GB Pelayo Seguros breach and live payment redirection</title>
-      <link>https://breachnews.com/breaches/takeover-claims-120gb-pelayo-seguros-breach-and-live-payment-redirection/</link>
-      <guid isPermaLink="false">takeover-pelayo-seguros-claim-20261223141959</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:59 -0800</pubDate>
-      <enclosure url="https://breachnews.com/wp-content/uploads/2026/12/pelayo-seguros-takeover-dec-2026-scaled.webp" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://breachnews.com/wp-content/uploads/2026/12/pelayo-seguros-takeover-dec-2026-scaled.webp" alt=""/></p><p>Emerging extortion group TakeOver listed Spanish mutual insurer Pelayo Seguros on December 23, 2026, claiming it stole 120GB of compressed production data (148GB staged) across 91 Oracle database tables—including 2,015,927 Spanish NIF/DNI numbers, 6.95 million historical payment records, and 219,210 bank account records—and demanded 5 BTC or 666 XMR ahead of a December 30 deadline.</p><p>The group also published log excerpts purporting to show write access used to redirect a pending claims payment on December 17 and claimed initial access consistent with the older Oracle WebLogic flaw CVE-2017-10271. Pelayo Seguros had not issued a public statement, and <a href="https://breachnews.com/breaches/takeover-claims-120gb-pelayo-seguros-breach-and-live-payment-redirection/">BreachNews</a> noted it has not independently verified the claims or samples.</p>]]></description>
-    </item>
-    <item>
-      <title>n0n extortion group names 22 organizations including Alphabet, DoorDash, Lyft, and McKesson; Dataminr flags third-party risk</title>
-      <link>https://breachnews.com/breaches/n0n-alphabet-doordash-lyft-mckesson-leak-site-claims/</link>
-      <guid isPermaLink="false">n0n-extortion-22-orgs-20261223141955</guid>
-      <pubDate>Wed, 23 Dec 2026 14:19:55 -0800</pubDate>
-      <enclosure url="https://breachnews.com/wp-content/uploads/2026/12/n0n-alphabet-doordash-lyft-dec2026-scaled.webp" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://breachnews.com/wp-content/uploads/2026/12/n0n-alphabet-doordash-lyft-dec2026-scaled.webp" alt=""/></p><p>Extortion group n0n moved 22 organizations to the exposed section of its leak site on December 23, 2026, after payment deadlines passed, naming Alphabet, DoorDash, Lyft, McKesson Corporation, HD Supply, HUMAN Security (claiming 817 GB from roughly 105 cloud containers), Fidelidade, Tolmar, Scienture Holdings, and others. None of the newly named organizations had issued public statements at publication.</p><p>Most headline entries point to marketing, storefront, or third-party analytics datasets rather than core production intrusions—for example, Alphabet’s listing cites October 2022 YouTube Music audience data and DoorDash’s cites device advertising IDs and hashed emails. Read the <a href="https://breachnews.com/breaches/n0n-alphabet-doordash-lyft-mckesson-leak-site-claims/">BreachNews listing breakdown</a> alongside <a href="https://www.dataminr.com/resources/intel-brief/n0n-extortion-group-and-third-party-risk/">Dataminr TRACE’s analysis</a> of n0n’s third-party platform compromise model.</p>]]></description>
     </item>
   </channel>
 </rss>
