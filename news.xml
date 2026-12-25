@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 09:15:29 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:16:34 -0800</lastBuildDate>
     <item>
       <title>ZeroTier disclosed on Dec 24, 2026 (evening ET) that unauthorized access Dec 18-22, 2026, detected Dec 21, reached its internal network, databases…</title>
       <link>https://cyberinsider.com/zerotier-data-breach-network-security/</link>
@@ -15,6 +15,14 @@
       <pubDate>Fri, 25 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://cyberinsider.com/wp-content/uploads/2026/12/ZeroTier-confirms-data-breach-urges-users-to-recreate-their-networks.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://cyberinsider.com/wp-content/uploads/2026/12/ZeroTier-confirms-data-breach-urges-users-to-recreate-their-networks.png" alt=""/></p><p>ZeroTier disclosed on Dec 24, 2026 (evening ET) that unauthorized access Dec 18-22, 2026, detected Dec 21, reached its internal network, databases, limited billing data and potentially code repositories, and may have exposed ZeroTier-hosted controller keys. ZeroTier cannot confirm key access and has no evidence of misuse, but urges users to recreate networks (new networks use new keys), migrate devices and reset MFA. Traffic remains end-to-end encrypted.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach of virtual networking provider with possible hosted controller key exposure; below breaking bar, no confirmed misuse or mass exploitation.</p><p><b>Affected:</b> Legacy/New Central Dashboard, Controller Pool, Identity Management; hosted-controller networks created before notice.</p><p><b>Exploitation evidence:</b> ZeroTier status notice Dec 24 2026 evening ET: access Dec 18-22, detected Dec 21; credentials/keys rotated, vulns patched, new servers deployed.</p><p><b>Patch remediation:</b> Recreate ZeroTier networks and migrate devices, reset MFA, monitor for unexpected devices/admins/settings.</p><p><b>Primary source:</b> https://cyberinsider.com/zerotier-data-breach-network-security/</p><p><b>Dedup subject key:</b> zerotier-breach-controller-keys-20261225</p><p>Source: <a href="https://cyberinsider.com/zerotier-data-breach-network-security/">cyberinsider.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>On Dec 24, 2026 at 21:47 PT, researcher Abhinav Agarwal disclosed on oss-security three wolfSSL client-certificate authentication bypasses (proposed…</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1329</link>
+      <guid isPermaLink="false">wolfssl-client-cert-bypasses-no-cve-20261225</guid>
+      <pubDate>Fri, 25 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://seclists.org/images/oss-sec-img.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://seclists.org/images/oss-sec-img.png" alt=""/></p><p>On Dec 24, 2026 at 21:47 PT, researcher Abhinav Agarwal disclosed on oss-security three wolfSSL client-certificate authentication bypasses (proposed CVSS 9.1 each), reproduced against nginx with ssl_verify_client on, fixed in wolfSSL 5.9.4/5.9.6 but issued without CVEs. Affected ranges span v3.11.0-v5.9.4 depending on flaw, so CVE-based scanners may miss them. Upgrade to wolfSSL 5.9.6 and restart services; no in-the-wild exploitation reported.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major mTLS auth bypasses in widely embedded TLS library, no CVE tracking; below breaking bar, no confirmed exploitation.</p><p><b>Affected:</b> wolfSSL 4.2.0-5.9.4 (client CA stays trusted, fixed 5.9.6); 3.11.0-5.9.2 and 5.2.0-5.9.2 (fixed 5.9.4).</p><p><b>Exploitation evidence:</b> Researcher primary oss-sec post Dec 24 2026 21:47 PT with nginx reproduction; no ITW exploitation reported.</p><p><b>Patch remediation:</b> Upgrade to wolfSSL 5.9.6, rebuild statically linked apps, fully restart services.</p><p><b>Primary source:</b> https://seclists.org/oss-sec/2026/q4/1329</p><p><b>Dedup subject key:</b> wolfssl-client-cert-bypasses-no-cve-20261225</p><p>Source: <a href="https://seclists.org/oss-sec/2026/q4/1329">seclists.org</a>.</p>]]></description>
     </item>
     <item>
       <title>Adminer patches critical pre-auth RCE (GHSA-ppcf-545x-q33p, CVSS 9.8); official Docker image still ships vulnerable 6.3.2</title>
