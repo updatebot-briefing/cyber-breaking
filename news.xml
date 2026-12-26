@@ -7,7 +7,29 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 13:07:00 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:10:00 -0800</lastBuildDate>
+    <item>
+      <title>University of Arizona disables NetID systems, email, and Teams after cybersecurity incident</title>
+      <link>https://www.kold.com/2026/12/26/u-limits-access-university-systems-after-cybersecurity-incident/</link>
+      <guid isPermaLink="false">uofa-cybersecurity-incident-netid-outage-20261226141000</guid>
+      <pubDate>Sat, 26 Dec 2026 11:49:10 -0800</pubDate>
+      <enclosure url="https://gray-kold-prod.gtv-cdn.com/resizer/v2/RRDL2W5YEFFGXKSEHUWGWH4V4Y.jpg?auth=d8b1c8ce63620fac0b18fb13263fa56b0eaad60a04c6e9fc9b1e87bab73daa12&amp;width=1200&amp;height=600&amp;smart=true" type="image/jpeg" length="0" />
+      <description><![CDATA[<p><img src="https://gray-kold-prod.gtv-cdn.com/resizer/v2/RRDL2W5YEFFGXKSEHUWGWH4V4Y.jpg?auth=d8b1c8ce63620fac0b18fb13263fa56b0eaad60a04c6e9fc9b1e87bab73daa12&width=1200&height=600&smart=true" alt=""/></p>
+<p>The University of Arizona announced at 11:00 AM PT on December 26, 2026 that it is responding to a cybersecurity incident that occurred on December 24. As a precaution, the university temporarily cut off access to systems requiring NetID authentication, including Microsoft 365 (Outlook email and Teams), UAccess, EDGE Learning, Brightspace (D2L), and Box.</p>
+<p>Officials urged students and staff to report any suspicious email activity or unexpected Duo two-factor authentication prompts to security@arizona.edu, and university police noted there is no physical threat to campus. No threat actor or scope of impact has been disclosed yet.</p>
+<p>Sources: <a href="https://it.arizona.edu/incident">University of Arizona UITS Incident Updates</a>, <a href="https://www.kold.com/2026/12/26/u-limits-access-university-systems-after-cybersecurity-incident/">KOLD 13 News</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Lido exits 1,144 Launchnodes Ethereum validators (~259,596 ETH) after infrastructure compromise</title>
+      <link>https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340</link>
+      <guid isPermaLink="false">lido-launchnodes-validator-exits-20261226141000</guid>
+      <pubDate>Sat, 26 Dec 2026 08:14:28 -0800</pubDate>
+      <enclosure url="https://europe1.discourse-cdn.com/flex013/uploads/lido/original/1X/8d3e77d0e4936c97f2b6189ab18370bd88fbe91e.png" type="image/jpeg" length="0" />
+      <description><![CDATA[<p><img src="https://europe1.discourse-cdn.com/flex013/uploads/lido/original/1X/8d3e77d0e4936c97f2b6189ab18370bd88fbe91e.png" alt=""/></p>
+<p>In a December 26, 2026 update on the Lido Governance forum, contributors confirmed an orderly precautionary exit of 1,144 Ethereum validators operated by Launchnodes—holding 259,596 ETH (~2.75% of Lido stake), with 182,897 ETH currently offline—following an infrastructure compromise. Launchnodes took the potentially impacted infrastructure offline on December 23, and Lido said its own protocol and smart contracts are unaffected.</p>
+<p>There is no indication that validator keys were accessed or of elevated slashing risk, and stETH holders and integrators need take no action. Most stake is migrating to other Curated Module operators over roughly 17 days, with an estimated reward impact of ~421 ETH (~0.17% of annual rewards) that Launchnodes will be asked to reimburse.</p>
+<p>Sources: <a href="https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340">Lido Governance Security Disclosure</a>, <a href="https://ripplecoinnews.com/lido-exits-launchnodes-validators-259596-eth/">RippleCoinNews</a>.</p>]]></description>
+    </item>
     <item>
       <title>Linux TCP exploit chain (THE-TCP-RCE) achieves pre-auth remote root via two older kernel bugs</title>
       <link>https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html</link>
@@ -395,21 +417,5 @@
     <enclosure url="https://www.livemint.com/lm-img/img/2026/12/25/1600x900/cyberattack_1798172986771_aVCK_1798172987000_lY5T_a4559936-0988-4267-a045-ffe9ebfae4e3_5brM.jpeg" type="image/jpeg" length="0"/>
     <description><![CDATA[<p><img src="https://www.livemint.com/lm-img/img/2026/12/25/1600x900/cyberattack_1798172986771_aVCK_1798172987000_lY5T_a4559936-0988-4267-a045-ffe9ebfae4e3_5brM.jpeg" alt=""/></p><p>More than 100 Rajasthan state government websites were taken offline as a precaution after officials detected suspicious cyber activity, reported by <a href="https://www.livemint.com/ai/over-100-rajasthan-govt-websites-taken-offline-after-suspected-ransomware-threat-11798171497100.html">Mint</a> and <a href="https://www.indiatoday.in/technology/news/story/rajasthan-government-pulls-plug-on-100-websites-amid-fears-of-ransomware-attack-3068639-2026-12-25">India Today</a>. The state's Information Technology and Communication Department said the activity appeared connected to preparations for ransomware attacks targeting Microsoft-based platforms as part of a global campaign.</p><p>The precautionary shutdown disrupted property e-registration, internal e-filing, and portals for Finance, Personnel, General Administration, Commercial Tax, Panchayati Raj and Rural Development, and the state Assembly.</p>]]></description>
   </item>
-    <item>
-      <title>OX Security tracks five-wave PyGhost PyPI campaign targeting PyHost Cloud (40+ malicious packages)</title>
-      <link>https://www.ox.security/blog/pyhost-cloud-attack-malicious-pypi-packages/</link>
-      <guid isPermaLink="false">pyghost-pyhost-cloud-pypi-five-waves-20261224190841</guid>
-      <pubDate>Thu, 24 Dec 2026 19:08:41 -0800</pubDate>
-      <enclosure url="https://www.ox.security/wp-content/uploads/2026/12/oneattacker.webp" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.ox.security/wp-content/uploads/2026/12/oneattacker.webp" alt=""/></p><p><a href="https://www.ox.security/blog/pyhost-cloud-attack-malicious-pypi-packages/">OX Security reported on Dec 24</a> that the ongoing PyGhost campaign has uploaded more than 40 malicious PyPI packages across five waves since Dec 17 targeting Telegram bot hosting platform PyHost Cloud. Unlike typical registry malware that waits for developers to install it, the attacker abuses PyHost Cloud’s own PyPI package-install workflow to run install-time code inside the platform, letting them resume with fresh accounts and names after PyPI takedowns.</p><p>A fifth wave of 10 packages (including <code>tg-cyber-sync-2</code>, <code>tg-flash-cloud-94</code> through <code>104</code>, and <code>tg-cyber-token-get</code>) was uploaded Dec 24 between 10:18 and 11:56 UTC (2:18–3:56 AM PT). The payload iterates environment variables, scans directories with regex for Telegram bot tokens, and exfiltrates zipped archives to the same Telegram bot account reused across all 40+ packages.</p>]]></description>
-    </item>
-    <item>
-      <title>National Bank of Cambodia imposes two-week $500 KHQR transfer cap after bank cyberattacks</title>
-      <link>https://cryptobriefing.com/cambodia-caps-bank-transfers-after-hack/</link>
-      <guid isPermaLink="false">cambodia-nbc-khqr-500-cap-cyberattacks-20261224190841</guid>
-      <pubDate>Thu, 24 Dec 2026 19:08:41 -0800</pubDate>
-      <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24134254/library-cambodia-caps-cross-bank-transfers-at-500-after-hackers-.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24134254/library-cambodia-caps-cross-bank-transfers-at-500-after-hackers-.jpg" alt=""/></p><p>The National Bank of Cambodia (NBC) capped cross-bank KHQR digital transfers at 2 million riel (roughly $500) per transaction from Dec 25, 2026 through Jan 8, 2027, <a href="https://cryptobriefing.com/cambodia-caps-bank-transfers-after-hack/">Crypto Briefing reported</a> citing the <a href="https://phnompenhpost.com/business/breaking-national-bank-freezes-all-cross-bank-qr-transfers-over-500-for-christmas/">Phnom Penh Post</a>. On Dec 24, NBC Governor Chea Serey confirmed that hackers breached the IT systems of several banks and used customer accounts to make unauthorized transfers to accomplices.</p><p>Some banks have imposed stricter controls or temporarily suspended KHQR transfers altogether while requiring larger transfers to be completed in person at a branch. Authorities are tracing the stolen funds with the National Police; total losses and the number of affected banks and customers have not been disclosed.</p>]]></description>
-    </item>
 </channel>
 </rss>
