@@ -7,30 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 10:12:12 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:08:00 -0800</lastBuildDate>
     <item>
-      <title>Blackboard pulls LMS offline globally while investigating security incident</title>
-      <link>https://shiftdelete.net/en/blackboard-lms-offline-worldwide-security-incident</link>
-      <guid isPermaLink="false">blackboard-lms-global-outage-20261226101500</guid>
-      <pubDate>Sat, 26 Dec 2026 08:59:00 -0800</pubDate>
-      <enclosure url="https://ares.shiftdelete.net/static/img/content/26-12/26/ku-leuven-university-hall-blackboard-outage-en-2612.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://ares.shiftdelete.net/static/img/content/26-12/26/ku-leuven-university-hall-blackboard-outage-en-2612.jpg" alt=""/></p><p>Blackboard took its global SaaS learning management system offline as a precaution early Dec 26, 2026 (first posted at 1:47 AM PT / 4:47 AM ET), disrupting universities worldwide including KU Leuven in Belgium. In an 8:59 AM PT (11:59 AM ET) update, Blackboard said it had made progress investigating and remediating the security issue and promised its next update by 11:00 AM PT (2:00 PM ET).</p><p>No details on the root cause, threat actor, or potential data exposure have been disclosed.</p><p>Sources: <a href="https://status.blackboard.com/incidents/c35ypdd8l8zq">Blackboard Status Page</a>, <a href="https://shiftdelete.net/en/blackboard-lms-offline-worldwide-security-incident">ShiftDelete.Net</a>, <a href="https://casrai.org/news/blackboard-lms-offline-worldwide-security-incident-2026">CASRAI</a></p>]]></description>
-    </item>
-    <item>
-      <title>Gem recruiting platform remains offline 48+ hours after security incident and credential revocation</title>
-      <link>https://techbytes.app/posts/we-are-investigating-a-security-incident-affecting-the-gem-platform/</link>
-      <guid isPermaLink="false">gem-platform-security-outage-20261226101500</guid>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 -0800</pubDate>
-      <enclosure url="https://techbytes.app/assets/thumbnails/post-we-are-investigating-a-security-incident-affecting-the-gem-platform-og.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://techbytes.app/assets/thumbnails/post-we-are-investigating-a-security-incident-affecting-the-gem-platform-og.png" alt=""/></p><p>Recruiting platform Gem has been offline since Dec 24, 2026 at 9:22 AM PT, with all seven components listed under Major Outage on its status page as of Dec 26. At 2:40 PM PT on Dec 24, Gem said it took the platform offline as a precaution, ended all active sessions, and revoked API and integration credentials affecting ATS, Slack, and other connected tools.</p><p>No public update has confirmed restoration or disclosed the cause or data impact.</p><p>Sources: <a href="https://status.gem.com/">Gem Status</a>, <a href="https://techbytes.app/posts/we-are-investigating-a-security-incident-affecting-the-gem-platform/">Tech Bytes</a></p>]]></description>
-    </item>
-    <item>
-      <title>LockBit 3.0 ransomware encrypts BESCOM rooftop solar portal; FIR filed and CERT-In notified</title>
-      <link>https://www.business-standard.com/india-news/cyberattack-disrupts-bescom-s-solar-rooftop-services-fir-registered-126122600719_1.html</link>
-      <guid isPermaLink="false">bescom-lockbit3-ransomware-20261226101500</guid>
-      <pubDate>Sat, 26 Dec 2026 06:42:00 -0800</pubDate>
-      <enclosure url="https://bsmedia.business-standard.com/_media/bs/img/article/2021-12/24/thumb/fitandfill/1200X628/1640336917-2305.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2021-12/24/thumb/fitandfill/1200X628/1640336917-2305.jpg" alt=""/></p><p>Bengaluru Electricity Supply Company Limited (BESCOM) reported on Dec 26, 2026 that attackers deployed suspected LockBit 3.0 ransomware against its Distributed Solar Photovoltaic (DSPV) application server on Dec 24 between 3:00 and 3:30 PM IST (1:30–2:00 AM PT). Attackers encrypted files including the server's MySQL 8.0 database, appended the LockBit extension, and left a ransom note, taking the online portal and website offline.</p><p>Bengaluru cybercrime police registered an FIR under Sections 66 and 66(C) of India's IT Act, and CERT-In was informed; electricity supply to customers was not reported as disrupted.</p><p>Source: <a href="https://www.business-standard.com/india-news/cyberattack-disrupts-bescom-s-solar-rooftop-services-fir-registered-126122600719_1.html">Business Standard</a></p>]]></description>
+      <title>Antarctic Wallet confirms internal system hack as on-chain trackers trace ~1,565 ETH (~$2.5M) drained</title>
+      <link>https://publicaml.org/antarctic-wallet-hack/</link>
+      <guid isPermaLink="false">antarctic-wallet-hack-20261226102000</guid>
+      <pubDate>Sat, 26 Dec 2026 10:20:00 -0800</pubDate>
+      <enclosure url="https://publicaml.org/og-image.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://publicaml.org/og-image.png" alt=""/></p>
+<p>Custodial crypto service Antarctic Wallet confirmed an internal system hack at 3:12 AM PT on December 26, shut down its servers, and pledged to cover losses from reserves. On-chain investigators at <a href="https://publicaml.org/antarctic-wallet-hack/">PublicAML</a> traced roughly 1,565 ETH (~$2.5 million) entering the attacker's main wallet from networks including TRON, Ethereum, BNB Chain, Polygon, Arbitrum, Base, Optimism, Avalanche, and Solana.</p>
+<p>About 913.5 ETH was dispersed across 55 addresses before the company confirmed the breach, with roughly 251 ETH reaching deposit addresses at Bybit, HitBTC, and HTX and 390.1 ETH still sitting in the main wallet as of 10:20 AM PT. Users are warned not to send funds to Antarctic Wallet deposit addresses until recovery is confirmed; see also <a href="https://www.panews.io/articles/01a2b24f-00d0-773c-bf7c-b07b51ca13a2">PANews</a>.</p>]]></description>
     </item>
     <item>
       <title>Spendesk discloses Dec 13 intrusion that may have exposed customer banking and expense data</title>
@@ -56,7 +42,23 @@
       <enclosure url="https://breachhistory.com/og/blog/hellofresh-data-breach-december-2026.png?v=3ddbf501f540" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://breachhistory.com/og/blog/hellofresh-data-breach-december-2026.png?v=3ddbf501f540" alt=""/></p><p>HelloFresh Group disclosed Dec 24, 2026 that unauthorized actors used AI-powered methods to access customer information across its brands after discovery on Dec 21, 2026, and Australian customers were emailed Dec 26, 2026 following France/Canada notices. Names, email/phone, postal/billing addresses and order information may be exposed; HelloFresh says passwords and full payment details were not, and operations are unaffected. The number of affected customers, countries/brands in full, and entry method remain undisclosed as investigation continues.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant multi-brand customer breach with Dec 26 Australia notification expansion; below breaking bar, count unknown.</p><p><b>Affected:</b> HelloFresh Group customers across brands (8 brands, 16 countries); notified in France/Canada Dec 24 and Australia Dec 26, 2026.</p><p><b>Exploitation evidence:</b> Company Dec 24, 2026 statement via customer notices; no actor/tool/entry disclosed; separate unauthenticated forum file not tied to this breach.</p><p><b>Patch remediation:</b> Systems secured, external experts investigating, added measures; customers warned about phishing/order scams.</p><p><b>Primary source:</b> https://breachhistory.com/blog/hellofresh-data-breach-december-2026</p><p><b>Dedup subject key:</b> hellofresh-ai-customer-breach-20261226</p><p>Source: <a href="https://breachhistory.com/blog/hellofresh-data-breach-december-2026">breachhistory.com</a>.</p>]]></description>
     </item>
-  <item>
+    <item>
+      <title>Gem recruiting platform remains offline 48+ hours after security incident and credential revocation</title>
+      <link>https://techbytes.app/posts/we-are-investigating-a-security-incident-affecting-the-gem-platform/</link>
+      <guid isPermaLink="false">gem-platform-security-outage-20261226101500</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 -0800</pubDate>
+      <enclosure url="https://techbytes.app/assets/thumbnails/post-we-are-investigating-a-security-incident-affecting-the-gem-platform-og.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://techbytes.app/assets/thumbnails/post-we-are-investigating-a-security-incident-affecting-the-gem-platform-og.png" alt=""/></p><p>Recruiting platform Gem has been offline since Dec 24, 2026 at 9:22 AM PT, with all seven components listed under Major Outage on its status page as of Dec 26. At 2:40 PM PT on Dec 24, Gem said it took the platform offline as a precaution, ended all active sessions, and revoked API and integration credentials affecting ATS, Slack, and other connected tools.</p><p>No public update has confirmed restoration or disclosed the cause or data impact.</p><p>Sources: <a href="https://status.gem.com/">Gem Status</a>, <a href="https://techbytes.app/posts/we-are-investigating-a-security-incident-affecting-the-gem-platform/">Tech Bytes</a></p>]]></description>
+    </item>
+    <item>
+      <title>Blackboard pulls LMS offline globally while investigating security incident</title>
+      <link>https://shiftdelete.net/en/blackboard-lms-offline-worldwide-security-incident</link>
+      <guid isPermaLink="false">blackboard-lms-global-outage-20261226101500</guid>
+      <pubDate>Sat, 26 Dec 2026 08:59:00 -0800</pubDate>
+      <enclosure url="https://ares.shiftdelete.net/static/img/content/26-12/26/ku-leuven-university-hall-blackboard-outage-en-2612.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://ares.shiftdelete.net/static/img/content/26-12/26/ku-leuven-university-hall-blackboard-outage-en-2612.jpg" alt=""/></p><p>Blackboard took its global SaaS learning management system offline as a precaution early Dec 26, 2026 (first posted at 1:47 AM PT / 4:47 AM ET), disrupting universities worldwide including KU Leuven in Belgium. In an 8:59 AM PT (11:59 AM ET) update, Blackboard said it had made progress investigating and remediating the security issue and promised its next update by 11:00 AM PT (2:00 PM ET).</p><p>No details on the root cause, threat actor, or potential data exposure have been disclosed.</p><p>Sources: <a href="https://status.blackboard.com/incidents/c35ypdd8l8zq">Blackboard Status Page</a>, <a href="https://shiftdelete.net/en/blackboard-lms-offline-worldwide-security-incident">ShiftDelete.Net</a>, <a href="https://casrai.org/news/blackboard-lms-offline-worldwide-security-incident-2026">CASRAI</a></p>]]></description>
+    </item>
+    <item>
     <title>Orlando Health confirms AI-powered ARTEX cyberattack; says incident appears contained</title>
     <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
     <guid isPermaLink="false">orlando-health-artex-confirmed-20261226091250</guid>
@@ -64,7 +66,7 @@
     <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg" type="image/jpeg" length="0" />
     <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg" alt=""/></p><p>Florida healthcare system Orlando Health confirmed on Dec 26, 2026 that the IT outage it initiated on the evening of Dec 20 was caused by an ARTEX AI-powered cyberattack, adding in a Saturday update that it believes the attack is contained while verification continues. The disruption forced staff onto pen-and-paper workflows and watermarked paper prescription forms, triggered employee password resets, and prompted Epic to supply 400 Chromebooks, with recovery projected to take days to several weeks.</p><p>MyChart has been partially restored, though scheduling, bill payments, and refill requests remain unavailable, and Orlando Health has not disclosed the initial access vector or whether patient or employee data was stolen. ThreatLocker CEO Danny Jenkins also told <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">BleepingComputer</a> that his firm saw a sharp surge in exploit attempts amid the ongoing wave of AI-assisted attacks.</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>AI-assisted attacks hit 50+ Chinese third-party payment firms via ERP/OA compromises</title>
     <link>https://cryptobriefing.com/ai-cyberattack-chinese-payment-firms-millions-yuan/</link>
     <guid isPermaLink="false">chinese-payment-firms-ai-erp-attack-20261226091250</guid>
@@ -72,14 +74,14 @@
     <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/26105542/library-hackers-using-ai-tools-stole-millions-of-yuan-from-over-.jpg" type="image/jpeg" length="0" />
     <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/26105542/library-hackers-using-ai-tools-stole-millions-of-yuan-from-over-.jpg" alt=""/></p><p>Hackers using AI tools compromised more than 50 Chinese third-party payment institutions by breaking into corporate ERP and office automation (OA) systems—with Kingdee and Yonyou products hit hardest—and targeting bank-enterprise direct connection settlement accounts, stealing millions of yuan. Attackers altered code to forge bank transfer instructions without manual review, draining hundreds of thousands to several million yuan from individual corporate accounts, with the most recent incident reported on the evening of Dec 24.</p><p>UnionPay confirmed that a fourth-party provider interface was compromised, allowing attackers to bypass UnionPay's own security controls. Read the full summary via <a href="https://cryptobriefing.com/ai-cyberattack-chinese-payment-firms-millions-yuan/">CryptoBriefing</a> (citing Caixin reporting).</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>Apache MINA SSHD 2.21.0 and 3.0.0-M8 patch six flaws, led by gssapi-with-mic auth bypass (CVE-2026-113878)</title>
     <link>https://www.openwall.com/lists/oss-security/2026/12/26/7</link>
     <guid isPermaLink="false">apache-mina-sshd-six-cves-20261226091250</guid>
     <pubDate>Sat, 26 Dec 2026 07:33:26 -0800</pubDate>
     <description><![CDATA[<p>Apache disclosed six vulnerabilities in the Apache MINA SSHD Java library on Dec 26, 2026 (fixed in 2.21.0 and 3.0.0-M8), led by CVE-2026-113878 (CVSS 3.1 8.1), which allows bypassing the MIC check in server-side gssapi-with-mic SSH authentication across versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7. Also disclosed was CVE-2026-133125 (CVSS 3.1 7.5), an out-of-memory condition in sshd-core that can enable pre-authentication denial of service.</p><p>Four lower-severity flaws cover an SFTP file handle leak (CVE-2026-120321, CVSS 6.5), client-side authentication MitM exposure (CVE-2026-147699, CVSS 5.9), server-side SCP memory exhaustion with WinSCP clients (CVE-2026-124322), and accepting multiple service requests for the same service (CVE-2026-145781). See the <a href="https://www.openwall.com/lists/oss-security/2026/12/26/7">CVE-2026-113878</a>, <a href="https://www.openwall.com/lists/oss-security/2026/12/26/10">CVE-2026-133125</a>, and <a href="https://www.openwall.com/lists/oss-security/2026/12/26/12">CVE-2026-147699</a> oss-security advisories.</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>Rogers warns customers of cybersecurity incident exposing contact details</title>
     <link>https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997</link>
     <guid isPermaLink="false">rogers-cybersecurity-incident-20261226091250</guid>
@@ -87,7 +89,35 @@
     <enclosure url="https://i.cbc.ca/ais/1eb7a96e-443e-4db9-b38e-b50b2b520db2,1798295266176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620" type="image/jpeg" length="0" />
     <description><![CDATA[<p><img src="https://i.cbc.ca/ais/1eb7a96e-443e-4db9-b38e-b50b2b520db2,1798295266176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620" alt=""/></p><p>Canadian telecom Rogers disclosed on Dec 26, 2026 that a third party gained unauthorized access to an internal system used by employees serving internet and television customers in Ontario, New Brunswick, and Newfoundland and Labrador. The company said it identified the incident on Dec 20, engaged law enforcement, and has begun notifying affected customers.</p><p>Potentially accessed data includes names, addresses, email addresses, phone numbers, and account numbers; Rogers stated no credit card numbers, dates of birth, or passwords were involved. Details via <a href="https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997">CBC News</a>.</p>]]></description>
   </item>
-  <item>
+    <item>
+      <title>LockBit 3.0 ransomware encrypts BESCOM rooftop solar portal; FIR filed and CERT-In notified</title>
+      <link>https://www.business-standard.com/india-news/cyberattack-disrupts-bescom-s-solar-rooftop-services-fir-registered-126122600719_1.html</link>
+      <guid isPermaLink="false">bescom-lockbit3-ransomware-20261226101500</guid>
+      <pubDate>Sat, 26 Dec 2026 06:42:00 -0800</pubDate>
+      <enclosure url="https://bsmedia.business-standard.com/_media/bs/img/article/2021-12/24/thumb/fitandfill/1200X628/1640336917-2305.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2021-12/24/thumb/fitandfill/1200X628/1640336917-2305.jpg" alt=""/></p><p>Bengaluru Electricity Supply Company Limited (BESCOM) reported on Dec 26, 2026 that attackers deployed suspected LockBit 3.0 ransomware against its Distributed Solar Photovoltaic (DSPV) application server on Dec 24 between 3:00 and 3:30 PM IST (1:30–2:00 AM PT). Attackers encrypted files including the server's MySQL 8.0 database, appended the LockBit extension, and left a ransom note, taking the online portal and website offline.</p><p>Bengaluru cybercrime police registered an FIR under Sections 66 and 66(C) of India's IT Act, and CERT-In was informed; electricity supply to customers was not reported as disrupted.</p><p>Source: <a href="https://www.business-standard.com/india-news/cyberattack-disrupts-bescom-s-solar-rooftop-services-fir-registered-126122600719_1.html">Business Standard</a></p>]]></description>
+    </item>
+    <item>
+      <title>WSJ: North Korea's FaceStealer hackers used Gemini, ChatGPT, Claude, and Grok across $400M+ crypto theft</title>
+      <link>https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj</link>
+      <guid isPermaLink="false">dprk-facestealer-us-ai-chatbots-20261226053400</guid>
+      <pubDate>Sat, 26 Dec 2026 05:34:00 -0800</pubDate>
+      <enclosure url="https://media.thenextweb.com/2026/10/laptop-keyboard-blue-light-dark-closeup.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://media.thenextweb.com/2026/10/laptop-keyboard-blue-light-dark-closeup.jpg" alt=""/></p>
+<p>North Korean operators behind the FBI-tracked FaceStealer campaign used major U.S. AI chatbots throughout a deepfake video-call scheme linked to more than $400 million in stolen cryptocurrency, according to a <a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b">Wall Street Journal</a> investigation summarized by <a href="https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj">The Next Web</a>. Server records reviewed by reporters showed browser access to Gemini on 121 days, ChatGPT on 107 days, Claude on 49 days, and Grok on 39 days over a year.</p>
+<p>Conversation titles pointed to help with password-stealing malware, fake meeting links, and targeting crypto wallets and messaging apps, while Symantec found the group also built an AI tool to generate psychological profiles of targets. The attackers hijacked victims' webcam video during fake calls to impersonate them against subsequent targets, with the FBI previously seizing more than 900 such recordings.</p>]]></description>
+    </item>
+    <item>
+      <title>Zambia Cyber Security Agency investigates Christmas defacement of multiple government websites</title>
+      <link>https://www.zambiamonitor.com/this-is-not-vandalism-this-is-a-protest-hackers-target-zambian-govt-websites-in-protest-over-presidential-term-limits/</link>
+      <guid isPermaLink="false">zambia-govt-websites-defaced-20261225233635</guid>
+      <pubDate>Fri, 25 Dec 2026 23:36:35 -0800</pubDate>
+      <enclosure url="https://www.zambiamonitor.com/wp-content/uploads/2026/12/IMG_569888e6-eabb-4477-b3d4-3b044c832c32-800x400-1.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.zambiamonitor.com/wp-content/uploads/2026/12/IMG_569888e6-eabb-4477-b3d4-3b044c832c32-800x400-1.jpg" alt=""/></p>
+<p>The Zambia Cyber Security Agency (ZCSA) confirmed it is investigating cyberattacks that defaced multiple government websites over Christmas, including State House, the Ministry of Health, the Office of the Auditor General, the Zambia Statistics Agency, and the Ministry of Labour and Social Security, according to <a href="https://www.zambiamonitor.com/this-is-not-vandalism-this-is-a-protest-hackers-target-zambian-govt-websites-in-protest-over-presidential-term-limits/">Zambia Monitor</a>.</p>
+<p>Affected pages displayed identical protest messages opposing a December 22 parliamentary motion to initiate constitutional amendments removing presidential term limits and extending parliamentary tenure. Perpetrators have not been publicly identified, and ZCSA said it is coordinating with the Electronic Government Division and impacted institutions to contain the incidents and address vulnerabilities.</p>]]></description>
+    </item>
+    <item>
     <title>authentik discloses two critical unauthenticated auth bypasses (CVE-2026-160086, CVE-2026-160087)</title>
     <link>https://github.com/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw</link>
     <guid isPermaLink="false">authentik-auth-bypass-cves-20261225191300</guid>
@@ -95,7 +125,7 @@
     <enclosure url="https://opengraph.githubassets.com/3e3406843fae6b2537ba730faf42493525926a6ee18b89d91e222e21677c55fa/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw" type="image/jpeg" length="0" />
     <description><![CDATA[<p><img src="https://opengraph.githubassets.com/3e3406843fae6b2537ba730faf42493525926a6ee18b89d91e222e21677c55fa/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw" alt=""/></p><p>NVD published two critical authentication bypass vulnerabilities in self-hosted identity provider authentik (before 2026.5.9 and 2026.8.0 before 2026.8.7) at 6:18 PM PT on Dec 25, 2026, with no confirmed in-the-wild exploitation reported. <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160087">CVE-2026-160087</a> (CVSS 4.0 9.4, <a href="https://github.com/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw">GHSA-6v2c-352p-ghmw</a>) matches OAuth2 federated JWTs to existing users solely by username, letting attackers obtain tokens as an existing user and convert the account into a service account.</p><p><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160086">CVE-2026-160086</a> (CVSS 4.0 9.3, <a href="https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p">GHSA-55mc-jpww-xm3p</a>) is a path-normalization bypass in the proxy outpost nginx forward-auth handler allowing unauthenticated requests with encoded traversal sequences under the outpost prefix to skip session checks. Both flaws are fixed in <a href="https://github.com/goauthentik/authentik/releases/tag/version/2026.5.9">2026.5.9</a> and <a href="https://github.com/goauthentik/authentik/releases/tag/version/2026.8.7">2026.8.7</a>.</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>jackc/pgx PostgreSQL Go driver fixes TLS host-validation flaw (CVE-2026-160082, CVSS 4.0 9.1)</title>
     <link>https://github.com/jackc/pgx/security/advisories/GHSA-w722-7wvf-5whx</link>
     <guid isPermaLink="false">jackc-pgx-cve-2026-160082-20261225191300</guid>
@@ -103,14 +133,14 @@
     <enclosure url="https://opengraph.githubassets.com/678d6ed6b911aafdb6abbd04df26bd4da46eaa5985351d483b2d973ada4f6338/jackc/pgx/security/advisories/GHSA-w722-7wvf-5whx" type="image/jpeg" length="0" />
     <description><![CDATA[<p><img src="https://opengraph.githubassets.com/678d6ed6b911aafdb6abbd04df26bd4da46eaa5985351d483b2d973ada4f6338/jackc/pgx/security/advisories/GHSA-w722-7wvf-5whx" alt=""/></p><p>NVD published <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160082">CVE-2026-160082</a> (CVSS 4.0 9.1; CVSS 3.1 7.4) at 6:18 PM PT on Dec 25, 2026, affecting the widely used Go PostgreSQL driver jackc/pgx versions 5.0.0 before 5.14.0. When <code>sslmode=verify-ca</code> is configured without a root certificate file, <code>configTLS()</code> accepts any publicly trusted certificate for any hostname.</p><p>Per the <a href="https://github.com/jackc/pgx/security/advisories/GHSA-w722-7wvf-5whx">GitHub security advisory</a>, an on-path network attacker holding a publicly trusted certificate could impersonate the database server to capture client passwords and read or alter query traffic. No in-the-wild exploitation is reported; users should upgrade to pgx 5.14.0.</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>RSA Authentication Manager discloses critical unauthenticated RCE in CT-KIP service (CVE-2026-103052, CVSS 9.8)</title>
     <link>https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager</link>
     <guid isPermaLink="false">rsa-am-cve-2026-103052-20261225171300</guid>
     <pubDate>Fri, 25 Dec 2026 15:59:42 -0800</pubDate>
     <description><![CDATA[<p>MITRE published <a href="https://www.cve.org/CVERecord?id=CVE-2026-103052">CVE-2026-103052</a> on Dec 25, 2026 at 3:59 PM PT (CVSS 3.1 9.8 Critical), detailing an unauthenticated remote code execution chain in the CT-KIP web service (ctkip-ws) of RSA Authentication Manager, related to the Apache Axis 1.x flaw <a href="https://www.cve.org/CVERecord?id=CVE-2026-90436">CVE-2026-90436</a>. Because ctkip-ws provisions SecurID tokens to clients, it is designed to face untrusted networks without authentication.</p><p>Per <a href="https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager">RSA-2026-21</a> (last modified Nov 16, 2026), affected versions are AM 8.9–8.9 P3, 8.8–8.8 P4, 8.7–8.7 SP2 P7, and earlier; fixed releases are 8.9 P4, 8.8 P5, and 8.7 SP2 P8. Temporary mitigations include enforcing WAF/reverse-proxy structural validation against the CtkipService WSDL or disabling CT-KIP on every Web Tier. No active exploitation has been reported publicly.</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>Haivision Streamhub discloses critical hardcoded JWT auth bypass (CVE-2026-150062, CVSS 9.8) and RCE (CVE-2026-150061, CVSS 9.1)</title>
     <link>https://support.haivision.com/s/vulnerabilities#target-CVE-2026-150062</link>
     <guid isPermaLink="false">haivision-streamhub-cve-2026-150062-20261225171300</guid>
@@ -118,14 +148,14 @@
     <enclosure url="https://www.haivision.com/wp-content/uploads/haivision-streamhub-product.webp" type="image/jpeg" length="0"/>
     <description><![CDATA[<p><img src="https://www.haivision.com/wp-content/uploads/haivision-streamhub-product.webp" alt=""/></p><p>MITRE published two critical Haivision (Aviwest) Streamhub flaws on Dec 25, 2026 (~3:42–3:43 PM PT): <a href="https://www.cve.org/CVERecord?id=CVE-2026-150062">CVE-2026-150062</a> (CVSS 9.8) affects versions before 4.0.0 and lets a hardcoded value be used to forge a JWT for administrative access to WebSocket resources, exposing configuration data and system controls.</p><p>A companion flaw, <a href="https://www.cve.org/CVERecord?id=CVE-2026-150061">CVE-2026-150061</a> (CVSS 9.1), affects Streamhub before 4.4.9 and allows an authenticated user to execute arbitrary Linux commands with administrator privileges via improper input sanitization when updating Samba/FTP passwords. No active exploitation has been reported publicly; operators should review the <a href="https://support.haivision.com/s/vulnerabilities#target-CVE-2026-150062">Haivision vulnerability advisory</a> and <a href="https://www.haivision.com/products/streamhub-receiver-decoder/">product page</a>.</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>InfoScale License Management Service discloses critical OS command injection (CVE-2026-112890, CVSS 4.0 9.3)</title>
     <link>https://supportinfoscale.cloud.com/support-home/kbsearch/article?articleNumber=1000766234&amp;articleTitle=InfoScale_License_Management_Service_LMS_Security_Bulletin_for_CVE_2026_112890</link>
     <guid isPermaLink="false">infoscale-lms-cve-2026-112890-20261225161111</guid>
     <pubDate>Fri, 25 Dec 2026 15:32:10 -0800</pubDate>
     <description><![CDATA[<p>MITRE published <a href="https://www.cve.org/CVERecord?id=CVE-2026-112890">CVE-2026-112890</a> on Dec 25, 2026 at 3:32 PM PT, an OS command injection vulnerability in InfoScale License Management Service (LMS) 9 prior to version 9.2.0. The flaw carries a CVSS 4.0 score of 9.3 (Critical) with network attack vector, low complexity, no privileges required, and no user interaction.</p><p>No active exploitation has been reported publicly. Administrators should review the <a href="https://supportinfoscale.cloud.com/support-home/kbsearch/article?articleNumber=1000766234&amp;articleTitle=InfoScale_License_Management_Service_LMS_Security_Bulletin_for_CVE_2026_112890">InfoScale LMS security bulletin</a> and <a href="https://www.veritas.com/support/en_US/doc/170200499-170200512-1">Veritas documentation</a> and upgrade to LMS 9.2.0 or later.</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>Electrolux Australia disables online payments after card-skimming code found on five brand sites</title>
     <link>https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006</link>
     <guid isPermaLink="false">electrolux-australia-skimmer-20261225191300</guid>
@@ -133,7 +163,7 @@
     <enclosure url="https://live-production.wcms.abc-cdn.net.au/c7eeba3776a8a75e1b408ed4495d4311?impolicy=wcms_watermark_news&amp;cropH=1080&amp;cropW=1920&amp;xPos=0&amp;yPos=0&amp;width=862&amp;height=485&amp;imformat=generic" type="image/jpeg" length="0" />
     <description><![CDATA[<p><img src="https://live-production.wcms.abc-cdn.net.au/c7eeba3776a8a75e1b408ed4495d4311?impolicy=wcms_watermark_news&amp;cropH=1080&amp;cropW=1920&amp;xPos=0&amp;yPos=0&amp;width=862&amp;height=485&amp;imformat=generic" alt=""/></p><p>Electrolux Group disabled online payment gateways across five Australian e-commerce websites after researchers confirmed live credit-card skimming code targeting Electrolux Australia, Westinghouse, AEG Australia, Beefeater BBQ, and Unilux, according to <a href="https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006">ABC News Australia</a> and <a href="https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks">The Guardian</a>.</p><p>Cybersecurity firm Dvuln verified that the malicious script remained live on Dec 25 (AEDT) and had been active on the Westinghouse storefront since at least Nov 30, connecting to an attacker-controlled server during checkout. Electrolux is investigating whether customer payment data was compromised.</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>Docusnap Server deserialization flaw enables unauthenticated RCE (CVE-2026-108172, CVSS 9.6)</title>
     <link>https://blog.redteam-pentesting.de/2026/docusnap-deserialization/</link>
     <guid isPermaLink="false">docusnap-rce-cve-2026-108172-20261225161111</guid>
@@ -141,7 +171,7 @@
     <enclosure url="https://blog.redteam-pentesting.de/2026/docusnap-deserialization/banner2.png" type="image/jpeg" length="0"/>
     <description><![CDATA[<p><img src="https://blog.redteam-pentesting.de/2026/docusnap-deserialization/banner2.png" alt=""/></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-108172">CVE-2026-108172</a> was published on Dec 25, 2026 at 2:41 PM PT for a critical remote code execution flaw (CVSS 3.1 9.6) in Docusnap Server. Insecure JSON deserialization during discovery-client snapshot processing combined with a static salt for discovery-client passwords lets unauthenticated attackers with network access to the Docusnap HTTPS API execute arbitrary system commands.</p><p><a href="https://www.redteam-pentesting.de/advisories/rt-sa-2026-002">RedTeam Pentesting's advisory (RT-SA-2026-002)</a> and <a href="https://blog.redteam-pentesting.de/2026/docusnap-deserialization/">technical write-up</a> list fixed versions 14.0.2895.26300 and 15.0.517.26300, while the MITRE CVE record cites Docusnap 15 prior to 15.0.528.26302; the vendor's <a href="https://www.docusnap.com/de/on-premises/docs/release-notes/2026-10-27/">October 2026 release notes</a> and <a href="https://www.docusnap.com/en/on-premises/download">download page</a> provide updates.</p>]]></description>
   </item>
-  <item>
+    <item>
       <title>INTERPOL-led Operation HAECHI VII seizes ~$142M and identifies 5,760 cyber-fraud suspects</title>
       <link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
       <guid isPermaLink="false">interpol-haechi-vii-142m-20261225141054</guid>
@@ -149,7 +179,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png" alt=""/></p><p>INTERPOL announced provisional results from Operation HAECHI VII (July–November 2026), a five-month effort across 48 jurisdictions targeting voice phishing, romance scams, online sextortion, investment fraud, illegal online gambling laundering, BEC fraud, and e-commerce fraud. Authorities identified 5,760 suspects, blocked roughly 163,000 bank accounts, froze 50 virtual asset wallets, and seized about $142 million ($132 million in fiat, $8 million in virtual assets, and $2 million in physical assets). Highlights included Palau freezing roughly $1.6 million in stablecoins and Cambodia recovering close to $13 million via I-GRIP after a BEC scam against a Singaporean company.</p><p>Sources: <a href="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html">The Hacker News</a>, <a href="https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets">INTERPOL</a>.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Springer Nature platforms including Nature.com and SpringerLink hit by global 503 outage amid cybersecurity probe</title>
       <link>https://www.the-geyser.com/http-503-at-springer-nature/</link>
       <guid isPermaLink="false">springer-nature-cyber-outage-20261225140830</guid>
@@ -157,28 +187,28 @@
       <enclosure url="https://storage.ghost.io/c/1a/b9/1ab97af1-2e61-435d-92ab-17aad24cb4ad/content/images/2026/12/Screenshot-2026-12-25-at-10-44-05-Springer-Nature.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://storage.ghost.io/c/1a/b9/1ab97af1-2e61-435d-92ab-17aad24cb4ad/content/images/2026/12/Screenshot-2026-12-25-at-10-44-05-Springer-Nature.png" alt=""/></p><p>Academic publisher Springer Nature's major platforms, including Nature.com and SpringerLink, have been returning HTTP 503 errors worldwide since Christmas Eve (Dec 24), preventing university libraries and researchers from accessing subscription and open-access journals and e-books. Checks at roughly 2:08 PM PT on Dec 25 confirmed HTTP 503 responses on springernature.com and nature.com and an HTTP 500 error on status.springernature.com.</p><p>On Dec 25, Springer Nature acknowledged in a LinkedIn update cited by researchers and librarians that it is investigating a cybersecurity incident with external cybersecurity specialists to determine its scope. No restoration timeline has been publicly provided yet.</p><p>Sources: <a href="https://www.the-geyser.com/http-503-at-springer-nature/">The Geyser</a>, <a href="https://www.kulib.kyoto-u.ac.jp/bulletin/1410514">Kyoto University Library</a></p>]]></description>
     </item>
-  <item>
+    <item>
     <title>Foodstuffs NZ keeps New World and PAK'nSAVE online shopping offline into Boxing Day after cyber incident</title>
     <link>https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update</link>
     <guid isPermaLink="false">foodstuffs-nz-outage-update-20261225161111</guid>
     <pubDate>Fri, 25 Dec 2026 13:15:00 -0800</pubDate>
     <description><![CDATA[<p>New Zealand supermarket cooperative Foodstuffs updated customers on Boxing Day (<a href="https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update">Foodstuffs Newsroom</a>, 1:15 PM PT Dec 25 / 10:15 AM NZDT Dec 26) that New World, PAK'nSAVE, and Four Square online shopping remains offline after the company detected malicious activity attempting to access its digital systems on Christmas Eve.</p><p>Physical stores remain open with checkouts and grocery supply chains operating normally, though a small number of home-delivery orders placed before 4 PM NZDT on Christmas Eve cannot currently be fulfilled. Separate <a href="https://hol.org/blog/foodstuffs-nz-christmas-eve-attacks">reporting from HOL Blog</a> notes Foodstuffs says no customer data was accessed, while Coastguard New Zealand and Kernel disclosed separate unauthorized-access incidents the same day.</p>]]></description>
   </item>
-  <item>
+    <item>
       <title>Greek digital bank Snappi discloses Dec 24 breach affecting 20,737 customers</title>
       <link>https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/</link>
       <guid isPermaLink="false">snappi-bank-breach-20261225120651</guid>
       <pubDate>Fri, 25 Dec 2026 12:06:51 -0800</pubDate>
       <description><![CDATA[<p>Greek digital bank Snappi disclosed on Dec 25, 2026 that a cybersecurity incident on Dec 24 may have exposed personal data belonging to 20,737 customers, including names, tax IDs, contact details, addresses, dates of birth, and account, transaction, loan, or card details. In a small number of cases, ID or passport numbers and third-party transfer counterparty details were also affected, though Snappi says passwords, PINs, CVVs, and readable full card numbers were not included. The bank says regulators and affected customers have been notified, services remain operational, and no evidence suggests customer funds were impacted.</p><p>Sources: <a href="https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/">Snappi announcement</a>.</p>]]></description>
     </item>
-  <item>
+    <item>
     <title>PointClickCare takes Senior Care EHR offline on Christmas Day after detecting suspicious activity</title>
     <link>https://status.io/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157</link>
     <guid isPermaLink="false">pointclickcare-suspicious-activity-20261225181600</guid>
     <pubDate>Fri, 25 Dec 2026 11:04:57 -0800</pubDate>
     <description><![CDATA[<p>PointClickCare escalated its Christmas Day outage to a confirmed security-driven shutdown at 11:00 AM PT (2:00 PM EST, updated 11:04 AM PT) on Dec 25, 2026, stating on its <a href="https://status.io/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157">service disruption notice</a> and <a href="https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306">SNF ADT status alert</a> that it detected suspicious activity related to its Senior Care EHR platform and proactively took the system offline out of an abundance of caution.</p><p>The full service disruption began around 2:00 AM PT (5:00 AM EST) and affects Senior Care EHR, QuickMAR/QuickMAR RX, Billing Advisor, Single Sign-On, Secure File Exchange, Secure FTP, Care Insights, and US/Canada environments. PointClickCare urged long-term care facilities to activate downtime procedures and plan for an extended interruption until further notice. See earlier outage coverage from <a href="https://www.ibtimes.com.au/pointclickcare-outage-nursing-home-software-1881843">IBTimes Australia</a>.</p>]]></description>
   </item>
-  <item>
+    <item>
       <title>Attacker abuses Indonesian university OPNsense firewall to scan 351,000+ WordPress sites</title>
       <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
       <guid isPermaLink="false">censys-opnsense-wordpress-351k-20261225102852</guid>
@@ -186,7 +216,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg" alt=""/></p><p>Censys researchers disclosed a WordPress mass-exploitation campaign that abused an Indonesian university's FreeBSD-based OPNsense firewall as attack infrastructure starting Dec 22, 2026, hosting 1,103 exposed files including web shells, scripts, and callback listeners. The operator scanned over 351,000 sites for Drag and Drop Multiple File Upload for Contact Form 7, plus 54,029 for Forminator and 24,995 for File Manager, targeting 14 vulnerabilities disclosed in 2026 and CVE-less file-upload plugins to drop the Alfa Team web shell. Only six websites across five organizations were confirmed compromised, and researchers noted hallmarks of AI-assisted tooling (compiled scanners referencing OpenCode) alongside UTC+03:30 archive timestamps overlapping Iran Standard Time. Sources: <a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html">The Hacker News</a>, <a href="https://censys.com/blog/operator-mass-exploits-wordpress-file-upload-plugins-university-firewall/">Censys</a>.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Italian payments group Nexi confirms Dec 10 breach exposing card details and limited CVVs</title>
       <link>https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html</link>
       <guid isPermaLink="false">nexi-payments-card-breach-20261225120651</guid>
@@ -194,7 +224,7 @@
       <enclosure url="https://securityaffairs.com/wp-content/uploads/2026/12/image-47.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://securityaffairs.com/wp-content/uploads/2026/12/image-47.png" alt=""/></p><p>Italian payments group Nexi disclosed that unauthorized access detected on Dec 10, 2026 resulted in the theft of payment transaction data, including card details, a limited number of CVV security codes, and fewer contact records. Nexi says the breach affects a small fraction of cards, strong customer authentication mitigates unauthorized transactions where required, and Italy's data protection authority and card networks have been notified. Italy's Il Sole 24 Ore reported roughly 42,000 transactions were impacted, though Nexi's own notice did not state a figure.</p><p>Sources: <a href="https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html">SecurityAffairs</a>, <a href="https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali">Nexi notice</a>, <a href="https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC">Il Sole 24 Ore</a>.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>ZeroTier disclosed on Dec 24, 2026 (evening ET) that unauthorized access Dec 18-22, 2026, detected Dec 21, reached its internal network, databases…</title>
       <link>https://cyberinsider.com/zerotier-data-breach-network-security/</link>
       <guid isPermaLink="false">zerotier-breach-controller-keys-20261225</guid>
@@ -202,7 +232,7 @@
       <enclosure url="https://cyberinsider.com/wp-content/uploads/2026/12/ZeroTier-confirms-data-breach-urges-users-to-recreate-their-networks.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://cyberinsider.com/wp-content/uploads/2026/12/ZeroTier-confirms-data-breach-urges-users-to-recreate-their-networks.png" alt=""/></p><p>ZeroTier disclosed on Dec 24, 2026 (evening ET) that unauthorized access Dec 18-22, 2026, detected Dec 21, reached its internal network, databases, limited billing data and potentially code repositories, and may have exposed ZeroTier-hosted controller keys. ZeroTier cannot confirm key access and has no evidence of misuse, but urges users to recreate networks (new networks use new keys), migrate devices and reset MFA. Traffic remains end-to-end encrypted.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach of virtual networking provider with possible hosted controller key exposure; below breaking bar, no confirmed misuse or mass exploitation.</p><p><b>Affected:</b> Legacy/New Central Dashboard, Controller Pool, Identity Management; hosted-controller networks created before notice.</p><p><b>Exploitation evidence:</b> ZeroTier status notice Dec 24 2026 evening ET: access Dec 18-22, detected Dec 21; credentials/keys rotated, vulns patched, new servers deployed.</p><p><b>Patch remediation:</b> Recreate ZeroTier networks and migrate devices, reset MFA, monitor for unexpected devices/admins/settings.</p><p><b>Primary source:</b> https://cyberinsider.com/zerotier-data-breach-network-security/</p><p><b>Dedup subject key:</b> zerotier-breach-controller-keys-20261225</p><p>Source: <a href="https://cyberinsider.com/zerotier-data-breach-network-security/">cyberinsider.com</a>.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>On Dec 24, 2026 at 21:47 PT, researcher Abhinav Agarwal disclosed on oss-security three wolfSSL client-certificate authentication bypasses (proposed…</title>
       <link>https://seclists.org/oss-sec/2026/q4/1329</link>
       <guid isPermaLink="false">wolfssl-client-cert-bypasses-no-cve-20261225</guid>
@@ -210,7 +240,7 @@
       <enclosure url="https://seclists.org/images/oss-sec-img.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://seclists.org/images/oss-sec-img.png" alt=""/></p><p>On Dec 24, 2026 at 21:47 PT, researcher Abhinav Agarwal disclosed on oss-security three wolfSSL client-certificate authentication bypasses (proposed CVSS 9.1 each), reproduced against nginx with ssl_verify_client on, fixed in wolfSSL 5.9.4/5.9.6 but issued without CVEs. Affected ranges span v3.11.0-v5.9.4 depending on flaw, so CVE-based scanners may miss them. Upgrade to wolfSSL 5.9.6 and restart services; no in-the-wild exploitation reported.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major mTLS auth bypasses in widely embedded TLS library, no CVE tracking; below breaking bar, no confirmed exploitation.</p><p><b>Affected:</b> wolfSSL 4.2.0-5.9.4 (client CA stays trusted, fixed 5.9.6); 3.11.0-5.9.2 and 5.2.0-5.9.2 (fixed 5.9.4).</p><p><b>Exploitation evidence:</b> Researcher primary oss-sec post Dec 24 2026 21:47 PT with nginx reproduction; no ITW exploitation reported.</p><p><b>Patch remediation:</b> Upgrade to wolfSSL 5.9.6, rebuild statically linked apps, fully restart services.</p><p><b>Primary source:</b> https://seclists.org/oss-sec/2026/q4/1329</p><p><b>Dedup subject key:</b> wolfssl-client-cert-bypasses-no-cve-20261225</p><p>Source: <a href="https://seclists.org/oss-sec/2026/q4/1329">seclists.org</a>.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Iberia cyberattack exposes passenger data in lost-luggage system breach</title>
       <link>https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach</link>
       <guid isPermaLink="false">iberia-lost-luggage-breach-20261225130541</guid>
@@ -218,7 +248,7 @@
       <enclosure url="https://images.euronews.com/articles/stories/10/04/84/62/1200x675_cmsv2_c994defc-a858-59b5-9920-0aa20d20c4b5-10048462.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://images.euronews.com/articles/stories/10/04/84/62/1200x675_cmsv2_c994defc-a858-59b5-9920-0aa20d20c4b5-10048462.jpg" alt=""/></p><p>Spanish airline Iberia notified affected travelers starting Christmas Eve that attackers gained unauthorized access to its lost-luggage management system, exposing names, email addresses, phone numbers, passenger IDs, ticket numbers, flight routes, baggage tags, and delivery addresses. Iberia says passwords and payment card details were not compromised and characterizes the incident as small-scale without disclosing a victim count.</p><p>The airline warns affected passengers to watch for targeted phishing using stolen ticket and route details and says it has reported the breach to data protection authorities. Iberia previously disclosed a November 2025 supplier breach and received a 650,000 euro penalty in March 2026 over earlier security shortcomings.</p><p>Source: <a href="https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach">Euronews</a></p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Adminer patches critical pre-auth RCE (GHSA-ppcf-545x-q33p, CVSS 9.8); official Docker image still ships vulnerable 6.3.2</title>
       <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
       <guid isPermaLink="false">adminer-ghsa-ppcf-545x-q33p-20261225075347</guid>
@@ -226,14 +256,14 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg" alt=""/></p><p><a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html">The Hacker News reported</a> that Adminer released version 6.3.4 on Dec 25 to fix <a href="https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p">GHSA-ppcf-545x-q33p</a> (CVSS 9.8, no CVE yet), a pre-authentication RCE in its PDO PostgreSQL connection handling affecting all releases through 6.3.3. Because Adminer connects before checking credentials, a NUL byte in the <code>?db=</code> parameter lets an attacker inject connection options that force OpenSSL 3.x to load an uploaded file as a library.</p><p>No in-the-wild exploitation had been reported at publication time, though the advisory includes a working PoC and requires four conditions: <code>pdo_pgsql</code> present, outbound network access, an executable temp directory, and OpenSSL 3.x engine support. Notably, the <a href="https://hub.docker.com/_/adminer/tags">official Docker image</a> (100M+ pulls) still mapped <code>latest</code> to vulnerable 6.3.2 on Dec 25, so teams are advised to restrict login-page access and verify the Adminer version inside running containers rather than only pulling.</p>]]></description>
     </item>
-  <item>
+    <item>
     <title>Seoul National University Hospital discloses patient-number and masked card leak via payment contractor breach</title>
     <link>https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/</link>
     <guid isPermaLink="false">snuh-korea-payment-network-breach-20261225161111</guid>
     <pubDate>Fri, 25 Dec 2026 07:39:06 -0800</pubDate>
     <description><![CDATA[<p>Seoul National University Hospital posted a notice on Dec 24, 2026—reported by <a href="https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/">DataBreaches.net</a> on Dec 25—disclosing that an unauthorized outsider breached the merchant system of its card payment processor, Korea Payment Network, on Dec 12.</p><p>The contractor notified the hospital on Dec 23. Exposed records include patient numbers along with masked and encrypted card numbers for some patients who made payments between January and March 2026 and in August 2026.</p>]]></description>
   </item>
-  <item>
+    <item>
       <title>Coinbase confirms Christmas Day deposit-processing bug exploit; analysts flag ~$80M withdrawn</title>
       <link>https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe</link>
       <guid isPermaLink="false">coinbase-christmas-deposit-bug-exploit-20261225071500</guid>
@@ -241,14 +271,14 @@
       <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" alt=""/></p><p><a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe">Cointelegraph reported</a> that Coinbase confirmed attackers exploited a deposit-processing bug on Dec 25 to steal what it described as a &ldquo;small amount&rdquo; of corporate cash. In public replies on X, <a href="https://x.com/CoinbaseSupport/status/2136476158396862818">Coinbase Support said</a> there was no access to Coinbase systems or customer accounts, the bug has been patched, and the company is pursuing the individuals responsible and working to recover funds.</p><p>Blockchain security firm <a href="https://x.com/PeckShieldAlert/status/2136455952996143234">PeckShieldAlert</a> and on-chain analysts flagged roughly $80 million in withdrawals—mostly USDC with some cbBTC—subsequently swapped into ETH and DAI. Coinbase has not confirmed whether those withdrawals are tied to the exploit or disclosed an exact loss figure.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>CleverReach discloses Dec 22 breach via zero-day; DKIM keys, OAuth tokens, and bcrypt hashes exposed</title>
       <link>https://support.cleverreach.com/hc/en-us/articles/42002378710930-Important-Information-About-a-Security-Incident</link>
       <guid isPermaLink="false">cleverreach-breach-dec22-20261225130541</guid>
       <pubDate>Fri, 25 Dec 2026 01:45:00 -0800</pubDate>
       <description><![CDATA[<p>German email-marketing and newsletter provider CleverReach disclosed that attackers exploited a previously unknown vulnerability during the night leading into Tuesday, December 22, 2026, gaining temporary access to part of its systems. Depending on the account, exposed data includes usernames, email addresses, mailing addresses, phone numbers, bcrypt password hashes, DKIM keys, REST API OAuth tokens, and in some cases recipient email lists; payment data, PayPal data, and SEPA mandates were unaffected.</p><p>CleverReach says it deleted all OAuth tokens as a precaution, temporarily suspended and later restored email sending for some accounts, and reported the intrusion to data protection regulators and the Cybercrime Division of the Lower Saxony State Criminal Police Office. Customers are urged to change passwords, enable two-factor authentication, regenerate DKIM keys and DNS records, and reconnect REST API integrations.</p><p>Source: <a href="https://support.cleverreach.com/hc/en-us/articles/42002378710930-Important-Information-About-a-Security-Incident">CleverReach Security Incident Notice</a> (updated Dec 25, 2026, 10:45 a.m. local time)</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Researcher discloses three CVE-less wolfSSL mTLS client-certificate bypasses fixed in 5.9.4 and 5.9.6</title>
       <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
       <guid isPermaLink="false">wolfssl-three-mtls-bypasses-no-cve-20261225011538</guid>
@@ -256,7 +286,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg" alt=""/></p><p><a href="https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html">The Hacker News reported</a> that researcher Abhinav Agarwal disclosed three mutual TLS (mTLS) client-certificate authentication bypasses in wolfSSL tested against nginx 1.28.1 with <code>ssl_verify_client on</code> (off by default). The bugs allowed a rejected client CA to remain trusted on subsequent connections in the same worker, trusted certificates from the server&rsquo;s own chain as client issuers, and let resumed TLS 1.3 sessions bypass proof of key possession.</p><p>Two flaws were patched in <a href="https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.4-stable">wolfSSL 5.9.4</a> and the third in <a href="https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.6-stable">5.9.6</a>, with no dedicated CVE identifiers assigned, meaning CVE-only patch tracking would miss them. No in-the-wild exploitation has been reported.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Eclipse Adoptium update: secrets rotated and API restored with no evidence of tampered Temurin binaries</title>
       <link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
       <guid isPermaLink="false">adoptium-api-restored-secrets-rotated-20261225011024</guid>
@@ -264,7 +294,7 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg" alt=""/></p><p>Following the Dec 24 compromise of two Adoptium bot accounts, <a href="https://x.com/adoptium/status/2136177602809225510">Eclipse Adoptium confirmed the incident</a>, rotated all affected secrets, and temporarily took the Adoptium API offline to verify build systems and Temurin releases. At 1:10 AM PT on Dec 25, <a href="https://x.com/adoptium/status/2136389083517567181">Adoptium announced</a> the API was back online and that integrity checks to date found no evidence of tampering with Eclipse Temurin release binaries, though <a href="https://status.adoptium.net/">status.adoptium.net</a> still showed API/V3/TRSS as major outages during the morning check.</p><p><a href="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html">The Hacker News noted</a> that the leaked marketplace signing key is separate from the GPG key signing Temurin binaries and that the altered Temurin 17 listing kept the original SHA-256 checksum, so checksum-verifying clients would reject external downloads.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Italian multiutility A2A takes website, customer portal, and MyA2A app offline after attempted cyberattack</title>
       <link>https://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/</link>
       <guid isPermaLink="false">a2a-italy-cyberattack-outage-20261225140830</guid>
@@ -272,7 +302,7 @@
       <enclosure url="https://www.quibrescia.it/photogallery_new/images/2025/11/sede-a2a-brescia-621351.660x368.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.quibrescia.it/photogallery_new/images/2025/11/sede-a2a-brescia-621351.660x368.jpg" alt=""/></p><p>Italian energy and utilities company A2A notified customers that an attempted cyberattack began affecting its digital services on the evening of Dec 24, rendering the a2a.it website, online customer area, and MyA2A mobile app inaccessible. Customers use those platforms to view bills, check payment status, monitor consumption, and submit meter readings.</p><p>A2A says technical checks are underway to secure and restore the platforms, with no firm restoration timeline announced. Based on official disclosures so far, no breach or theft of customer personal data has been confirmed.</p><p>Sources: <a href="https://www.quibrescia.it/multilingual/english/2026/12/25/hacker-attack-on-a2a-website-customer-area-and-mya2a-app-inaccessible/857299/">QuiBrescia</a>, <a href="https://www.dday.it/redazione/60022/a2a-sotto-attacco-giu-sito-e-app-il-2027-sara-lanno-dellinsicurezza-informatica">DDay.it</a></p>]]></description>
     </item>
-  <item>
+    <item>
     <title>Japan Digital Agency says Mynaportal breach may have exposed data of 300,000 individuals</title>
     <link>https://www.bloomberg.com/news/articles/2026-12-25/japan-national-id-site-hack-exposes-personal-data-of-thousands</link>
     <guid isPermaLink="false">japan-mynaportal-breach-300k-20261225171300</guid>
@@ -280,14 +310,14 @@
     <enclosure url="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iqq43KqhFadU/v0/1200x781.jpg" type="image/jpeg" length="0"/>
     <description><![CDATA[<p><img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iqq43KqhFadU/v0/1200x781.jpg" alt=""/></p><p>Japan's Digital Agency announced on Dec 25, 2026 (17:41 JST / 12:41 AM PT) that unauthorized access to the Mynaportal website may have compromised personal data of 300,000 individuals, according to <a href="https://japannews.yomiuri.co.jp/news-services/jiji-press/20261225-365854/">The Japan News / Jiji Press</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-25/japan-national-id-site-hack-exposes-personal-data-of-thousands">Bloomberg</a>, and <a href="https://asia.nikkei.com/spotlight/cybersecurity/japan-digital-agency-says-national-id-numbers-for-9-000-may-have-leaked">Nikkei Asia</a>. Exposed records may include names and addresses of 300,000 people, bank account numbers of 11,000, and My Number national ID numbers of 9,000, believed tied to incomplete local-government applications.</p><p>Officials said no secondary damage or misuse has been confirmed so far. Some Mynaportal services were suspended following the intrusion, with the agency aiming to restore them in January.</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>Vestel Smart Life cloud API fixes critical smart-home takeover flaw (CVE-2026-143802, CVSS 4.0 9.3)</title>
     <link>https://tajapps.com/advisories/TAJ-2026-005/</link>
     <guid isPermaLink="false">vestel-smart-life-cve-2026-143802-20261225181600</guid>
     <pubDate>Thu, 24 Dec 2026 22:59:35 -0800</pubDate>
     <description><![CDATA[<p>Vestel and researcher advisory <a href="https://tajapps.com/advisories/TAJ-2026-005/">TAJ-2026-005</a> disclosed <a href="https://www.cve.org/CVERecord?id=CVE-2026-143802">CVE-2026-143802</a> (published Dec 24, 2026 at 10:59 PM PT; CVSS 4.0 9.3 Critical), an authorization bypass in the vendor-hosted Vestel Smart Life API (versions 0.3.19.0 through 0.3.49.0).</p><p>Any authenticated user could modify the client-writable AWS Cognito attribute <code>custom:record_id</code> to impersonate affected Turkish Smart Life accounts created before April 15, 2024 (UTC), viewing rooms/devices, controlling appliances, creating home invitations, and obtaining third-party integration authorization codes. Vestel fixed the flaw server-side with no user action required and reported no evidence of exploitation.</p>]]></description>
   </item>
-  <item>
+    <item>
       <title>South Korea's Korea Customs Service says AI-assisted cyberattack may have exposed 860,000 users' data</title>
       <link>https://en.yna.co.kr/view/AEN20261225002500320</link>
       <guid isPermaLink="false">korea-customs-service-breach-20261225101400</guid>
@@ -295,21 +325,21 @@
       <enclosure url="https://img8.yna.co.kr/etc/inner/EN/2026/12/25/AEN20261225002500320_01_i_P4.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://img8.yna.co.kr/etc/inner/EN/2026/12/25/AEN20261225002500320_01_i_P4.jpg" alt=""/></p><p>South Korea's Korea Customs Service disclosed on Dec 25, 2026 KST (Dec 24 ~10:05 PM PT) that a suspected AI-assisted cyberattack on its online traveler customs declaration website may have exposed personal data for an estimated 860,000 people. The agency said it detected and blocked unusual access on Tuesday and is still investigating the full scope.</p><p>Potentially exposed fields include names, dates of birth, the first three digits of passport numbers (the final six were masked), some customs declaration records, accompanying family member counts, and flight crew status. Sources: <a href="https://en.yna.co.kr/view/AEN20261225002500320">Yonhap News Agency</a>, <a href="https://www.koreaherald.com/article/10980360">The Korea Herald</a>.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Four unpatched flaws disclosed in open-source VotingWorks VxSuite (VxPollbook and VxDesign/VxHub)</title>
       <link>https://seclists.org/oss-sec/2026/q4/1328</link>
       <guid isPermaLink="false">votingworks-vxsuite-flaws-20261225101400</guid>
       <pubDate>Thu, 24 Dec 2026 21:40:39 -0800</pubDate>
       <description><![CDATA[<p>Researcher Abhinav Agarwal disclosed four unpatched, CVE-less vulnerabilities on oss-security on Dec 24, 2026 at 9:40 PM PT affecting open-source voting system VotingWorks VxSuite (v4.0.2–v4.1.1; none in scanning or tabulation code). Three affect the VxPollbook networked check-in component over its IPsec Wi-Fi mesh (missing authorization, sync event forgery, and unsigned configuration), requiring a certificate chaining to the VotingWorks root; the fourth (CWE-79) allows script execution via contest descriptions in hosted ballot designer VxDesign/VxHub.</p><p>Tracked as GHSA-5ghc-2qwq-g743, GHSA-w23w-hh6q-q6gp, GHSA-p548-h58x-prw5, and GHSA-wj7r-hxvh-q3jg, with no fixes available as of Dec 22. VotingWorks closed the unsigned-package issue as by design and said it intends to fix the VxDesign issue. Source: <a href="https://seclists.org/oss-sec/2026/q4/1328">oss-security disclosure</a>.</p>]]></description>
     </item>
-  <item>
+    <item>
     <title>NEC UNIVERGE SV9100 UC Suite patches critical unauthenticated RCE (CVE-2026-113346, CVSS 4.0 9.3)</title>
     <link>https://jpn.nec.com/security-info/secinfo/nv26-007_en.html</link>
     <guid isPermaLink="false">nec-univerge-cve-2026-113346-20261225181600</guid>
     <pubDate>Thu, 24 Dec 2026 21:29:37 -0800</pubDate>
     <description><![CDATA[<p>NEC disclosed <a href="https://jpn.nec.com/security-info/secinfo/nv26-007_en.html">NV26-007</a> alongside <a href="https://www.cve.org/CVERecord?id=CVE-2026-113346">CVE-2026-113346</a> (published Dec 24, 2026 at 9:29 PM PT; CVSS 4.0 9.3 Critical), affecting NEC Platforms UNIVERGE SV9100 UC Suite Contact Center and InControl installed with UC Services v7.7.3 or earlier.</p><p>A missing critical step in authentication allows an unauthenticated remote attacker to access server information and execute arbitrary programs. NEC advises updating to UC Services v7.7.4; no active exploitation has been reported.</p>]]></description>
   </item>
-  <item>
+    <item>
     <title>Rajasthan takes 100+ state government websites offline amid suspected ransomware threat</title>
     <link>https://www.livemint.com/ai/over-100-rajasthan-govt-websites-taken-offline-after-suspected-ransomware-threat-11798171497100.html</link>
     <guid isPermaLink="false">rajasthan-100-websites-offline-20261225171300</guid>
@@ -317,7 +347,7 @@
     <enclosure url="https://www.livemint.com/lm-img/img/2026/12/25/1600x900/cyberattack_1798172986771_aVCK_1798172987000_lY5T_a4559936-0988-4267-a045-ffe9ebfae4e3_5brM.jpeg" type="image/jpeg" length="0"/>
     <description><![CDATA[<p><img src="https://www.livemint.com/lm-img/img/2026/12/25/1600x900/cyberattack_1798172986771_aVCK_1798172987000_lY5T_a4559936-0988-4267-a045-ffe9ebfae4e3_5brM.jpeg" alt=""/></p><p>More than 100 Rajasthan state government websites were taken offline as a precaution after officials detected suspicious cyber activity, reported by <a href="https://www.livemint.com/ai/over-100-rajasthan-govt-websites-taken-offline-after-suspected-ransomware-threat-11798171497100.html">Mint</a> and <a href="https://www.indiatoday.in/technology/news/story/rajasthan-government-pulls-plug-on-100-websites-amid-fears-of-ransomware-attack-3068639-2026-12-25">India Today</a>. The state's Information Technology and Communication Department said the activity appeared connected to preparations for ransomware attacks targeting Microsoft-based platforms as part of a global campaign.</p><p>The precautionary shutdown disrupted property e-registration, internal e-filing, and portals for Finance, Personnel, General Administration, Commercial Tax, Panchayati Raj and Rural Development, and the state Assembly.</p>]]></description>
   </item>
-  <item>
+    <item>
       <title>OX Security tracks five-wave PyGhost PyPI campaign targeting PyHost Cloud (40+ malicious packages)</title>
       <link>https://www.ox.security/blog/pyhost-cloud-attack-malicious-pypi-packages/</link>
       <guid isPermaLink="false">pyghost-pyhost-cloud-pypi-five-waves-20261224190841</guid>
@@ -325,7 +355,7 @@
       <enclosure url="https://www.ox.security/wp-content/uploads/2026/12/oneattacker.webp" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.ox.security/wp-content/uploads/2026/12/oneattacker.webp" alt=""/></p><p><a href="https://www.ox.security/blog/pyhost-cloud-attack-malicious-pypi-packages/">OX Security reported on Dec 24</a> that the ongoing PyGhost campaign has uploaded more than 40 malicious PyPI packages across five waves since Dec 17 targeting Telegram bot hosting platform PyHost Cloud. Unlike typical registry malware that waits for developers to install it, the attacker abuses PyHost Cloud’s own PyPI package-install workflow to run install-time code inside the platform, letting them resume with fresh accounts and names after PyPI takedowns.</p><p>A fifth wave of 10 packages (including <code>tg-cyber-sync-2</code>, <code>tg-flash-cloud-94</code> through <code>104</code>, and <code>tg-cyber-token-get</code>) was uploaded Dec 24 between 10:18 and 11:56 UTC (2:18–3:56 AM PT). The payload iterates environment variables, scans directories with regex for Telegram bot tokens, and exfiltrates zipped archives to the same Telegram bot account reused across all 40+ packages.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>National Bank of Cambodia imposes two-week $500 KHQR transfer cap after bank cyberattacks</title>
       <link>https://cryptobriefing.com/cambodia-caps-bank-transfers-after-hack/</link>
       <guid isPermaLink="false">cambodia-nbc-khqr-500-cap-cyberattacks-20261224190841</guid>
@@ -333,7 +363,7 @@
       <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24134254/library-cambodia-caps-cross-bank-transfers-at-500-after-hackers-.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24134254/library-cambodia-caps-cross-bank-transfers-at-500-after-hackers-.jpg" alt=""/></p><p>The National Bank of Cambodia (NBC) capped cross-bank KHQR digital transfers at 2 million riel (roughly $500) per transaction from Dec 25, 2026 through Jan 8, 2027, <a href="https://cryptobriefing.com/cambodia-caps-bank-transfers-after-hack/">Crypto Briefing reported</a> citing the <a href="https://phnompenhpost.com/business/breaking-national-bank-freezes-all-cross-bank-qr-transfers-over-500-for-christmas/">Phnom Penh Post</a>. On Dec 24, NBC Governor Chea Serey confirmed that hackers breached the IT systems of several banks and used customer accounts to make unauthorized transfers to accomplices.</p><p>Some banks have imposed stricter controls or temporarily suspended KHQR transfers altogether while requiring larger transfers to be completed in person at a branch. Authorities are tracing the stolen funds with the National Police; total losses and the number of affected banks and customers have not been disclosed.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Portugal's largest bank CGD restores digital banking after weekend cyberattack; CEO says funds and data unaffected</title>
       <link>https://pt.euronews.com/2026/12/24/cgd-recupera-servicos-em-mes-marcado-por-ciberataques-em-portugal</link>
       <guid isPermaLink="false">portugal-cgd-cyberattack-restores-services-20261224190841</guid>
@@ -341,7 +371,7 @@
       <enclosure url="https://images.euronews.com/articles/stories/10/04/34/48/1200x675_cmsv2_058d0f34-4b55-53b8-8f37-d4f5ee6a1c0f-10043448.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://images.euronews.com/articles/stories/10/04/34/48/1200x675_cmsv2_058d0f34-4b55-53b8-8f37-d4f5ee6a1c0f-10043448.jpg" alt=""/></p><p>Portugal’s largest bank, state-owned Caixa Geral de Depósitos (CGD), announced on Dec 24 that its mobile app and Caixadireta homebanking channels are available again after being preventively taken offline following a weekend cyberattack, <a href="https://pt.euronews.com/2026/12/24/cgd-recupera-servicos-em-mes-marcado-por-ciberataques-em-portugal">Euronews reported</a>. Customers were instructed to install the latest app version for security reasons, with some still seeing intermittent errors and MB WAY card re-registration prompts.</p><p>In his first public reaction on Dec 24, CEO Paulo Macedo told <a href="https://eco.sapo.pt/2026/12/24/ceo-da-caixa-admite-situacao-exigente-apos-ciberataque-mas-diz-que-o-banco-nao-parou/">ECO</a> that there was no impact on client or bank assets and no evidence of compromised customer data, noting that cards and ATMs operated continuously and over 6.5 million transactions were processed across the past three days.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>On Dec 24, 2026, two Adoptium bot accounts pushed 61 commits to 11 repositories between 04:49-08:03 PT, printing CI secrets to public logs, reaching…</title>
       <link>https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin</link>
       <guid isPermaLink="false">adoptium-temurin-ci-compromise-20261224</guid>
@@ -349,7 +379,7 @@
       <enclosure url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2d561055bc18ae67d61d4b_6b2d55e8a052a6d59fac8e23_adoptium-ci-incident-hero-v2.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2d561055bc18ae67d61d4b_6b2d55e8a052a6d59fac8e23_adoptium-ci-incident-hero-v2.png" alt=""/></p><p>On Dec 24, 2026, two Adoptium bot accounts pushed 61 commits to 11 repositories between 04:49-08:03 PT, printing CI secrets to public logs, reaching Adoptium's Azure subscription with Contributor rights, and briefly re-signing a Temurin 17 Linux x64 marketplace listing to an external host for about 4 minutes. StepSecurity advises pausing installs from packages.adoptium.net until Adoptium confirms credential rotation and repository review, and verifying any Temurin 17.0.21.1+2 Linux x64 download from Dec 24. No tampered Temurin binary or package index had been found at the evidence cutoff.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant supply-chain/CI compromise of Eclipse Temurin distribution; below breaking bar, no confirmed mass end-user exploitation or tampered binary.</p><p><b>Affected:</b> Adoptium CI, packages.adoptium.net apt/yum/apk upload login, marketplace RSA signing key, Docker Hub/Jenkins/bot tokens, Azure subscription; Temurin 17.0.21.1+2 Linux x64 marketplace listing briefly redirected 07:26-07:31 PT Dec 24, 2026.</p><p><b>Exploitation evidence:</b> StepSecurity primary analysis: 61 bot commits 12:49-16:03 UTC Dec 24, 2026, secrets printed in decimal encoding, Azure Contributor tokens public, forged marketplace signatures verified.</p><p><b>Patch remediation:</b> Pause packages.adoptium.net installs until rotation/review confirmed; verify Dec 24 Temurin downloads; enable signature checks; pin legacy adoptopenjdk digests; block *.dnslog.cn.</p><p><b>Primary source:</b> https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin</p><p><b>Dedup subject key:</b> adoptium-temurin-ci-compromise-20261224</p><p>Source: <a href="https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin">stepsecurity.io</a>.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>PyMilvus Python SDK compromised in PyPI supply chain attack (3.0.6 and 3.1.0rc122); payload failed to exfiltrate</title>
       <link>https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md</link>
       <guid isPermaLink="false">pymilvus-pypi-supply-chain-20261224181321</guid>
@@ -357,7 +387,7 @@
       <enclosure url="https://zilliz-cms.s3.us-west-2.amazonaws.com/pc_blog_2_9e3f35962c.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://zilliz-cms.s3.us-west-2.amazonaws.com/pc_blog_2_9e3f35962c.jpg" alt=""/></p><p><a href="https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md">Milvus published a security advisory</a> (updated Dec 24) confirming that an unauthorized party used a PyMilvus CI account on Dec 22 to publish malicious versions <code>pymilvus==3.0.6</code> to PyPI (live for under 40 minutes) and <code>3.1.0rc122</code> to TestPyPI, alongside brief contamination of the <code>master</code> branch between 07:06 and 07:25 UTC. The import-time payload tried to harvest environment variables, cloud keys, Git tokens, Vault tokens, and AI tool credentials.</p><p>Both Milvus and independent sandbox testing by <a href="https://semgrep.dev/blog/2026/on-the-first-day-of-christmas-attackers-gave-to-me-a-pymilvus-cred-stealer/">Semgrep</a> found that bugs in the attacker's code prevented any data from being transmitted before removal. Users who installed affected releases—including via dependencies like <code>langchain-milvus</code>—should check with <code>python -m pip show pymilvus</code> (without importing it), upgrade to <code>3.0.7</code>, rebuild affected environments, and rotate accessible credentials as a precaution.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Everest ransomware lists 16 organizations, mostly U.S. law firms and insurers</title>
       <link>https://ransomnews.com/everest-law-insurance-firms-16-claims-2026/</link>
       <guid isPermaLink="false">everest-16-law-insurance-20261224181321</guid>
@@ -365,36 +395,13 @@
       <enclosure url="https://ransomnews.com/wp-content/uploads/2026/12/everest-law-insurance-firms-16-claims-2026-cover.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://ransomnews.com/wp-content/uploads/2026/12/everest-law-insurance-firms-16-claims-2026-cover.png" alt=""/></p><p><a href="https://ransomnews.com/everest-law-insurance-firms-16-claims-2026/">Ransomnews</a> reports that the Everest ransomware group listed 16 new entries between 01:22 and 03:19 UTC on Dec 24 (Dec 23 evening PT), its second-largest single-day batch on record. Twelve of the entries name law firms, insurers, a title company, or legal-support vendors—including Raines Feldman Littrell LLP, Lancer Insurance, Southern Oak Insurance, and Esquire Deposition Solutions.</p><p>The spike comes 13 days after Everest listed insurer Markel, which confirmed an outsider obtained some data. Ransomnews found no public confirmations yet from the newly named organizations checked, and four entries were too ambiguous to tie cleanly to a single organization.</p>]]></description>
     </item>
-  <item>
+    <item>
       <title>Open WebUI patches critical terminal preview path-traversal RCE (CVE-2026-154786, CVSS 9.6)</title>
       <link>https://blog.ostorlab.co/open-webui-terminal-preview-rce-cve-2026-154786.html</link>
       <guid isPermaLink="false">open-webui-cve-2026-154786-20261224181321</guid>
       <pubDate>Thu, 24 Dec 2026 18:13:21 -0800</pubDate>
       <enclosure url="https://blog.ostorlab.co/static/img/2026-12-24_open_webui_terminal_preview_rce_cve_2026_154786/cover.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blog.ostorlab.co/static/img/2026-12-24_open_webui_terminal_preview_rce_cve_2026_154786/cover.png" alt=""/></p><p><a href="https://blog.ostorlab.co/open-webui-terminal-preview-rce-cve-2026-154786.html">Ostorlab</a> analyzed CVE-2026-154786 (CVSS 3.1 9.6), a path-traversal vulnerability in Open WebUI versions 0.13.0 through 0.13.4 disclosed Dec 24 that lets a malicious page opened in the Browser preview tab escape its proxy prefix and call the configured terminal server API. That allows reading/writing files and executing commands as the terminal service account.</p><p>Default installs without a configured terminal server connection are not affected, and no in-the-wild exploitation has been reported. Administrators should upgrade to Open WebUI 0.13.5 or disable Tool Servers / remove the terminal server connection if unable to patch immediately.</p>]]></description>
-    </item>
-  <item>
-      <title>ZeroTier discloses Dec 18–22 breach, warns hosted controller keys may be exposed and urges network recreation</title>
-      <link>https://status.zerotier.com/posts/details/PEAUZTB</link>
-      <guid isPermaLink="false">zerotier-dec-2026-breach-recreate-networks-20261224170000</guid>
-      <pubDate>Thu, 24 Dec 2026 17:00:00 -0800</pubDate>
-      <description><![CDATA[<p>In an <a href="https://status.zerotier.com/posts/details/PEAUZTB">official Dec 24 security notice</a> (widely covered Dec 25 by <a href="https://cyberinsider.com/zerotier-data-breach-network-security/">CyberInsider</a>), virtual networking provider ZeroTier disclosed unauthorized access detected Dec 21 spanning Dec 18–22. Attackers reached internal networks, databases, limited billing data, and potentially code repositories.</p><p>ZeroTier rotated credentials and keys, patched vulnerabilities, and deployed new servers. While traffic stays end-to-end encrypted, the company warned the intruder could have accessed ZeroTier-hosted controller keys—potentially allowing unauthorized devices or network-config changes—with no confirmed evidence of abuse yet. Users are urged to recreate ZeroTier networks (picking up new controller keys), reset MFA, and monitor accounts for unexpected devices or admins.</p>]]></description>
-    </item>
-  <item>
-      <title>Calif details zero-click AirDrop RCE chain on iOS 27.3 and credential-reuse bypass on 27.3.1</title>
-      <link>https://calif.io/research/airdrop</link>
-      <guid isPermaLink="false">calif-airdrop-0click-20261224160727</guid>
-      <pubDate>Thu, 24 Dec 2026 16:07:27 -0800</pubDate>
-      <enclosure url="https://calif.io/og/airdrop.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://calif.io/og/airdrop.jpg" alt=""/></p><p>Security research firm <a href="https://calif.io/research/airdrop">Calif</a> published details on Dec 24 of a full zero-click AirDrop exploit chain against iOS 27.3 (including with AirDrop set to "Contacts Only") built on <a href="https://support.apple.com/en-us/150281">CVE-2026-114015</a>, a TLS certificate validation flaw in BoringSSL that Apple patched on Dec 21 in iOS 27.3.1.</p><p>Calif demonstrated a nearby attacker using a malformed certificate chain to spoof the victim's own Apple Account so a PDF is auto-accepted and opened, then chaining undisclosed PDF viewer, sandbox-escape, and kernel exploits for code execution. Researchers also showed a second variant using stolen device credentials (private key, certificate, and validation record) that still works on patched iOS 27.3.1; turning AirDrop receiving off or enabling Lockdown Mode prevents automatic acceptance.</p>]]></description>
-    </item>
-  <item>
-      <title>AdalFlow PyPI package compromised in supply chain attack (versions 1.1.5–1.1.13)</title>
-      <link>https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack</link>
-      <guid isPermaLink="false">adalflow-pypi-supply-chain-20261224171313</guid>
-      <pubDate>Thu, 24 Dec 2026 16:00:00 -0800</pubDate>
-      <enclosure url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2db27607025e15850ea199_ChatGPT%20Image%20Dec%2024%2C%202026%2C%2004_01_41%20PM.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2db27607025e15850ea199_ChatGPT%20Image%20Dec%2024%2C%202026%2C%2004_01_41%20PM.png" alt=""/></p><p><a href="https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack">StepSecurity</a> reported that nine malicious releases of the LLM Python framework <code>adalflow</code> (versions 1.1.5 through 1.1.13) were pushed directly to PyPI in under two hours starting Dec 24 at 1:48 PM PT (21:48 UTC). None of the compromised versions exist in the project's GitHub repository, where 1.1.4 remains the last clean release.</p><p>Importing any affected version triggers a loader that fetches and executes a second-stage credential stealer from attacker-owned PyPI helper packages (<code>adalflow-runtime</code> for 1.1.5–1.1.12 and <code>adalflow-common</code> for 1.1.13) or remote endpoints, targeting AI API keys, cloud, Git, SSH, and registry credentials, browser data, and crypto wallets while installing persistence that survives uninstall. PyPI removed all three packages around 4:00 PM PT (00:00 UTC Dec 25), but affected hosts should be isolated, credentials rotated, and environments pinned to 1.1.4.</p>]]></description>
     </item>
 </channel>
 </rss>
