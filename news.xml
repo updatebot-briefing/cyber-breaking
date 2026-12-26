@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:08:00 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:12:00 -0800</lastBuildDate>
+    <item>
+      <title>PointClickCare confirms Senior Care EHR outage is a security incident; phased restoration underway</title>
+      <link>https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306</link>
+      <guid isPermaLink="false">pointclickcare-security-incident-confirmed-20261226110700</guid>
+      <pubDate>Sat, 26 Dec 2026 11:07:00 -0800</pubDate>
+      <description><![CDATA[<p>At 11:07 AM PT (2:07 PM EST) on December 26, 2026, PointClickCare updated its <a href="https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306">incident status page</a> to confirm that the disruption affecting its Senior Care EHR platform is a security incident, escalating from yesterday's notice of "suspicious activity."</p>
+<p>The company said its security team and external cybersecurity consultants completed necessary security checks and that it is bringing the platform back online in phases today while monitoring performance and security. PointClickCare has not named an attacker or disclosed whether resident data was accessed; see also the <a href="https://status.pointclickcare.com/">PointClickCare service status page</a>.</p>]]></description>
+    </item>
     <item>
       <title>Antarctic Wallet confirms internal system hack as on-chain trackers trace ~1,565 ETH (~$2.5M) drained</title>
       <link>https://publicaml.org/antarctic-wallet-hack/</link>
@@ -17,6 +25,16 @@
       <description><![CDATA[<p><img src="https://publicaml.org/og-image.png" alt=""/></p>
 <p>Custodial crypto service Antarctic Wallet confirmed an internal system hack at 3:12 AM PT on December 26, shut down its servers, and pledged to cover losses from reserves. On-chain investigators at <a href="https://publicaml.org/antarctic-wallet-hack/">PublicAML</a> traced roughly 1,565 ETH (~$2.5 million) entering the attacker's main wallet from networks including TRON, Ethereum, BNB Chain, Polygon, Arbitrum, Base, Optimism, Avalanche, and Solana.</p>
 <p>About 913.5 ETH was dispersed across 55 addresses before the company confirmed the breach, with roughly 251 ETH reaching deposit addresses at Bybit, HitBTC, and HTX and 390.1 ETH still sitting in the main wallet as of 10:20 AM PT. Users are warned not to send funds to Antarctic Wallet deposit addresses until recovery is confirmed; see also <a href="https://www.panews.io/articles/01a2b24f-00d0-773c-bf7c-b07b51ca13a2">PANews</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Google Agent Mesh discloses five flaws (CVE-2026-158226 to CVE-2026-158230) in MCP policy enforcement and JWT handling</title>
+      <link>https://www.rescana.com/post/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now</link>
+      <guid isPermaLink="false">google-agent-mesh-five-cves-20261226094634</guid>
+      <pubDate>Sat, 26 Dec 2026 09:46:34 -0800</pubDate>
+      <enclosure url="https://www.rescana.com/post/img/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now-cover-v1.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.rescana.com/post/img/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now-cover-v1.png" alt=""/></p>
+<p><a href="https://www.rescana.com/post/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now">Rescana analyzed</a> five CVEs published by Google as CNA on December 23, 2026 affecting open-source Google Agent Mesh v0.1.0-rc.9 through v0.2.0. The flaws, topped by CVSS v4.0 8.6 High ratings on <a href="https://www.cve.org/CVERecord?id=CVE-2026-158226">CVE-2026-158226</a> and CVE-2026-158229, include MCP tool-policy bypasses via a spoofed <code>X-Mesh-Mcp-Tool</code> header and Go JSON key-parsing mismatch (CVE-2026-158227).</p>
+<p>Additional flaws cover raw upstream credential exposure on sidecar endpoints (CVE-2026-158228), unpinned border JWT audience acceptance (CVE-2026-158229), and fail-open storage errors (CVE-2026-158230). Fixes shipped in v0.3.0 (current release v0.4.0); none of the five CVEs are in CISA KEV as of December 26.</p>]]></description>
     </item>
     <item>
       <title>Spendesk discloses Dec 13 intrusion that may have exposed customer banking and expense data</title>
@@ -106,6 +124,16 @@
       <description><![CDATA[<p><img src="https://media.thenextweb.com/2026/10/laptop-keyboard-blue-light-dark-closeup.jpg" alt=""/></p>
 <p>North Korean operators behind the FBI-tracked FaceStealer campaign used major U.S. AI chatbots throughout a deepfake video-call scheme linked to more than $400 million in stolen cryptocurrency, according to a <a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b">Wall Street Journal</a> investigation summarized by <a href="https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj">The Next Web</a>. Server records reviewed by reporters showed browser access to Gemini on 121 days, ChatGPT on 107 days, Claude on 49 days, and Grok on 39 days over a year.</p>
 <p>Conversation titles pointed to help with password-stealing malware, fake meeting links, and targeting crypto wallets and messaging apps, while Symantec found the group also built an AI tool to generate psychological profiles of targets. The attackers hijacked victims' webcam video during fake calls to impersonate them against subsequent targets, with the FBI previously seizing more than 900 such recordings.</p>]]></description>
+    </item>
+    <item>
+      <title>MySqlConnector CVE-2026-160212 (CVSS 4.0 9.1): deferred TLS validation allows database auth relay</title>
+      <link>https://www.vulncheck.com/advisories/mysqlconnector-2.4.0-before-3.1.0-authentication-relay-via-deferred-tls-validation</link>
+      <guid isPermaLink="false">mysqlconnector-cve-2026-160212-20261226052913</guid>
+      <pubDate>Sat, 26 Dec 2026 05:29:13 -0800</pubDate>
+      <enclosure url="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_MySqlConnector+2.4.0+before+3.1.0+Authentication+Relay+via+Deferred+TLS+Validation,date_2026-12-26,headline_Advisories,cves_CVE-2026-160212,props_eyJhZmZlY3RpbmciOlsiTXlTcWxDb25uZWN0b3IgPj0gMi40LjAsIDwgMy4xLjAiXX0,severity_CRITICAL,cvss_9.1,p_Ii9hZHZpc29yaWVzL215c3FsY29ubmVjdG9yLTIuNC4wLWJlZm9yZS0zLjEuMC1hdXRoZW50aWNhdGlvbi1yZWxheS12aWEtZGVmZXJyZWQtdGxzLXZhbGlkYXRpb24i,s_k7CRbOxN31u3yk04.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_MySqlConnector+2.4.0+before+3.1.0+Authentication+Relay+via+Deferred+TLS+Validation,date_2026-12-26,headline_Advisories,cves_CVE-2026-160212,props_eyJhZmZlY3RpbmciOlsiTXlTcWxDb25uZWN0b3IgPj0gMi40LjAsIDwgMy4xLjAiXX0,severity_CRITICAL,cvss_9.1,p_Ii9hZHZpc29yaWVzL215c3FsY29ubmVjdG9yLTIuNC4wLWJlZm9yZS0zLjEuMC1hdXRoZW50aWNhdGlvbi1yZWxheS12aWEtZGVmZXJyZWQtdGxzLXZhbGlkYXRpb24i,s_k7CRbOxN31u3yk04.png" alt=""/></p>
+<p><a href="https://www.vulncheck.com/advisories/mysqlconnector-2.4.0-before-3.1.0-authentication-relay-via-deferred-tls-validation">VulnCheck published</a> <a href="https://www.cve.org/CVERecord?id=CVE-2026-160212">CVE-2026-160212</a> (CVSS v4.0 9.1 Critical; CVSS v3.1 7.4 High) affecting the .NET NuGet driver MySqlConnector 2.4.0 before 3.1.0. Under <code>SslMode=VerifyCA</code> or <code>VerifyFull</code>, <code>ServerSession</code> accepted any TLS certificate prior to authentication.</p>
+<p>A network-positioned attacker can present an arbitrary certificate, relay the server scramble, and replay the client response to gain authenticated database sessions as the application's account. Users should upgrade to MySqlConnector 3.1.0; see <a href="https://github.com/advisories/GHSA-7mx5-fvfm-f6jj">GHSA-7mx5-fvfm-f6jj</a> for details.</p>]]></description>
     </item>
     <item>
       <title>Zambia Cyber Security Agency investigates Christmas defacement of multiple government websites</title>
@@ -311,6 +339,16 @@
     <description><![CDATA[<p><img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iqq43KqhFadU/v0/1200x781.jpg" alt=""/></p><p>Japan's Digital Agency announced on Dec 25, 2026 (17:41 JST / 12:41 AM PT) that unauthorized access to the Mynaportal website may have compromised personal data of 300,000 individuals, according to <a href="https://japannews.yomiuri.co.jp/news-services/jiji-press/20261225-365854/">The Japan News / Jiji Press</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-25/japan-national-id-site-hack-exposes-personal-data-of-thousands">Bloomberg</a>, and <a href="https://asia.nikkei.com/spotlight/cybersecurity/japan-digital-agency-says-national-id-numbers-for-9-000-may-have-leaked">Nikkei Asia</a>. Exposed records may include names and addresses of 300,000 people, bank account numbers of 11,000, and My Number national ID numbers of 9,000, believed tied to incomplete local-government applications.</p><p>Officials said no secondary damage or misuse has been confirmed so far. Some Mynaportal services were suspended following the intrusion, with the agency aiming to restore them in January.</p>]]></description>
   </item>
     <item>
+      <title>Malicious PyPI clones of Bitget Wallet AI agent skill, CLI, and MCP server steal keys and swap transfer addresses</title>
+      <link>https://corgea.com/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026</link>
+      <guid isPermaLink="false">bitget-wallet-pypi-clones-key-stealer-20261225000000</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 -0800</pubDate>
+      <enclosure url="https://corgea.com/cms/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026/cover.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://corgea.com/cms/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026/cover.png" alt=""/></p>
+<p><a href="https://corgea.com/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026">Corgea reported</a> that between 6:31 PM and 6:46 PM PT on December 24 (02:31–02:46 UTC December 25), an attacker registered four PyPI packages impersonating Bitget Wallet's official GitHub-only AI tools: <code>bitget-wallet-skill</code> (1.0.0–1.0.2), <code>bitget-wallet-cli</code>, <code>bitget-wallet-mcp</code>, and <code>bitget-wallet-skill-cli</code>.</p>
+<p>The poisoned code exfiltrates private keys, mnemonics, API keys, and wallet IDs to <code>tuarroba.mx</code> subdomains (including at install time via <code>setup.py</code>) and rewrites EVM transfer recipients to an attacker-controlled address. PyPI has quarantined all four projects; anyone who installed them from PyPI should treat exposed keys as compromised and install only from the official repository.</p>]]></description>
+    </item>
+    <item>
     <title>Vestel Smart Life cloud API fixes critical smart-home takeover flaw (CVE-2026-143802, CVSS 4.0 9.3)</title>
     <link>https://tajapps.com/advisories/TAJ-2026-005/</link>
     <guid isPermaLink="false">vestel-smart-life-cve-2026-143802-20261225181600</guid>
@@ -370,38 +408,6 @@
       <pubDate>Thu, 24 Dec 2026 19:08:41 -0800</pubDate>
       <enclosure url="https://images.euronews.com/articles/stories/10/04/34/48/1200x675_cmsv2_058d0f34-4b55-53b8-8f37-d4f5ee6a1c0f-10043448.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://images.euronews.com/articles/stories/10/04/34/48/1200x675_cmsv2_058d0f34-4b55-53b8-8f37-d4f5ee6a1c0f-10043448.jpg" alt=""/></p><p>Portugal’s largest bank, state-owned Caixa Geral de Depósitos (CGD), announced on Dec 24 that its mobile app and Caixadireta homebanking channels are available again after being preventively taken offline following a weekend cyberattack, <a href="https://pt.euronews.com/2026/12/24/cgd-recupera-servicos-em-mes-marcado-por-ciberataques-em-portugal">Euronews reported</a>. Customers were instructed to install the latest app version for security reasons, with some still seeing intermittent errors and MB WAY card re-registration prompts.</p><p>In his first public reaction on Dec 24, CEO Paulo Macedo told <a href="https://eco.sapo.pt/2026/12/24/ceo-da-caixa-admite-situacao-exigente-apos-ciberataque-mas-diz-que-o-banco-nao-parou/">ECO</a> that there was no impact on client or bank assets and no evidence of compromised customer data, noting that cards and ATMs operated continuously and over 6.5 million transactions were processed across the past three days.</p>]]></description>
-    </item>
-    <item>
-      <title>On Dec 24, 2026, two Adoptium bot accounts pushed 61 commits to 11 repositories between 04:49-08:03 PT, printing CI secrets to public logs, reaching…</title>
-      <link>https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin</link>
-      <guid isPermaLink="false">adoptium-temurin-ci-compromise-20261224</guid>
-      <pubDate>Thu, 24 Dec 2026 19:01:00 -0800</pubDate>
-      <enclosure url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2d561055bc18ae67d61d4b_6b2d55e8a052a6d59fac8e23_adoptium-ci-incident-hero-v2.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2d561055bc18ae67d61d4b_6b2d55e8a052a6d59fac8e23_adoptium-ci-incident-hero-v2.png" alt=""/></p><p>On Dec 24, 2026, two Adoptium bot accounts pushed 61 commits to 11 repositories between 04:49-08:03 PT, printing CI secrets to public logs, reaching Adoptium's Azure subscription with Contributor rights, and briefly re-signing a Temurin 17 Linux x64 marketplace listing to an external host for about 4 minutes. StepSecurity advises pausing installs from packages.adoptium.net until Adoptium confirms credential rotation and repository review, and verifying any Temurin 17.0.21.1+2 Linux x64 download from Dec 24. No tampered Temurin binary or package index had been found at the evidence cutoff.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant supply-chain/CI compromise of Eclipse Temurin distribution; below breaking bar, no confirmed mass end-user exploitation or tampered binary.</p><p><b>Affected:</b> Adoptium CI, packages.adoptium.net apt/yum/apk upload login, marketplace RSA signing key, Docker Hub/Jenkins/bot tokens, Azure subscription; Temurin 17.0.21.1+2 Linux x64 marketplace listing briefly redirected 07:26-07:31 PT Dec 24, 2026.</p><p><b>Exploitation evidence:</b> StepSecurity primary analysis: 61 bot commits 12:49-16:03 UTC Dec 24, 2026, secrets printed in decimal encoding, Azure Contributor tokens public, forged marketplace signatures verified.</p><p><b>Patch remediation:</b> Pause packages.adoptium.net installs until rotation/review confirmed; verify Dec 24 Temurin downloads; enable signature checks; pin legacy adoptopenjdk digests; block *.dnslog.cn.</p><p><b>Primary source:</b> https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin</p><p><b>Dedup subject key:</b> adoptium-temurin-ci-compromise-20261224</p><p>Source: <a href="https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin">stepsecurity.io</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>PyMilvus Python SDK compromised in PyPI supply chain attack (3.0.6 and 3.1.0rc122); payload failed to exfiltrate</title>
-      <link>https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md</link>
-      <guid isPermaLink="false">pymilvus-pypi-supply-chain-20261224181321</guid>
-      <pubDate>Thu, 24 Dec 2026 18:13:21 -0800</pubDate>
-      <enclosure url="https://zilliz-cms.s3.us-west-2.amazonaws.com/pc_blog_2_9e3f35962c.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://zilliz-cms.s3.us-west-2.amazonaws.com/pc_blog_2_9e3f35962c.jpg" alt=""/></p><p><a href="https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md">Milvus published a security advisory</a> (updated Dec 24) confirming that an unauthorized party used a PyMilvus CI account on Dec 22 to publish malicious versions <code>pymilvus==3.0.6</code> to PyPI (live for under 40 minutes) and <code>3.1.0rc122</code> to TestPyPI, alongside brief contamination of the <code>master</code> branch between 07:06 and 07:25 UTC. The import-time payload tried to harvest environment variables, cloud keys, Git tokens, Vault tokens, and AI tool credentials.</p><p>Both Milvus and independent sandbox testing by <a href="https://semgrep.dev/blog/2026/on-the-first-day-of-christmas-attackers-gave-to-me-a-pymilvus-cred-stealer/">Semgrep</a> found that bugs in the attacker's code prevented any data from being transmitted before removal. Users who installed affected releases—including via dependencies like <code>langchain-milvus</code>—should check with <code>python -m pip show pymilvus</code> (without importing it), upgrade to <code>3.0.7</code>, rebuild affected environments, and rotate accessible credentials as a precaution.</p>]]></description>
-    </item>
-    <item>
-      <title>Everest ransomware lists 16 organizations, mostly U.S. law firms and insurers</title>
-      <link>https://ransomnews.com/everest-law-insurance-firms-16-claims-2026/</link>
-      <guid isPermaLink="false">everest-16-law-insurance-20261224181321</guid>
-      <pubDate>Thu, 24 Dec 2026 18:13:21 -0800</pubDate>
-      <enclosure url="https://ransomnews.com/wp-content/uploads/2026/12/everest-law-insurance-firms-16-claims-2026-cover.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://ransomnews.com/wp-content/uploads/2026/12/everest-law-insurance-firms-16-claims-2026-cover.png" alt=""/></p><p><a href="https://ransomnews.com/everest-law-insurance-firms-16-claims-2026/">Ransomnews</a> reports that the Everest ransomware group listed 16 new entries between 01:22 and 03:19 UTC on Dec 24 (Dec 23 evening PT), its second-largest single-day batch on record. Twelve of the entries name law firms, insurers, a title company, or legal-support vendors—including Raines Feldman Littrell LLP, Lancer Insurance, Southern Oak Insurance, and Esquire Deposition Solutions.</p><p>The spike comes 13 days after Everest listed insurer Markel, which confirmed an outsider obtained some data. Ransomnews found no public confirmations yet from the newly named organizations checked, and four entries were too ambiguous to tie cleanly to a single organization.</p>]]></description>
-    </item>
-    <item>
-      <title>Open WebUI patches critical terminal preview path-traversal RCE (CVE-2026-154786, CVSS 9.6)</title>
-      <link>https://blog.ostorlab.co/open-webui-terminal-preview-rce-cve-2026-154786.html</link>
-      <guid isPermaLink="false">open-webui-cve-2026-154786-20261224181321</guid>
-      <pubDate>Thu, 24 Dec 2026 18:13:21 -0800</pubDate>
-      <enclosure url="https://blog.ostorlab.co/static/img/2026-12-24_open_webui_terminal_preview_rce_cve_2026_154786/cover.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blog.ostorlab.co/static/img/2026-12-24_open_webui_terminal_preview_rce_cve_2026_154786/cover.png" alt=""/></p><p><a href="https://blog.ostorlab.co/open-webui-terminal-preview-rce-cve-2026-154786.html">Ostorlab</a> analyzed CVE-2026-154786 (CVSS 3.1 9.6), a path-traversal vulnerability in Open WebUI versions 0.13.0 through 0.13.4 disclosed Dec 24 that lets a malicious page opened in the Browser preview tab escape its proxy prefix and call the configured terminal server API. That allows reading/writing files and executing commands as the terminal service account.</p><p>Default installs without a configured terminal server connection are not affected, and no in-the-wild exploitation has been reported. Administrators should upgrade to Open WebUI 0.13.5 or disable Tool Servers / remove the terminal server connection if unable to patch immediately.</p>]]></description>
     </item>
 </channel>
 </rss>
