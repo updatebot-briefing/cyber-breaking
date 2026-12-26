@@ -7,7 +7,18 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 14:10:00 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:08:38 -0800</lastBuildDate>
+    <item>
+      <title>OpenSign CVE-2026-160414 (CVSS 4.0 9.3): unauthenticated contact account takeover via default email password</title>
+      <link>https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password</link>
+      <guid isPermaLink="false">opensign-cve-2026-160414-20261226150838</guid>
+      <pubDate>Sat, 26 Dec 2026 13:34:35 -0800</pubDate>
+      <enclosure url="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_OpenSign+through+3.3.3+Account+Takeover+via+Email+Address+Default+Password,date_2026-12-26,headline_Advisories,cves_CVE-2026-160414,props_eyJhZmZlY3RpbmciOlsiT3BlblNpZ24gPD0gMy4zLjMiXX0,severity_CRITICAL,cvss_9.3,p_Ii9hZHZpc29yaWVzL29wZW5zaWduLXRocm91Z2gtMy4zLjMtYWNjb3VudC10YWtlb3Zlci12aWEtZW1haWwtYWRkcmVzcy1kZWZhdWx0LXBhc3N3b3JkIg,s_Jrr4BrTIpUTMNBof.png" type="image/jpeg" length="0" />
+      <description><![CDATA[<p><img src="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_OpenSign+through+3.3.3+Account+Takeover+via+Email+Address+Default+Password,date_2026-12-26,headline_Advisories,cves_CVE-2026-160414,props_eyJhZmZlY3RpbmciOlsiT3BlblNpZ24gPD0gMy4zLjMiXX0,severity_CRITICAL,cvss_9.3,p_Ii9hZHZpc29yaWVzL29wZW5zaWduLXRocm91Z2gtMy4zLjMtYWNjb3VudC10YWtlb3Zlci12aWEtZW1haWwtYWRkcmVzcy1kZWZhdWx0LXBhc3N3b3JkIg,s_Jrr4BrTIpUTMNBof.png" alt=""/></p>
+<p>VulnCheck published CVE-2026-160414 (CVSS 4.0 9.3, CVSS 3.1 9.1, CWE-1393) on December 26, 2026 at 1:34 PM PT for an authentication bypass affecting OpenSignLabs OpenSign through version 3.3.3. Unauthenticated attackers can log in as contacts via /app/login or the loginuser function by using the target contact&#x27;s email address as both the username and password.</p>
+<p>Once authenticated, an attacker can read, download, and modify signer documents and change the password to take over the account. No active exploitation in the wild has been reported, and v3.3.3 remains the latest published release tag on GitHub as of disclosure.</p>
+<p>Sources: <a href="https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password">VulnCheck advisory</a>, <a href="https://cveawg.mitre.org/api/cve/CVE-2026-160414">CVE-2026-160414 record</a>, <a href="https://github.com/OpenSignLabs/OpenSign/pull/2375#discussion_r4997855803">OpenSign PR #2375</a>, <a href="https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.3">OpenSign v3.3.3 release</a>.</p>]]></description>
+    </item>
     <item>
       <title>University of Arizona disables NetID systems, email, and Teams after cybersecurity incident</title>
       <link>https://www.kold.com/2026/12/26/u-limits-access-university-systems-after-cybersecurity-incident/</link>
@@ -408,14 +419,6 @@
     <guid isPermaLink="false">nec-univerge-cve-2026-113346-20261225181600</guid>
     <pubDate>Thu, 24 Dec 2026 21:29:37 -0800</pubDate>
     <description><![CDATA[<p>NEC disclosed <a href="https://jpn.nec.com/security-info/secinfo/nv26-007_en.html">NV26-007</a> alongside <a href="https://www.cve.org/CVERecord?id=CVE-2026-113346">CVE-2026-113346</a> (published Dec 24, 2026 at 9:29 PM PT; CVSS 4.0 9.3 Critical), affecting NEC Platforms UNIVERGE SV9100 UC Suite Contact Center and InControl installed with UC Services v7.7.3 or earlier.</p><p>A missing critical step in authentication allows an unauthenticated remote attacker to access server information and execute arbitrary programs. NEC advises updating to UC Services v7.7.4; no active exploitation has been reported.</p>]]></description>
-  </item>
-    <item>
-    <title>Rajasthan takes 100+ state government websites offline amid suspected ransomware threat</title>
-    <link>https://www.livemint.com/ai/over-100-rajasthan-govt-websites-taken-offline-after-suspected-ransomware-threat-11798171497100.html</link>
-    <guid isPermaLink="false">rajasthan-100-websites-offline-20261225171300</guid>
-    <pubDate>Thu, 24 Dec 2026 20:14:35 -0800</pubDate>
-    <enclosure url="https://www.livemint.com/lm-img/img/2026/12/25/1600x900/cyberattack_1798172986771_aVCK_1798172987000_lY5T_a4559936-0988-4267-a045-ffe9ebfae4e3_5brM.jpeg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p><img src="https://www.livemint.com/lm-img/img/2026/12/25/1600x900/cyberattack_1798172986771_aVCK_1798172987000_lY5T_a4559936-0988-4267-a045-ffe9ebfae4e3_5brM.jpeg" alt=""/></p><p>More than 100 Rajasthan state government websites were taken offline as a precaution after officials detected suspicious cyber activity, reported by <a href="https://www.livemint.com/ai/over-100-rajasthan-govt-websites-taken-offline-after-suspected-ransomware-threat-11798171497100.html">Mint</a> and <a href="https://www.indiatoday.in/technology/news/story/rajasthan-government-pulls-plug-on-100-websites-amid-fears-of-ransomware-attack-3068639-2026-12-25">India Today</a>. The state's Information Technology and Communication Department said the activity appeared connected to preparations for ransomware attacks targeting Microsoft-based platforms as part of a global campaign.</p><p>The precautionary shutdown disrupted property e-registration, internal e-filing, and portals for Finance, Personnel, General Administration, Commercial Tax, Panchayati Raj and Rural Development, and the state Assembly.</p>]]></description>
   </item>
 </channel>
 </rss>
