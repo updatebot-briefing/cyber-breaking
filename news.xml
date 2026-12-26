@@ -7,7 +7,38 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 19:13:00 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:12:50 -0800</lastBuildDate>
+  <item>
+    <title>Orlando Health confirms AI-powered ARTEX cyberattack; says incident appears contained</title>
+    <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
+    <guid isPermaLink="false">orlando-health-artex-confirmed-20261226091250</guid>
+    <pubDate>Sat, 26 Dec 2026 08:49:00 -0800</pubDate>
+    <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg" type="image/jpeg" length="0" />
+    <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg" alt=""/></p><p>Florida healthcare system Orlando Health confirmed on Dec 26, 2026 that the IT outage it initiated on the evening of Dec 20 was caused by an ARTEX AI-powered cyberattack, adding in a Saturday update that it believes the attack is contained while verification continues. The disruption forced staff onto pen-and-paper workflows and watermarked paper prescription forms, triggered employee password resets, and prompted Epic to supply 400 Chromebooks, with recovery projected to take days to several weeks.</p><p>MyChart has been partially restored, though scheduling, bill payments, and refill requests remain unavailable, and Orlando Health has not disclosed the initial access vector or whether patient or employee data was stolen. ThreatLocker CEO Danny Jenkins also told <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">BleepingComputer</a> that his firm saw a sharp surge in exploit attempts amid the ongoing wave of AI-assisted attacks.</p>]]></description>
+  </item>
+  <item>
+    <title>AI-assisted attacks hit 50+ Chinese third-party payment firms via ERP/OA compromises</title>
+    <link>https://cryptobriefing.com/ai-cyberattack-chinese-payment-firms-millions-yuan/</link>
+    <guid isPermaLink="false">chinese-payment-firms-ai-erp-attack-20261226091250</guid>
+    <pubDate>Sat, 26 Dec 2026 07:55:49 -0800</pubDate>
+    <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/26105542/library-hackers-using-ai-tools-stole-millions-of-yuan-from-over-.jpg" type="image/jpeg" length="0" />
+    <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/26105542/library-hackers-using-ai-tools-stole-millions-of-yuan-from-over-.jpg" alt=""/></p><p>Hackers using AI tools compromised more than 50 Chinese third-party payment institutions by breaking into corporate ERP and office automation (OA) systems—with Kingdee and Yonyou products hit hardest—and targeting bank-enterprise direct connection settlement accounts, stealing millions of yuan. Attackers altered code to forge bank transfer instructions without manual review, draining hundreds of thousands to several million yuan from individual corporate accounts, with the most recent incident reported on the evening of Dec 24.</p><p>UnionPay confirmed that a fourth-party provider interface was compromised, allowing attackers to bypass UnionPay's own security controls. Read the full summary via <a href="https://cryptobriefing.com/ai-cyberattack-chinese-payment-firms-millions-yuan/">CryptoBriefing</a> (citing Caixin reporting).</p>]]></description>
+  </item>
+  <item>
+    <title>Apache MINA SSHD 2.21.0 and 3.0.0-M8 patch six flaws, led by gssapi-with-mic auth bypass (CVE-2026-113878)</title>
+    <link>https://www.openwall.com/lists/oss-security/2026/12/26/7</link>
+    <guid isPermaLink="false">apache-mina-sshd-six-cves-20261226091250</guid>
+    <pubDate>Sat, 26 Dec 2026 07:33:26 -0800</pubDate>
+    <description><![CDATA[<p>Apache disclosed six vulnerabilities in the Apache MINA SSHD Java library on Dec 26, 2026 (fixed in 2.21.0 and 3.0.0-M8), led by CVE-2026-113878 (CVSS 3.1 8.1), which allows bypassing the MIC check in server-side gssapi-with-mic SSH authentication across versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7. Also disclosed was CVE-2026-133125 (CVSS 3.1 7.5), an out-of-memory condition in sshd-core that can enable pre-authentication denial of service.</p><p>Four lower-severity flaws cover an SFTP file handle leak (CVE-2026-120321, CVSS 6.5), client-side authentication MitM exposure (CVE-2026-147699, CVSS 5.9), server-side SCP memory exhaustion with WinSCP clients (CVE-2026-124322), and accepting multiple service requests for the same service (CVE-2026-145781). See the <a href="https://www.openwall.com/lists/oss-security/2026/12/26/7">CVE-2026-113878</a>, <a href="https://www.openwall.com/lists/oss-security/2026/12/26/10">CVE-2026-133125</a>, and <a href="https://www.openwall.com/lists/oss-security/2026/12/26/12">CVE-2026-147699</a> oss-security advisories.</p>]]></description>
+  </item>
+  <item>
+    <title>Rogers warns customers of cybersecurity incident exposing contact details</title>
+    <link>https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997</link>
+    <guid isPermaLink="false">rogers-cybersecurity-incident-20261226091250</guid>
+    <pubDate>Sat, 26 Dec 2026 06:42:59 -0800</pubDate>
+    <enclosure url="https://i.cbc.ca/ais/1eb7a96e-443e-4db9-b38e-b50b2b520db2,1798295266176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620" type="image/jpeg" length="0" />
+    <description><![CDATA[<p><img src="https://i.cbc.ca/ais/1eb7a96e-443e-4db9-b38e-b50b2b520db2,1798295266176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620" alt=""/></p><p>Canadian telecom Rogers disclosed on Dec 26, 2026 that a third party gained unauthorized access to an internal system used by employees serving internet and television customers in Ontario, New Brunswick, and Newfoundland and Labrador. The company said it identified the incident on Dec 20, engaged law enforcement, and has begun notifying affected customers.</p><p>Potentially accessed data includes names, addresses, email addresses, phone numbers, and account numbers; Rogers stated no credit card numbers, dates of birth, or passwords were involved. Details via <a href="https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997">CBC News</a>.</p>]]></description>
+  </item>
   <item>
     <title>authentik discloses two critical unauthenticated auth bypasses (CVE-2026-160086, CVE-2026-160087)</title>
     <link>https://github.com/goauthentik/authentik/security/advisories/GHSA-6v2c-352p-ghmw</link>
@@ -364,36 +395,5 @@
       <enclosure url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2db27607025e15850ea199_ChatGPT%20Image%20Dec%2024%2C%202026%2C%2004_01_41%20PM.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2db27607025e15850ea199_ChatGPT%20Image%20Dec%2024%2C%202026%2C%2004_01_41%20PM.png" alt=""/></p><p><a href="https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack">StepSecurity</a> reported that nine malicious releases of the LLM Python framework <code>adalflow</code> (versions 1.1.5 through 1.1.13) were pushed directly to PyPI in under two hours starting Dec 24 at 1:48 PM PT (21:48 UTC). None of the compromised versions exist in the project's GitHub repository, where 1.1.4 remains the last clean release.</p><p>Importing any affected version triggers a loader that fetches and executes a second-stage credential stealer from attacker-owned PyPI helper packages (<code>adalflow-runtime</code> for 1.1.5–1.1.12 and <code>adalflow-common</code> for 1.1.13) or remote endpoints, targeting AI API keys, cloud, Git, SSH, and registry credentials, browser data, and crypto wallets while installing persistence that survives uninstall. PyPI removed all three packages around 4:00 PM PT (00:00 UTC Dec 25), but affected hosts should be isolated, credentials rotated, and environments pinned to 1.1.4.</p>]]></description>
     </item>
-  <item>
-      <title>Navient investigates extortion claim alleging theft of 1.1 million loan records</title>
-      <link>https://www.reuters.com/legal/government/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-2026-12-24/</link>
-      <guid isPermaLink="false">navient-redwire-claim-20261224150740</guid>
-      <pubDate>Thu, 24 Dec 2026 15:05:04 -0800</pubDate>
-      <description><![CDATA[<p>U.S. student loan finance firm Navient confirmed to <a href="https://www.reuters.com/legal/government/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-2026-12-24/">Reuters</a> on Dec 24 that it is investigating claims by a cyber extortion group that roughly 1.1 million loan records were stolen.</p><p>The Redwire extortion group listed Navient alongside Intermountain Health, Regence, and Premier Inc. on its leak site on Dec 24; the claimed data theft remains unverified while Navient investigates.</p>]]></description>
-    </item>
-  <item>
-      <title>INC Ransom claims Omaha and Douglas County DOTComm cyberattack, sets Tuesday deadline</title>
-      <link>https://www.3newsnow.com/central-omaha/ransomware-group-claims-responsibility-for-omaha-cyberattack-demands-payment-deadline</link>
-      <guid isPermaLink="false">omaha-inc-ransom-claim-20261224150740</guid>
-      <pubDate>Thu, 24 Dec 2026 14:53:40 -0800</pubDate>
-      <enclosure url="https://ewscripps.brightspotcdn.com/dims4/default/bdbc132/2147483647/strip/true/crop/854x448+0+16/resize/1200x630!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fause1%2Fslices%2Facb%2F51d61e80c20d4f009f311dfdef7a8a31%2Facb07bb2cf5a4634a0fd0463a6867563%2Fposter_97fcfe58c5b747d4857e74fc82d395eb.jpeg" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://ewscripps.brightspotcdn.com/dims4/default/bdbc132/2147483647/strip/true/crop/854x448+0+16/resize/1200x630!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fause1%2Fslices%2Facb%2F51d61e80c20d4f009f311dfdef7a8a31%2Facb07bb2cf5a4634a0fd0463a6867563%2Fposter_97fcfe58c5b747d4857e74fc82d395eb.jpeg" alt=""/></p><p>Update to the Dec 22 Omaha ransomware report: the INC Ransom group has claimed responsibility for breaching DOTComm, the shared IT system used by the City of Omaha and Douglas County, Nebraska, threatening to publish stolen data if an unspecified ransom is not paid by Tuesday, according to <a href="https://www.3newsnow.com/central-omaha/ransomware-group-claims-responsibility-for-omaha-cyberattack-demands-payment-deadline">3 News Now (KMTV)</a> and Nebraska Public Media.</p><p>Spokespeople for Omaha's mayor and Douglas County declined to confirm INC Ransom's attribution due to the ongoing criminal investigation.</p>]]></description>
-    </item>
-  <item>
-      <title>France suspends amendes.gouv.fr online fine payments after suspected breach affecting 2.7M records</title>
-      <link>https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html</link>
-      <guid isPermaLink="false">france-antai-amendes-suspension-20261224171313</guid>
-      <pubDate>Thu, 24 Dec 2026 14:43:00 -0800</pubDate>
-      <enclosure url="https://www.franceinfo.fr/pictures/l5ke4UYr6AHTQaZN9fD_kPHxcb4/24x0:1386x766/1500x843/2026/12/24/6b2d88fe0b005649419400.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.franceinfo.fr/pictures/l5ke4UYr6AHTQaZN9fD_kPHxcb4/24x0:1386x766/1500x843/2026/12/24/6b2d88fe0b005649419400.jpg" alt=""/></p><p>France's Ministry of the Interior suspended online fine payments on the ANTAI (<code>amendes.gouv.fr</code>) portal on Dec 24 as a precautionary measure after a cybercrime forum post claimed a data leak, according to <a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html">franceinfo</a> and <a href="https://www.bfmtv.com/tech/cybersecurite/l-acces-au-systeme-de-telepaiement-des-contraventions-suspendu-apres-une-suspicion-de-cyberattaque_AV-202612240551.html">BFMTV/AFP</a>. FrenchBreaches reported the leaked database appears to hold 2.7 million distinct fine references, offense dates, fine amounts, and partial bank card numbers spanning 21 years.</p><p>The ministry said available evidence has not established unauthorized access to ANTAI's own system and stated no personal data is involved, noting the data is hosted by ANTAI's e-payment provider rather than on the ANTAI site itself. Authorities plan to file a criminal complaint and directed motorists to pay fines by mail while online payments remain offline.</p>]]></description>
-    </item>
-  <item>
-      <title>MongoDB publishes critical Ops Manager backup API credential-exposure flaw (CVE-2026-159612, CVSS 9.6)</title>
-      <link>https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8027</link>
-      <guid isPermaLink="false">mongodb-ops-manager-cve-2026-159612-20261224160727</guid>
-      <pubDate>Thu, 24 Dec 2026 14:15:35 -0800</pubDate>
-      <enclosure url="https://www.mongodb.com/docs/icons/icon-512x512.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.mongodb.com/docs/icons/icon-512x512.png" alt=""/></p><p>MongoDB published <a href="https://www.cve.org/CVERecord?id=CVE-2026-159612">CVE-2026-159612</a> on Dec 24 (CVSS 3.1 9.6 Critical; CVSS 4.0 7.6 High), disclosing an information-exposure flaw in the Ops Manager public administrative backup API affecting versions 7.0.0 before 7.0.23 and 8.0.0 before 8.0.25.</p><p>Users holding a global read-only role may receive stored backing-store database usernames and passwords in cleartext rather than masked in API responses, exposing backup database credentials. MongoDB's CVE record references the <a href="https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8027">Ops Manager 8.0.27</a> and <a href="https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-900">9.0.0</a> release notes.</p>]]></description>
-    </item>
-  </channel>
+</channel>
 </rss>
