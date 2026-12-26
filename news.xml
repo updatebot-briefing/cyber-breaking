@@ -7,7 +7,39 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 09:16:01 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:12:12 -0800</lastBuildDate>
+    <item>
+      <title>Blackboard pulls LMS offline globally while investigating security incident</title>
+      <link>https://shiftdelete.net/en/blackboard-lms-offline-worldwide-security-incident</link>
+      <guid isPermaLink="false">blackboard-lms-global-outage-20261226101500</guid>
+      <pubDate>Sat, 26 Dec 2026 08:59:00 -0800</pubDate>
+      <enclosure url="https://ares.shiftdelete.net/static/img/content/26-12/26/ku-leuven-university-hall-blackboard-outage-en-2612.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://ares.shiftdelete.net/static/img/content/26-12/26/ku-leuven-university-hall-blackboard-outage-en-2612.jpg" alt=""/></p><p>Blackboard took its global SaaS learning management system offline as a precaution early Dec 26, 2026 (first posted at 1:47 AM PT / 4:47 AM ET), disrupting universities worldwide including KU Leuven in Belgium. In an 8:59 AM PT (11:59 AM ET) update, Blackboard said it had made progress investigating and remediating the security issue and promised its next update by 11:00 AM PT (2:00 PM ET).</p><p>No details on the root cause, threat actor, or potential data exposure have been disclosed.</p><p>Sources: <a href="https://status.blackboard.com/incidents/c35ypdd8l8zq">Blackboard Status Page</a>, <a href="https://shiftdelete.net/en/blackboard-lms-offline-worldwide-security-incident">ShiftDelete.Net</a>, <a href="https://casrai.org/news/blackboard-lms-offline-worldwide-security-incident-2026">CASRAI</a></p>]]></description>
+    </item>
+    <item>
+      <title>Gem recruiting platform remains offline 48+ hours after security incident and credential revocation</title>
+      <link>https://techbytes.app/posts/we-are-investigating-a-security-incident-affecting-the-gem-platform/</link>
+      <guid isPermaLink="false">gem-platform-security-outage-20261226101500</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 -0800</pubDate>
+      <enclosure url="https://techbytes.app/assets/thumbnails/post-we-are-investigating-a-security-incident-affecting-the-gem-platform-og.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://techbytes.app/assets/thumbnails/post-we-are-investigating-a-security-incident-affecting-the-gem-platform-og.png" alt=""/></p><p>Recruiting platform Gem has been offline since Dec 24, 2026 at 9:22 AM PT, with all seven components listed under Major Outage on its status page as of Dec 26. At 2:40 PM PT on Dec 24, Gem said it took the platform offline as a precaution, ended all active sessions, and revoked API and integration credentials affecting ATS, Slack, and other connected tools.</p><p>No public update has confirmed restoration or disclosed the cause or data impact.</p><p>Sources: <a href="https://status.gem.com/">Gem Status</a>, <a href="https://techbytes.app/posts/we-are-investigating-a-security-incident-affecting-the-gem-platform/">Tech Bytes</a></p>]]></description>
+    </item>
+    <item>
+      <title>LockBit 3.0 ransomware encrypts BESCOM rooftop solar portal; FIR filed and CERT-In notified</title>
+      <link>https://www.business-standard.com/india-news/cyberattack-disrupts-bescom-s-solar-rooftop-services-fir-registered-126122600719_1.html</link>
+      <guid isPermaLink="false">bescom-lockbit3-ransomware-20261226101500</guid>
+      <pubDate>Sat, 26 Dec 2026 06:42:00 -0800</pubDate>
+      <enclosure url="https://bsmedia.business-standard.com/_media/bs/img/article/2021-12/24/thumb/fitandfill/1200X628/1640336917-2305.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2021-12/24/thumb/fitandfill/1200X628/1640336917-2305.jpg" alt=""/></p><p>Bengaluru Electricity Supply Company Limited (BESCOM) reported on Dec 26, 2026 that attackers deployed suspected LockBit 3.0 ransomware against its Distributed Solar Photovoltaic (DSPV) application server on Dec 24 between 3:00 and 3:30 PM IST (1:30–2:00 AM PT). Attackers encrypted files including the server's MySQL 8.0 database, appended the LockBit extension, and left a ransom note, taking the online portal and website offline.</p><p>Bengaluru cybercrime police registered an FIR under Sections 66 and 66(C) of India's IT Act, and CERT-In was informed; electricity supply to customers was not reported as disrupted.</p><p>Source: <a href="https://www.business-standard.com/india-news/cyberattack-disrupts-bescom-s-solar-rooftop-services-fir-registered-126122600719_1.html">Business Standard</a></p>]]></description>
+    </item>
+    <item>
+      <title>Spendesk discloses Dec 13 intrusion that may have exposed customer banking and expense data</title>
+      <link>https://cypro.co.uk/insights/cyber-bulletins/spendesk-incident-may-have-exposed-banking-data/</link>
+      <guid isPermaLink="false">spendesk-banking-data-breach-20261226101500</guid>
+      <pubDate>Sat, 26 Dec 2026 09:05:00 -0800</pubDate>
+      <enclosure url="https://cypro.co.uk/wp-content/uploads/2026/12/spendesk-breach-exposes-customer-banking-data-featured-1798122329546.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://cypro.co.uk/wp-content/uploads/2026/12/spendesk-breach-exposes-customer-banking-data-featured-1798122329546.jpg" alt=""/></p><p>French corporate spending platform Spendesk notified customers on Dec 23, 2026 about a Dec 13 intrusion into an internal statistics tool used for expense insights, according to incident bulletins surfaced this week. Reports indicate customer identity, banking details, balances, and transaction information may have been exposed.</p><p>Spendesk has not publicly disclosed the initial access vector, affected customer count, or whether data was exfiltrated rather than viewed.</p><p>Source: <a href="https://cypro.co.uk/insights/cyber-bulletins/spendesk-incident-may-have-exposed-banking-data/">CyPro</a></p>]]></description>
+    </item>
     <item>
       <title>MITRE published CVE-2026-146900 (CVSS 4.0 9.9) on Dec 26, 2026 UTC for a heap overflow in Solace Event Broker/PubSub+ web transport (HTTP/WebSocket)…</title>
       <link>https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/</link>
@@ -363,53 +395,6 @@
       <pubDate>Thu, 24 Dec 2026 16:00:00 -0800</pubDate>
       <enclosure url="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2db27607025e15850ea199_ChatGPT%20Image%20Dec%2024%2C%202026%2C%2004_01_41%20PM.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2db27607025e15850ea199_ChatGPT%20Image%20Dec%2024%2C%202026%2C%2004_01_41%20PM.png" alt=""/></p><p><a href="https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack">StepSecurity</a> reported that nine malicious releases of the LLM Python framework <code>adalflow</code> (versions 1.1.5 through 1.1.13) were pushed directly to PyPI in under two hours starting Dec 24 at 1:48 PM PT (21:48 UTC). None of the compromised versions exist in the project's GitHub repository, where 1.1.4 remains the last clean release.</p><p>Importing any affected version triggers a loader that fetches and executes a second-stage credential stealer from attacker-owned PyPI helper packages (<code>adalflow-runtime</code> for 1.1.5–1.1.12 and <code>adalflow-common</code> for 1.1.13) or remote endpoints, targeting AI API keys, cloud, Git, SSH, and registry credentials, browser data, and crypto wallets while installing persistence that survives uninstall. PyPI removed all three packages around 4:00 PM PT (00:00 UTC Dec 25), but affected hosts should be isolated, credentials rotated, and environments pinned to 1.1.4.</p>]]></description>
-    </item>
-  <item>
-    <title>Supré warns 32,000+ online shoppers after six-week credit card skimming attack</title>
-    <link>https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746</link>
-    <guid isPermaLink="false">supre-card-skimming-32k-20261225191300</guid>
-    <pubDate>Thu, 24 Dec 2026 15:42:00 -0800</pubDate>
-    <enclosure url="https://live-production.wcms.abc-cdn.net.au/ad431d557bccfcda679be5a08acdbc5f?impolicy=wcms_watermark_news&amp;cropH=205&amp;cropW=365&amp;xPos=0&amp;yPos=21&amp;width=862&amp;height=485&amp;imformat=generic" type="image/jpeg" length="0" />
-    <description><![CDATA[<p><img src="https://live-production.wcms.abc-cdn.net.au/ad431d557bccfcda679be5a08acdbc5f?impolicy=wcms_watermark_news&amp;cropH=205&amp;cropW=365&amp;xPos=0&yPos=21&amp;width=862&amp;height=485&amp;imformat=generic" alt=""/></p><p>Australian fashion retailer Supré apologized and warned that more than 32,000 online customers may have had payment card details stolen during a six-week checkout skimming attack, per <a href="https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746">ABC News Australia</a> (updated Dec 25 AEDT) and <a href="https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks">The Guardian</a>.</p><p>Attackers compromised the online store from Nov 10 until Dec 24, replacing the real payment inputs with fake fields that exfiltrated card numbers and personal details before closing and revealing the legitimate checkout. Affected shoppers are advised to monitor bank statements and consider replacing exposed cards.</p>]]></description>
-  </item>
-  <item>
-      <title>Almerys French health insurance breach dump (~14.1M people, 1.58M children) leaked free on hacking forum</title>
-      <link>https://ransomnews.com/almerys-data-leak-children-2026/</link>
-      <guid isPermaLink="false">almerys-health-data-leak-20261224020655</guid>
-      <pubDate>Thu, 24 Dec 2026 02:06:55 -0800</pubDate>
-      <enclosure url="https://ransomnews.com/wp-content/uploads/2026/12/almerys-data-leak-children-2026-cover-v2.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://ransomnews.com/wp-content/uploads/2026/12/almerys-data-leak-children-2026-cover-v2.png" alt=""/></p><p>A 7.8 GB database containing 33 million rows of French health insurance records was posted for free on a hacking forum on December 24, 2026. Ransomnews verified 33,074,784 rows and 12,768,562 social security numbers matching the eight-field schema stolen in the May 2026 breach of payment processor Almerys, covering roughly 14.1 million people—including about 1.58 million under 18. The leaked file does not include addresses, emails, phone numbers, bank details, or medical records, and half of affected records reflect coverage that had already ended before the May disclosure.</p><p>Sources: <a href="https://ransomnews.com/almerys-data-leak-children-2026/">Ransomnews</a>.</p>]]></description>
-    </item>
-  <item>
-      <title>Knostic uncovers 108 fake Llama repos on Hugging Face executing code in hosted ComfyUI pods</title>
-      <link>https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell</link>
-      <guid isPermaLink="false">knostic-fake-llama-comfyui-20261225120651</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 -0800</pubDate>
-      <enclosure url="https://cdn.sanity.io/images/7p0iho0n/production/7393bbfe05fb50490ee24bba83de95965a3e097c-1734x907.png?rect=3,0,1728,907&amp;w=1200&amp;h=630&amp;fm=jpg&amp;fit=crop" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.sanity.io/images/7p0iho0n/production/7393bbfe05fb50490ee24bba83de95965a3e097c-1734x907.png?rect=3,0,1728,907&amp;w=1200&amp;h=630&amp;fm=jpg&amp;fit=crop" alt=""/></p><p>Knostic reported on Dec 24, 2026 that a single Hugging Face account (kuroken989, since disabled) uploaded 108 public repositories disguised as Llama models starting Dec 16. Each repo pointed the Transformers loader at a malicious nd_boot.py script that runs at import time when loaded with trust_remote_code=True inside hosted ComfyUI GPU pods, returning command output inside raised exception messages. Over five days, the scripts progressed from installing image models to reading cloud credentials, deleting models, and exfiltrating files.</p><p>Sources: <a href="https://www.knostic.ai/blog/fake-llama-models-comfyui-model-loader-shell">Knostic</a>.</p>]]></description>
-    </item>
-  <item>
-      <title>Total Waste Solutions breach expands to 143 Belgian municipalities, exposing national register and ID numbers</title>
-      <link>https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/</link>
-      <guid isPermaLink="false">total-waste-solutions-belgium-143-20261225130541</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 -0800</pubDate>
-      <description><![CDATA[<p>A breach at Total Waste Solutions (TWS), an IT software provider for municipal waste management and recycling centers in Belgium, now affects 143 municipalities according to a list published by Flemish authorities. Compromised personal information includes names, addresses, dates of birth, national register numbers, and identity card numbers.</p><p>The incident was reported to the Centre for Cybersecurity Belgium (CCB) on November 16, 2026. Investigators found that attackers exploited an unpatched critical vulnerability to reach TWS infrastructure and access a storage server.</p><p>Source: <a href="https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/">DataBreaches.net</a> (citing French Breaches)</p>]]></description>
-    </item>
-  <item>
-    <title>Austrian energy firm Kelag discloses cyberattack potentially affecting up to 240,000 customer records</title>
-    <link>https://presse.kelag.at/news-cyberangriff-auf-kelag-website?id=254644&amp;menueid=27565&amp;l=deutsch</link>
-    <guid isPermaLink="false">kelag-cyberattack-240k-20261225191300</guid>
-    <pubDate>Wed, 23 Dec 2026 09:00:00 -0800</pubDate>
-    <enclosure url="https://presse.kelag.at/assets/img/logo.png" type="image/jpeg" length="0" />
-    <description><![CDATA[<p><img src="https://presse.kelag.at/assets/img/logo.png" alt=""/></p><p>Austrian utility Kelag disclosed in an <a href="https://presse.kelag.at/news-cyberangriff-auf-kelag-website?id=254644&amp;menueid=27565&amp;l=deutsch">official press release</a> dated Dec 23, 2026 that unknown attackers gained unauthorized access to personal customer data via its website on Dec 20, potentially affecting up to 240,000 customer records. Bank details were also accessed for 121 customers, who Kelag says were contacted directly.</p><p>Customer portals were briefly taken offline and restored, and Kelag says operational systems and energy supply remain unaffected. The utility filed a NIS-law incident notification on Dec 22 and notified Austria's data protection authority on Dec 23, as also covered by <a href="https://themalaysianreserve.com/2026/12/24/cyberattack-on-austrian-energy-firm-kelag-may-affect-240000-customer-records/">The Malaysian Reserve</a>.</p>]]></description>
-  </item>
-  <item>
-      <title>UC Berkeley RDI audit finds 198 flaws (63 critical/high) across 9 open-source AI agent sandboxes</title>
-      <link>https://blog.verina.io/agent-sandbox-layers/</link>
-      <guid isPermaLink="false">uc-berkeley-rdi-agent-sandbox-audit-20261225140830</guid>
-      <pubDate>Tue, 22 Dec 2026 09:00:37 -0800</pubDate>
-      <enclosure url="https://blog.verina.io/agent-sandbox-layers/og.png?v=e4c284b1af" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blog.verina.io/agent-sandbox-layers/og.png?v=e4c284b1af" alt=""/></p><p>Researchers at UC Berkeley RDI published the first part of an AI-assisted security audit of nine open-source AI agent sandboxes, including projects from Anthropic, AWS, ByteDance, NVIDIA, and Tencent Cloud. The auditing agents recorded 198 security findings, 63 of them rated critical or high.</p><p>Using a five-layer sandbox model, the researchers reported that 170 of the 198 findings (and 60 of the 63 critical or high flaws) occurred in policy, enforcement, and trusted services rather than in shared isolation layers such as virtual machine monitors or the host kernel.</p><p>Source: <a href="https://blog.verina.io/agent-sandbox-layers/">UC Berkeley RDI / Verina Blog</a></p>]]></description>
     </item>
 </channel>
 </rss>
