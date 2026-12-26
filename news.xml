@@ -7,7 +7,17 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 12:12:00 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:07:00 -0800</lastBuildDate>
+    <item>
+      <title>Linux TCP exploit chain (THE-TCP-RCE) achieves pre-auth remote root via two older kernel bugs</title>
+      <link>https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html</link>
+      <guid isPermaLink="false">linux-tcp-rce-chain-the-tcp-rce-20261226100212</guid>
+      <pubDate>Sat, 26 Dec 2026 10:02:12 -0800</pubDate>
+      <enclosure url="https://securityaffairs.com/wp-content/uploads/2026/12/image-51.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://securityaffairs.com/wp-content/uploads/2026/12/image-51.png" alt=""/></p>
+<p>Security researcher Hyunwoo Kim published research and a public proof-of-concept exploit (THE-TCP-RCE) demonstrating unauthenticated remote root command execution against a plain Linux TCP listener with KASLR enabled, reported by <a href="https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html">Security Affairs</a> on December 26, 2026.</p>
+<p>The chain pairs an IPv4 Record Route options race condition in TCP request-socket handling (commit c92e8c02fe66) with a KASLR bypass based on IP-ID leaks (CVE-2019-10639) that requires an attacker-controlled /24 IPv4 range. The PoC was demonstrated against a Debian VM running kernel 4.12.13-1~bpo9+1 with default nginx, rather than modern patched kernels, and no in-the-wild exploitation has been reported.</p>]]></description>
+    </item>
     <item>
       <title>PointClickCare confirms Senior Care EHR outage is a security incident; phased restoration underway</title>
       <link>https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306</link>
@@ -400,14 +410,6 @@
       <pubDate>Thu, 24 Dec 2026 19:08:41 -0800</pubDate>
       <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24134254/library-cambodia-caps-cross-bank-transfers-at-500-after-hackers-.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24134254/library-cambodia-caps-cross-bank-transfers-at-500-after-hackers-.jpg" alt=""/></p><p>The National Bank of Cambodia (NBC) capped cross-bank KHQR digital transfers at 2 million riel (roughly $500) per transaction from Dec 25, 2026 through Jan 8, 2027, <a href="https://cryptobriefing.com/cambodia-caps-bank-transfers-after-hack/">Crypto Briefing reported</a> citing the <a href="https://phnompenhpost.com/business/breaking-national-bank-freezes-all-cross-bank-qr-transfers-over-500-for-christmas/">Phnom Penh Post</a>. On Dec 24, NBC Governor Chea Serey confirmed that hackers breached the IT systems of several banks and used customer accounts to make unauthorized transfers to accomplices.</p><p>Some banks have imposed stricter controls or temporarily suspended KHQR transfers altogether while requiring larger transfers to be completed in person at a branch. Authorities are tracing the stolen funds with the National Police; total losses and the number of affected banks and customers have not been disclosed.</p>]]></description>
-    </item>
-    <item>
-      <title>Portugal's largest bank CGD restores digital banking after weekend cyberattack; CEO says funds and data unaffected</title>
-      <link>https://pt.euronews.com/2026/12/24/cgd-recupera-servicos-em-mes-marcado-por-ciberataques-em-portugal</link>
-      <guid isPermaLink="false">portugal-cgd-cyberattack-restores-services-20261224190841</guid>
-      <pubDate>Thu, 24 Dec 2026 19:08:41 -0800</pubDate>
-      <enclosure url="https://images.euronews.com/articles/stories/10/04/34/48/1200x675_cmsv2_058d0f34-4b55-53b8-8f37-d4f5ee6a1c0f-10043448.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://images.euronews.com/articles/stories/10/04/34/48/1200x675_cmsv2_058d0f34-4b55-53b8-8f37-d4f5ee6a1c0f-10043448.jpg" alt=""/></p><p>Portugal’s largest bank, state-owned Caixa Geral de Depósitos (CGD), announced on Dec 24 that its mobile app and Caixadireta homebanking channels are available again after being preventively taken offline following a weekend cyberattack, <a href="https://pt.euronews.com/2026/12/24/cgd-recupera-servicos-em-mes-marcado-por-ciberataques-em-portugal">Euronews reported</a>. Customers were instructed to install the latest app version for security reasons, with some still seeing intermittent errors and MB WAY card re-registration prompts.</p><p>In his first public reaction on Dec 24, CEO Paulo Macedo told <a href="https://eco.sapo.pt/2026/12/24/ceo-da-caixa-admite-situacao-exigente-apos-ciberataque-mas-diz-que-o-banco-nao-parou/">ECO</a> that there was no impact on client or bank assets and no evidence of compromised customer data, noting that cards and ATMs operated continuously and over 6.5 million transactions were processed across the past three days.</p>]]></description>
     </item>
 </channel>
 </rss>
