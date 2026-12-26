@@ -7,7 +7,28 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 17:13:00 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:16:00 -0800</lastBuildDate>
+  <item>
+    <title>PointClickCare takes Senior Care EHR offline on Christmas Day after detecting suspicious activity</title>
+    <link>https://status.io/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157</link>
+    <guid isPermaLink="false">pointclickcare-suspicious-activity-20261225181600</guid>
+    <pubDate>Fri, 25 Dec 2026 11:04:57 -0800</pubDate>
+    <description><![CDATA[<p>PointClickCare escalated its Christmas Day outage to a confirmed security-driven shutdown at 11:00 AM PT (2:00 PM EST, updated 11:04 AM PT) on Dec 25, 2026, stating on its <a href="https://status.io/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157">service disruption notice</a> and <a href="https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306">SNF ADT status alert</a> that it detected suspicious activity related to its Senior Care EHR platform and proactively took the system offline out of an abundance of caution.</p><p>The full service disruption began around 2:00 AM PT (5:00 AM EST) and affects Senior Care EHR, QuickMAR/QuickMAR RX, Billing Advisor, Single Sign-On, Secure File Exchange, Secure FTP, Care Insights, and US/Canada environments. PointClickCare urged long-term care facilities to activate downtime procedures and plan for an extended interruption until further notice. See earlier outage coverage from <a href="https://www.ibtimes.com.au/pointclickcare-outage-nursing-home-software-1881843">IBTimes Australia</a>.</p>]]></description>
+  </item>
+  <item>
+    <title>NEC UNIVERGE SV9100 UC Suite patches critical unauthenticated RCE (CVE-2026-113346, CVSS 4.0 9.3)</title>
+    <link>https://jpn.nec.com/security-info/secinfo/nv26-007_en.html</link>
+    <guid isPermaLink="false">nec-univerge-cve-2026-113346-20261225181600</guid>
+    <pubDate>Thu, 24 Dec 2026 21:29:37 -0800</pubDate>
+    <description><![CDATA[<p>NEC disclosed <a href="https://jpn.nec.com/security-info/secinfo/nv26-007_en.html">NV26-007</a> alongside <a href="https://www.cve.org/CVERecord?id=CVE-2026-113346">CVE-2026-113346</a> (published Dec 24, 2026 at 9:29 PM PT; CVSS 4.0 9.3 Critical), affecting NEC Platforms UNIVERGE SV9100 UC Suite Contact Center and InControl installed with UC Services v7.7.3 or earlier.</p><p>A missing critical step in authentication allows an unauthenticated remote attacker to access server information and execute arbitrary programs. NEC advises updating to UC Services v7.7.4; no active exploitation has been reported.</p>]]></description>
+  </item>
+  <item>
+    <title>Vestel Smart Life cloud API fixes critical smart-home takeover flaw (CVE-2026-143802, CVSS 4.0 9.3)</title>
+    <link>https://tajapps.com/advisories/TAJ-2026-005/</link>
+    <guid isPermaLink="false">vestel-smart-life-cve-2026-143802-20261225181600</guid>
+    <pubDate>Thu, 24 Dec 2026 22:59:35 -0800</pubDate>
+    <description><![CDATA[<p>Vestel and researcher advisory <a href="https://tajapps.com/advisories/TAJ-2026-005/">TAJ-2026-005</a> disclosed <a href="https://www.cve.org/CVERecord?id=CVE-2026-143802">CVE-2026-143802</a> (published Dec 24, 2026 at 10:59 PM PT; CVSS 4.0 9.3 Critical), an authorization bypass in the vendor-hosted Vestel Smart Life API (versions 0.3.19.0 through 0.3.49.0).</p><p>Any authenticated user could modify the client-writable AWS Cognito attribute <code>custom:record_id</code> to impersonate affected Turkish Smart Life accounts created before April 15, 2024 (UTC), viewing rooms/devices, controlling appliances, creating home invitations, and obtaining third-party integration authorization codes. Vestel fixed the flaw server-side with no user action required and reported no evidence of exploitation.</p>]]></description>
+  </item>
   <item>
     <title>RSA Authentication Manager discloses critical unauthenticated RCE in CT-KIP service (CVE-2026-103052, CVSS 9.8)</title>
     <link>https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager</link>
@@ -373,29 +394,5 @@
       <enclosure url="https://www.csoonline.com/wp-content/uploads/2026/04/4155680-0-59164700-1775651083-shutterstock_2270845563.jpg?quality=50&amp;strip=all&amp;w=1024" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.csoonline.com/wp-content/uploads/2026/04/4155680-0-59164700-1775651083-shutterstock_2270845563.jpg?quality=50&strip=all&w=1024" alt=""/></p><p><a href="https://www.csoonline.com/article/4265188/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves.html">CSO Online</a> highlighted a second critical MongoDB Ops Manager vulnerability disclosed this week, CVE-2026-159120 (CVSS 3.1 9.4 / CVSS 4.0 9.2), alongside previously reported CVE-2026-155101 and CVE-2026-159612. A flaw in password reset handling in the login service can expose a valid password reset credential.</p><p>The bug impacts user accounts that lack a stored local password—for example, after an instance migrates from LDAP or SAML external authentication to local authentication—letting attackers set a password and take over the account with all of its privileges. It affects Ops Manager 7.0.0 before 7.0.23 and 8.0.0 before 8.0.25.</p>]]></description>
     </item>
-  <item>
-      <title>IKEA confirms customer data exposed in Yotpo third-party review breach</title>
-      <link>https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider</link>
-      <guid isPermaLink="false">ikea-yotpo-data-breach-20261224171313</guid>
-      <pubDate>Thu, 24 Dec 2026 12:00:00 -0800</pubDate>
-      <enclosure url="https://cdn.mos.cms.futurecdn.net/RZtjA4ag2J2gw9vmJkREiK-1600-80.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cdn.mos.cms.futurecdn.net/RZtjA4ag2J2gw9vmJkREiK-1600-80.jpg" alt=""/></p><p>IKEA franchisee Ingka Group confirmed on Dec 24 that customer information was exposed through a third-party breach at customer review platform Yotpo, <a href="https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider">TechRadar</a> reported, with separate regional disclosures covering markets including <a href="https://torontosun.com/news/canada/ikea-canada-hacked-shoppers-info/">Canada</a> and <a href="https://www.bangkokpost.com/business/general/3378258/ikea-thailand-customers-affected-by-yotpo-data-breach">Thailand</a>. Exposed details include names, nicknames, and email addresses from online product reviews, with some regional notices also citing order numbers and reviews.</p><p>IKEA said police were notified after the stolen data appeared on the dark web, though the total number of affected customers has not been disclosed. The incident adds IKEA to the growing roster of Yotpo breach victims alongside Casio/G-SHOCK (1.35 million records), Barnes &amp; Noble, Patagonia, Speedo, and OtterBox.</p>]]></description>
-    </item>
-  <item>
-    <title>WalletConnect confirms internal breach exposing user and partner contact details</title>
-    <link>https://cryptobriefing.com/walletconnect-confirms-data-breach-user-details/</link>
-    <guid isPermaLink="false">walletconnect-data-breach-20261224131032</guid>
-    <pubDate>Thu, 24 Dec 2026 11:43:00 -0800</pubDate>
-    <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24151243/1_fgRGbOjhoJMHqh9czHETZQ.jpg" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/24151243/1_fgRGbOjhoJMHqh9czHETZQ.jpg" alt=""/></p><p>WalletConnect disclosed on Dec 24, 2026 that an unauthorized party accessed certain internal systems on Dec 21–22, exposing personal and contact information for some users, customers, partners, and developers—including WalletConnect Pay users. The company said it shut down the unauthorized access and is contacting affected parties directly.</p><p>WalletConnect reported no evidence that wallet connections, transactions, private keys, or recovery phrases were compromised, and the WalletConnect Network remained operational. Because leaked contact details heighten targeted phishing risk, users should watch for spoofed breach notifications. Sources: <a href="https://cryptobriefing.com/walletconnect-confirms-data-breach-user-details/">Crypto Briefing</a> and <a href="https://x.com/i/status/2136175101548884334">WalletConnect on X</a>.</p>]]></description>
-  </item>
-  <item>
-    <title>SOCRadar details five ARTEX AI agent campaigns targeting 51 U.S. government orgs and DoD platform</title>
-    <link>https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429</link>
-    <guid isPermaLink="false">socradar-artex-us-govt-dod-20261224120632</guid>
-    <pubDate>Thu, 24 Dec 2026 11:24:22 -0800</pubDate>
-    <enclosure url="https://image.theregister.com/254465.jpg?imageId=254465&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p><img src="https://image.theregister.com/254465.jpg?imageId=254465&amp;x=0&amp;y=0&amp;cropw=100&amp;croph=100&amp;panox=0&amp;panoy=0&amp;panow=100&amp;panoh=100&amp;width=1200&amp;height=683" alt=""/></p><p>SOCRadar analyzed five exposed attacker servers running the open-source ARTEX agentic penetration-testing framework, uncovering campaigns that probed or attacked 51 U.S. government organizations and breached defense suppliers. Agents posed as an Air Force colonel to self-register, enroll in MFA, and obtain low-privileged tokens on a DoD DevSecOps platform, created a rogue admin account and extracted 14 password hashes at a federal health department, and stole 12 GB of backups and uploads from a U.S. firearms manufacturer.</p><p>In one campaign tied to NemesIIS exploitation, agents deployed web shells at a federal foreign-affairs department and exfiltrated 1,221 files (120 marked Sensitive But Unclassified). SOCRadar said it found no evidence of state direction and tracked 23,755 exposed hosts running ARTEX and two similar frameworks across 103 countries as of Dec 21, 2026, including 5,840 in the U.S.</p><p>Sources: <a href="https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429">The Register</a>, <a href="https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/">CyberScoop</a>, <a href="https://socradar.io/research/artex-agents-us-government-networks/">SOCRadar</a></p>]]></description>
-  </item>
-</channel>
+  </channel>
 </rss>
