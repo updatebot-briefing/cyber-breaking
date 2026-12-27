@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 09:15:20 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:15:58 -0800</lastBuildDate>
     <item>
       <title>ZeroTier said in a Dec 26, 2026 7:00 PM PT (Dec 27 03:00 UTC) status update that initial root-cause analysis points to a previously unknown zero-day…</title>
       <link>https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach</link>
@@ -15,6 +15,14 @@
       <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach/opengraph-image?v=revb-2026-12-27" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach/opengraph-image?v=revb-2026-12-27" alt=""/></p><p>ZeroTier said in a Dec 26, 2026 7:00 PM PT (Dec 27 03:00 UTC) status update that initial root-cause analysis points to a previously unknown zero-day in its Legacy Central codebase, now patched, as the entry for the Dec 18-22, 2026 intrusion. It found no evidence of impact beyond its Dec 25 disclosure and said root servers, self-hosted controllers, ZeroTier One source/binaries, encrypted traffic and ZeroTier Quantum were unaffected, and it was not a supply-chain attack. Hosted-network users should still recreate networks and reset MFA because hosted controller keys may have been accessed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material root-cause/patch and scope-clarification update to Dec 25 ZeroTier breach; below breaking bar.</p><p><b>Affected:</b> ZeroTier Central hosted networks; self-hosted controllers unaffected.</p><p><b>Exploitation evidence:</b> Vendor status update Dec 27 03:00 UTC citing Legacy Central zero-day, now patched; no evidence keys were used.</p><p><b>Patch remediation:</b> Recreate hosted networks, move devices, reset MFA; network limits raised for side-by-side migration.</p><p><b>Primary source:</b> https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach</p><p><b>Dedup subject key:</b> zerotier-legacy-central-zero-day-patched-20261227</p><p>Source: <a href="https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach">breachidents.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>South Korean fintech Toss disclosed Dec 27, 2026 that a breach at U.S</title>
+      <link>https://breachhistory.com/blog/toss-nightfall-data-breach-december-2026</link>
+      <guid isPermaLink="false">toss-nightfall-vendor-breach-4507-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://breachhistory.com/og/blog/toss-nightfall-data-breach-december-2026.png?v=ef671f69010e" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://breachhistory.com/og/blog/toss-nightfall-data-breach-december-2026.png?v=ef671f69010e" alt=""/></p><p>South Korean fintech Toss disclosed Dec 27, 2026 that a breach at U.S. DLP vendor Nightfall exposed personal data of 4,507 affiliate and partner employees. Attackers used a Toss access key stolen from Nightfall on Dec 24, 2026, 04:47-09:30 KST to access internal work tools; exposed fields vary and include names, emails, phone numbers, profile photos and internal/account IDs. Toss said it found no sign its app or financial services were breached, disconnected Nightfall and revoked the key after learning of it Dec 24, 2026 at 17:02 KST.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant vendor/supply-chain breach via security provider; customer app/funds not reported affected, below breaking bar.</p><p><b>Affected:</b> 4,507 Toss affiliate and partner employees.</p><p><b>Exploitation evidence:</b> Toss Dec 27, 2026 notice; stolen vendor-held access key used Dec 24 KST.</p><p><b>Patch remediation:</b> Disconnected vendor, revoked key, blocked suspected IP, reported to PIPC/KISA; investigation ongoing.</p><p><b>Primary source:</b> https://breachhistory.com/blog/toss-nightfall-data-breach-december-2026</p><p><b>Dedup subject key:</b> toss-nightfall-vendor-breach-20261227</p><p>Source: <a href="https://breachhistory.com/blog/toss-nightfall-data-breach-december-2026">breachhistory.com</a>.</p>]]></description>
     </item>
     <item>
 <title>Vodafone data breach exposes banking details of some UK customers</title>
