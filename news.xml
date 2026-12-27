@@ -7,8 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 09:17:13 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:15:00 -0800</lastBuildDate>
     <item>
+<title>Bank of Cyprus suspends web banking and Joey app after suspected cyberattack</title>
+<link>https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack</link>
+<guid isPermaLink="false">bank-of-cyprus-suspected-cyberattack-20261227011800</guid>
+<pubDate>Sun, 27 Dec 2026 01:18:00 -0800</pubDate>
+<enclosure url="https://cyprus-mail.com/wp-content/uploads/2025/09/the-bank-of-cyprus-BoC-image-credit-Kyriacos-Nicolaou-1.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://cyprus-mail.com/wp-content/uploads/2025/09/the-bank-of-cyprus-BoC-image-credit-Kyriacos-Nicolaou-1.jpg" alt=""/></p><p>Bank of Cyprus, the island's largest lender (about €30 billion in assets), temporarily suspended Web Banking, the Joey app and several insurance portals (myGenikes, myEurolife) on Dec 27 after detecting suspicious activity possibly tied to a cyberattack. The bank says the incident was contained, with no indication so far of personal-data leakage or unauthorized transactions. The mobile banking app and cards keep working, and restoration awaits security checks.</p><p>Source: <a href="https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack">Cyprus Mail</a></p>]]></description>
+</item>
+<item>
       <title>ZeroTier said in a Dec 26, 2026 7:00 PM PT (Dec 27 03:00 UTC) status update that initial root-cause analysis points to a previously unknown zero-day…</title>
       <link>https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach</link>
       <guid isPermaLink="false">zerotier-legacy-central-zero-day-patched-20261227</guid>
@@ -418,43 +426,6 @@
       <enclosure url="https://images.euronews.com/articles/stories/10/04/84/62/1200x675_cmsv2_c994defc-a858-59b5-9920-0aa20d20c4b5-10048462.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://images.euronews.com/articles/stories/10/04/84/62/1200x675_cmsv2_c994defc-a858-59b5-9920-0aa20d20c4b5-10048462.jpg" alt=""/></p><p>Spanish airline Iberia notified affected travelers starting Christmas Eve that attackers gained unauthorized access to its lost-luggage management system, exposing names, email addresses, phone numbers, passenger IDs, ticket numbers, flight routes, baggage tags, and delivery addresses. Iberia says passwords and payment card details were not compromised and characterizes the incident as small-scale without disclosing a victim count.</p><p>The airline warns affected passengers to watch for targeted phishing using stolen ticket and route details and says it has reported the breach to data protection authorities. Iberia previously disclosed a November 2025 supplier breach and received a 650,000 euro penalty in March 2026 over earlier security shortcomings.</p><p>Source: <a href="https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach">Euronews</a></p>]]></description>
     </item>
-    <item>
-      <title>Adminer patches critical pre-auth RCE (GHSA-ppcf-545x-q33p, CVSS 9.8); official Docker image still ships vulnerable 6.3.2</title>
-      <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
-      <guid isPermaLink="false">adminer-ghsa-ppcf-545x-q33p-20261225075347</guid>
-      <pubDate>Fri, 25 Dec 2026 07:53:47 -0800</pubDate>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg" alt=""/></p><p><a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html">The Hacker News reported</a> that Adminer released version 6.3.4 on Dec 25 to fix <a href="https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p">GHSA-ppcf-545x-q33p</a> (CVSS 9.8, no CVE yet), a pre-authentication RCE in its PDO PostgreSQL connection handling affecting all releases through 6.3.3. Because Adminer connects before checking credentials, a NUL byte in the <code>?db=</code> parameter lets an attacker inject connection options that force OpenSSL 3.x to load an uploaded file as a library.</p><p>No in-the-wild exploitation had been reported at publication time, though the advisory includes a working PoC and requires four conditions: <code>pdo_pgsql</code> present, outbound network access, an executable temp directory, and OpenSSL 3.x engine support. Notably, the <a href="https://hub.docker.com/_/adminer/tags">official Docker image</a> (100M+ pulls) still mapped <code>latest</code> to vulnerable 6.3.2 on Dec 25, so teams are advised to restrict login-page access and verify the Adminer version inside running containers rather than only pulling.</p>]]></description>
-    </item>
-    <item>
-    <title>Seoul National University Hospital discloses patient-number and masked card leak via payment contractor breach</title>
-    <link>https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/</link>
-    <guid isPermaLink="false">snuh-korea-payment-network-breach-20261225161111</guid>
-    <pubDate>Fri, 25 Dec 2026 07:39:06 -0800</pubDate>
-    <description><![CDATA[<p>Seoul National University Hospital posted a notice on Dec 24, 2026—reported by <a href="https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/">DataBreaches.net</a> on Dec 25—disclosing that an unauthorized outsider breached the merchant system of its card payment processor, Korea Payment Network, on Dec 12.</p><p>The contractor notified the hospital on Dec 23. Exposed records include patient numbers along with masked and encrypted card numbers for some patients who made payments between January and March 2026 and in August 2026.</p>]]></description>
-  </item>
-    <item>
-      <title>Coinbase confirms Christmas Day deposit-processing bug exploit; analysts flag ~$80M withdrawn</title>
-      <link>https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe</link>
-      <guid isPermaLink="false">coinbase-christmas-deposit-bug-exploit-20261225071500</guid>
-      <pubDate>Fri, 25 Dec 2026 07:15:00 -0800</pubDate>
-      <enclosure url="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png" alt=""/></p><p><a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe">Cointelegraph reported</a> that Coinbase confirmed attackers exploited a deposit-processing bug on Dec 25 to steal what it described as a &ldquo;small amount&rdquo; of corporate cash. In public replies on X, <a href="https://x.com/CoinbaseSupport/status/2136476158396862818">Coinbase Support said</a> there was no access to Coinbase systems or customer accounts, the bug has been patched, and the company is pursuing the individuals responsible and working to recover funds.</p><p>Blockchain security firm <a href="https://x.com/PeckShieldAlert/status/2136455952996143234">PeckShieldAlert</a> and on-chain analysts flagged roughly $80 million in withdrawals—mostly USDC with some cbBTC—subsequently swapped into ETH and DAI. Coinbase has not confirmed whether those withdrawals are tied to the exploit or disclosed an exact loss figure.</p>]]></description>
-    </item>
-    <item>
-      <title>CleverReach discloses Dec 22 breach via zero-day; DKIM keys, OAuth tokens, and bcrypt hashes exposed</title>
-      <link>https://support.cleverreach.com/hc/en-us/articles/42002378710930-Important-Information-About-a-Security-Incident</link>
-      <guid isPermaLink="false">cleverreach-breach-dec22-20261225130541</guid>
-      <pubDate>Fri, 25 Dec 2026 01:45:00 -0800</pubDate>
-      <description><![CDATA[<p>German email-marketing and newsletter provider CleverReach disclosed that attackers exploited a previously unknown vulnerability during the night leading into Tuesday, December 22, 2026, gaining temporary access to part of its systems. Depending on the account, exposed data includes usernames, email addresses, mailing addresses, phone numbers, bcrypt password hashes, DKIM keys, REST API OAuth tokens, and in some cases recipient email lists; payment data, PayPal data, and SEPA mandates were unaffected.</p><p>CleverReach says it deleted all OAuth tokens as a precaution, temporarily suspended and later restored email sending for some accounts, and reported the intrusion to data protection regulators and the Cybercrime Division of the Lower Saxony State Criminal Police Office. Customers are urged to change passwords, enable two-factor authentication, regenerate DKIM keys and DNS records, and reconnect REST API integrations.</p><p>Source: <a href="https://support.cleverreach.com/hc/en-us/articles/42002378710930-Important-Information-About-a-Security-Incident">CleverReach Security Incident Notice</a> (updated Dec 25, 2026, 10:45 a.m. local time)</p>]]></description>
-    </item>
-    <item>
-      <title>Researcher discloses three CVE-less wolfSSL mTLS client-certificate bypasses fixed in 5.9.4 and 5.9.6</title>
-      <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
-      <guid isPermaLink="false">wolfssl-three-mtls-bypasses-no-cve-20261225011538</guid>
-      <pubDate>Fri, 25 Dec 2026 01:15:38 -0800</pubDate>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg" alt=""/></p><p><a href="https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html">The Hacker News reported</a> that researcher Abhinav Agarwal disclosed three mutual TLS (mTLS) client-certificate authentication bypasses in wolfSSL tested against nginx 1.28.1 with <code>ssl_verify_client on</code> (off by default). The bugs allowed a rejected client CA to remain trusted on subsequent connections in the same worker, trusted certificates from the server&rsquo;s own chain as client issuers, and let resumed TLS 1.3 sessions bypass proof of key possession.</p><p>Two flaws were patched in <a href="https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.4-stable">wolfSSL 5.9.4</a> and the third in <a href="https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.6-stable">5.9.6</a>, with no dedicated CVE identifiers assigned, meaning CVE-only patch tracking would miss them. No in-the-wild exploitation has been reported.</p>]]></description>
-    </item>
-    </channel>
+    
+</channel>
 </rss>
