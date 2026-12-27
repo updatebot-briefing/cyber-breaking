@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 09:16:35 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:17:13 -0800</lastBuildDate>
     <item>
       <title>ZeroTier said in a Dec 26, 2026 7:00 PM PT (Dec 27 03:00 UTC) status update that initial root-cause analysis points to a previously unknown zero-day…</title>
       <link>https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach</link>
@@ -30,6 +30,14 @@
       <guid isPermaLink="false">bunnings-breach-all-online-customers-warned-20261227</guid>
       <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>Bunnings emailed all online customers on Dec 26-27, 2026 warning their personal information may have been illegally accessed, expanding beyond the roughly 70,000 Australian/New Zealand customer and supplier records first disclosed after discovery on Dec 9, 2026. The warning covers possible names, emails, phone and billing/delivery addresses, online order details and Flybuys numbers, including some customers earlier told they were unaffected; Bunnings says no evidence passwords, dates of birth or card details were accessed. Two linked incidents in different systems shared a root-cause vulnerability Bunnings says is remediated, and total affected remains unknown.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material scope expansion of significant retail breach to all online customers; below breaking bar.</p><p><b>Affected:</b> Bunnings AU/NZ online customers (total unknown) plus ~70,000 initially identified customer/supplier records.</p><p><b>Exploitation evidence:</b> Bunnings incident page (updated Dec 18, 2026) and Dec 26-27 customer emails reported Dec 27, 2026.</p><p><b>Patch remediation:</b> Root cause remediated per Bunnings; customers warned about phishing, verify sender domain.</p><p><b>Primary source:</b> https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident</p><p><b>Dedup subject key:</b> bunnings-breach-scope-expansion-20261227</p><p>Source: <a href="https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident">bunnings.com.au</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>South Korean food company Orion disclosed Dec 27, 2026 that attackers intruded into its supplier cooperation portal and some internal systems on Dec…</title>
+      <link>https://en.sedaily.com/business/2026/12/27/orion-partner-portal-hacked-leaking-2440-pieces-of-personal</link>
+      <guid isPermaLink="false">orion-supplier-portal-breach-2440-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://wimg.sedaily.com/news/cms/2026/12/27/news-p.v1.20261227.55242a03282a4c689343ddc32685603f_P1.jpeg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://wimg.sedaily.com/news/cms/2026/12/27/news-p.v1.20261227.55242a03282a4c689343ddc32685603f_P1.jpeg" alt=""/></p><p>South Korean food company Orion disclosed Dec 27, 2026 that attackers intruded into its supplier cooperation portal and some internal systems on Dec 23-24, 2026, exposing 2,440 personal records including 65 employee contacts. Exposed supplier data includes names, dates of birth, mobile numbers, emails, home addresses and resident registration numbers, with some documents also containing bank, passport or licence details. Orion said it isolated servers, revoked stolen cloud access, reported the breach to authorities on Dec 24, 2026 and is still investigating the entry route and full scope.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant supplier-portal breach with national ID numbers; below breaking bar.</p><p><b>Affected:</b> 2,440 records, supplier representatives and 65 Orion employees.</p><p><b>Exploitation evidence:</b> Orion Dec 27, 2026 disclosure via Korean reporting; attachments/posts accessed Dec 23-24, 2026.</p><p><b>Patch remediation:</b> Servers isolated, stolen cloud access revoked, authorities notified, notifications underway.</p><p><b>Primary source:</b> https://en.sedaily.com/business/2026/12/27/orion-partner-portal-hacked-leaking-2440-pieces-of-personal</p><p><b>Dedup subject key:</b> orion-supplier-portal-breach-20261227</p><p>Source: <a href="https://en.sedaily.com/business/2026/12/27/orion-partner-portal-hacked-leaking-2440-pieces-of-personal">en.sedaily.com</a>.</p>]]></description>
     </item>
     <item>
 <title>Vodafone data breach exposes banking details of some UK customers</title>
