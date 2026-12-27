@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 09:15:58 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:16:35 -0800</lastBuildDate>
     <item>
       <title>ZeroTier said in a Dec 26, 2026 7:00 PM PT (Dec 27 03:00 UTC) status update that initial root-cause analysis points to a previously unknown zero-day…</title>
       <link>https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach</link>
@@ -23,6 +23,13 @@
       <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://breachhistory.com/og/blog/toss-nightfall-data-breach-december-2026.png?v=ef671f69010e" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://breachhistory.com/og/blog/toss-nightfall-data-breach-december-2026.png?v=ef671f69010e" alt=""/></p><p>South Korean fintech Toss disclosed Dec 27, 2026 that a breach at U.S. DLP vendor Nightfall exposed personal data of 4,507 affiliate and partner employees. Attackers used a Toss access key stolen from Nightfall on Dec 24, 2026, 04:47-09:30 KST to access internal work tools; exposed fields vary and include names, emails, phone numbers, profile photos and internal/account IDs. Toss said it found no sign its app or financial services were breached, disconnected Nightfall and revoked the key after learning of it Dec 24, 2026 at 17:02 KST.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant vendor/supply-chain breach via security provider; customer app/funds not reported affected, below breaking bar.</p><p><b>Affected:</b> 4,507 Toss affiliate and partner employees.</p><p><b>Exploitation evidence:</b> Toss Dec 27, 2026 notice; stolen vendor-held access key used Dec 24 KST.</p><p><b>Patch remediation:</b> Disconnected vendor, revoked key, blocked suspected IP, reported to PIPC/KISA; investigation ongoing.</p><p><b>Primary source:</b> https://breachhistory.com/blog/toss-nightfall-data-breach-december-2026</p><p><b>Dedup subject key:</b> toss-nightfall-vendor-breach-20261227</p><p>Source: <a href="https://breachhistory.com/blog/toss-nightfall-data-breach-december-2026">breachhistory.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Bunnings emailed all online customers on Dec 26-27, 2026 warning their personal information may have been illegally accessed, expanding beyond the…</title>
+      <link>https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident</link>
+      <guid isPermaLink="false">bunnings-breach-all-online-customers-warned-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Bunnings emailed all online customers on Dec 26-27, 2026 warning their personal information may have been illegally accessed, expanding beyond the roughly 70,000 Australian/New Zealand customer and supplier records first disclosed after discovery on Dec 9, 2026. The warning covers possible names, emails, phone and billing/delivery addresses, online order details and Flybuys numbers, including some customers earlier told they were unaffected; Bunnings says no evidence passwords, dates of birth or card details were accessed. Two linked incidents in different systems shared a root-cause vulnerability Bunnings says is remediated, and total affected remains unknown.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material scope expansion of significant retail breach to all online customers; below breaking bar.</p><p><b>Affected:</b> Bunnings AU/NZ online customers (total unknown) plus ~70,000 initially identified customer/supplier records.</p><p><b>Exploitation evidence:</b> Bunnings incident page (updated Dec 18, 2026) and Dec 26-27 customer emails reported Dec 27, 2026.</p><p><b>Patch remediation:</b> Root cause remediated per Bunnings; customers warned about phishing, verify sender domain.</p><p><b>Primary source:</b> https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident</p><p><b>Dedup subject key:</b> bunnings-breach-scope-expansion-20261227</p><p>Source: <a href="https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident">bunnings.com.au</a>.</p>]]></description>
     </item>
     <item>
 <title>Vodafone data breach exposes banking details of some UK customers</title>
