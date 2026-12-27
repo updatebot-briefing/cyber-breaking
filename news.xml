@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 09:10:04 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:15:20 -0800</lastBuildDate>
+    <item>
+      <title>ZeroTier said in a Dec 26, 2026 7:00 PM PT (Dec 27 03:00 UTC) status update that initial root-cause analysis points to a previously unknown zero-day…</title>
+      <link>https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach</link>
+      <guid isPermaLink="false">zerotier-legacy-central-zero-day-patched-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach/opengraph-image?v=revb-2026-12-27" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach/opengraph-image?v=revb-2026-12-27" alt=""/></p><p>ZeroTier said in a Dec 26, 2026 7:00 PM PT (Dec 27 03:00 UTC) status update that initial root-cause analysis points to a previously unknown zero-day in its Legacy Central codebase, now patched, as the entry for the Dec 18-22, 2026 intrusion. It found no evidence of impact beyond its Dec 25 disclosure and said root servers, self-hosted controllers, ZeroTier One source/binaries, encrypted traffic and ZeroTier Quantum were unaffected, and it was not a supply-chain attack. Hosted-network users should still recreate networks and reset MFA because hosted controller keys may have been accessed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material root-cause/patch and scope-clarification update to Dec 25 ZeroTier breach; below breaking bar.</p><p><b>Affected:</b> ZeroTier Central hosted networks; self-hosted controllers unaffected.</p><p><b>Exploitation evidence:</b> Vendor status update Dec 27 03:00 UTC citing Legacy Central zero-day, now patched; no evidence keys were used.</p><p><b>Patch remediation:</b> Recreate hosted networks, move devices, reset MFA; network limits raised for side-by-side migration.</p><p><b>Primary source:</b> https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach</p><p><b>Dedup subject key:</b> zerotier-legacy-central-zero-day-patched-20261227</p><p>Source: <a href="https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach">breachidents.com</a>.</p>]]></description>
+    </item>
     <item>
 <title>Vodafone data breach exposes banking details of some UK customers</title>
 <link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
@@ -16,6 +24,85 @@
 <enclosure url="https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg" alt=""/></p><p>Vodafone confirmed that an unauthorized third party accessed its systems, exposing personal information, bank account details, and partial payment card data for fewer than 25,000 UK customers. The company says it discovered the access on December 22, 2026, took the affected systems offline right away, and has notified affected customers directly.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">BleepingComputer</a></p>]]></description>
 </item>
+    <item>
+      <title>OpenSign CVE-2026-160414 (CVSS 4.0 9.3): unauthenticated contact account takeover via default email password</title>
+      <link>https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password</link>
+      <guid isPermaLink="false">opensign-cve-2026-160414-20261226150838</guid>
+      <pubDate>Sat, 26 Dec 2026 13:34:35 -0800</pubDate>
+      <enclosure url="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_OpenSign+through+3.3.3+Account+Takeover+via+Email+Address+Default+Password,date_2026-12-26,headline_Advisories,cves_CVE-2026-160414,props_eyJhZmZlY3RpbmciOlsiT3BlblNpZ24gPD0gMy4zLjMiXX0,severity_CRITICAL,cvss_9.3,p_Ii9hZHZpc29yaWVzL29wZW5zaWduLXRocm91Z2gtMy4zLjMtYWNjb3VudC10YWtlb3Zlci12aWEtZW1haWwtYWRkcmVzcy1kZWZhdWx0LXBhc3N3b3JkIg,s_Jrr4BrTIpUTMNBof.png" type="image/jpeg" length="0" />
+      <description><![CDATA[<p><img src="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_OpenSign+through+3.3.3+Account+Takeover+via+Email+Address+Default+Password,date_2026-12-26,headline_Advisories,cves_CVE-2026-160414,props_eyJhZmZlY3RpbmciOlsiT3BlblNpZ24gPD0gMy4zLjMiXX0,severity_CRITICAL,cvss_9.3,p_Ii9hZHZpc29yaWVzL29wZW5zaWduLXRocm91Z2gtMy4zLjMtYWNjb3VudC10YWtlb3Zlci12aWEtZW1haWwtYWRkcmVzcy1kZWZhdWx0LXBhc3N3b3JkIg,s_Jrr4BrTIpUTMNBof.png" alt=""/></p>
+<p>VulnCheck published CVE-2026-160414 (CVSS 4.0 9.3, CVSS 3.1 9.1, CWE-1393) on December 26, 2026 at 1:34 PM PT for an authentication bypass affecting OpenSignLabs OpenSign through version 3.3.3. Unauthenticated attackers can log in as contacts via /app/login or the loginuser function by using the target contact&#x27;s email address as both the username and password.</p>
+<p>Once authenticated, an attacker can read, download, and modify signer documents and change the password to take over the account. No active exploitation in the wild has been reported, and v3.3.3 remains the latest published release tag on GitHub as of disclosure.</p>
+<p>Sources: <a href="https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password">VulnCheck advisory</a>, <a href="https://cveawg.mitre.org/api/cve/CVE-2026-160414">CVE-2026-160414 record</a>, <a href="https://github.com/OpenSignLabs/OpenSign/pull/2375#discussion_r4997855803">OpenSign PR #2375</a>, <a href="https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.3">OpenSign v3.3.3 release</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>xmlseclibs CVE-2026-160417 (CVSS 4.0 9.1): XML signature forgery via empty HMAC-SHA1 key</title>
+      <link>https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq</link>
+      <guid isPermaLink="false">xmlseclibs-cve-2026-160417-20261226160900</guid>
+      <pubDate>Sat, 26 Dec 2026 13:34:32 -0800</pubDate>
+      <enclosure url="https://opengraph.githubassets.com/8621645687d2c52bb0b8b1d91a2c604e94ad645bce96c8085b3cbfe5055ec49b/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq" type="image/jpeg" length="0" />
+      <description><![CDATA[<p><img src="https://opengraph.githubassets.com/8621645687d2c52bb0b8b1d91a2c604e94ad645bce96c8085b3cbfe5055ec49b/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq" alt=""/></p>
+<p>VulnCheck published CVE-2026-160417 (CVSS 4.0 9.1, CVSS 3.1 7.4, CWE-347) on December 26, 2026 at 1:34 PM PT alongside maintainer advisory GHSA-mwcm-wf7h-hmgq (7:48 AM PT) for robrichards/xmlseclibs, a widely used PHP XML security library. In versions before 3.2.1 and 4.0.0 before 5.0.3, XMLSecurityKey::verifySignature() accepts empty or unset HMAC-SHA1 keys (5.0.0–5.0.2 only when legacy mode, allowedSignatureAlgorithms, or direct verifySignature() calls are used).</p>
+<p>Where an application's HMAC key is empty or unset, unauthenticated attackers can compute a valid HMAC using the publicly known empty key to forge signed XML such as authentication assertions. Maintainers fixed the issue in xmlseclibs 3.2.1 and 5.0.3, and no active exploitation in the wild has been reported.</p>
+<p>Sources: <a href="https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq">GHSA-mwcm-wf7h-hmgq</a>, <a href="https://www.vulncheck.com/advisories/xmlseclibs-before-3.2.1-and-4.0.0-before-5.0.3-signature-forgery-via-empty-hmac-key">VulnCheck advisory</a>, <a href="https://cveawg.mitre.org/api/cve/CVE-2026-160417">CVE-2026-160417 record</a>, <a href="https://github.com/robrichards/xmlseclibs/releases/tag/3.2.1">3.2.1 release</a>, <a href="https://github.com/robrichards/xmlseclibs/releases/tag/5.0.3">5.0.3 release</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>University of Arizona disables NetID systems, email, and Teams after cybersecurity incident</title>
+      <link>https://www.kold.com/2026/12/26/u-limits-access-university-systems-after-cybersecurity-incident/</link>
+      <guid isPermaLink="false">uofa-cybersecurity-incident-netid-outage-20261226141000</guid>
+      <pubDate>Sat, 26 Dec 2026 11:49:10 -0800</pubDate>
+      <enclosure url="https://gray-kold-prod.gtv-cdn.com/resizer/v2/RRDL2W5YEFFGXKSEHUWGWH4V4Y.jpg?auth=d8b1c8ce63620fac0b18fb13263fa56b0eaad60a04c6e9fc9b1e87bab73daa12&amp;width=1200&amp;height=600&amp;smart=true" type="image/jpeg" length="0" />
+      <description><![CDATA[<p><img src="https://gray-kold-prod.gtv-cdn.com/resizer/v2/RRDL2W5YEFFGXKSEHUWGWH4V4Y.jpg?auth=d8b1c8ce63620fac0b18fb13263fa56b0eaad60a04c6e9fc9b1e87bab73daa12&width=1200&height=600&smart=true" alt=""/></p>
+<p>The University of Arizona announced at 11:00 AM PT on December 26, 2026 that it is responding to a cybersecurity incident that occurred on December 24. As a precaution, the university temporarily cut off access to systems requiring NetID authentication, including Microsoft 365 (Outlook email and Teams), UAccess, EDGE Learning, Brightspace (D2L), and Box.</p>
+<p>Officials urged students and staff to report any suspicious email activity or unexpected Duo two-factor authentication prompts to security@arizona.edu, and university police noted there is no physical threat to campus. No threat actor or scope of impact has been disclosed yet.</p>
+<p>Sources: <a href="https://it.arizona.edu/incident">University of Arizona UITS Incident Updates</a>, <a href="https://www.kold.com/2026/12/26/u-limits-access-university-systems-after-cybersecurity-incident/">KOLD 13 News</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>PointClickCare confirms Senior Care EHR outage is a security incident; phased restoration underway</title>
+      <link>https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306</link>
+      <guid isPermaLink="false">pointclickcare-security-incident-confirmed-20261226110700</guid>
+      <pubDate>Sat, 26 Dec 2026 11:07:00 -0800</pubDate>
+      <description><![CDATA[<p>At 11:07 AM PT (2:07 PM EST) on December 26, 2026, PointClickCare updated its <a href="https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306">incident status page</a> to confirm that the disruption affecting its Senior Care EHR platform is a security incident, escalating from yesterday's notice of "suspicious activity."</p>
+<p>The company said its security team and external cybersecurity consultants completed necessary security checks and that it is bringing the platform back online in phases today while monitoring performance and security. PointClickCare has not named an attacker or disclosed whether resident data was accessed; see also the <a href="https://status.pointclickcare.com/">PointClickCare service status page</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Paris law firm Darrois Villey Maillot Brochier confirms cyberattack; Anubis claims 991 GB stolen</title>
+      <link>https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226</link>
+      <guid isPermaLink="false">darrois-law-firm-cyberattack-20261226171200</guid>
+      <pubDate>Sat, 26 Dec 2026 10:20:00 -0800</pubDate>
+      <enclosure url="https://i.f1g.fr/media/cms/1200x630_crop/2026/12/26/9d750895d9069be5afeda6e35acaec2f3d6f5bd26800169ae3611db2b6dfade6.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://i.f1g.fr/media/cms/1200x630_crop/2026/12/26/9d750895d9069be5afeda6e35acaec2f3d6f5bd26800169ae3611db2b6dfade6.jpg" alt=""/></p><p>Leading Paris corporate law firm Darrois Villey Maillot Brochier confirmed to AFP on December 26, 2026 that it suffered a cybersecurity incident, filed a criminal complaint, and is notifying clients directly. The firm represents high-profile clients including former French President Nicolas Sarkozy, Telegram founder Pavel Durov, and the Altrad Group.</p><p>Ransomware group Anubis claimed responsibility on December 24, alleging theft of 991 GB of confidential legal, financial, and commercial files with a leak threat around December 29; French Breaches noted the authenticity and scope of the stolen data remain unverified. Sources: <a href="https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226">Le Figaro</a> and <a href="https://gladiacteur.com/le-cabinet-d-avocats-darrois-revendique-un-piratage-de-991-go/">Gladiacteur</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Antarctic Wallet confirms internal system hack as on-chain trackers trace ~1,565 ETH (~$2.5M) drained</title>
+      <link>https://publicaml.org/antarctic-wallet-hack/</link>
+      <guid isPermaLink="false">antarctic-wallet-hack-20261226102000</guid>
+      <pubDate>Sat, 26 Dec 2026 10:20:00 -0800</pubDate>
+      <enclosure url="https://publicaml.org/og-image.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://publicaml.org/og-image.png" alt=""/></p>
+<p>Custodial crypto service Antarctic Wallet confirmed an internal system hack at 3:12 AM PT on December 26, shut down its servers, and pledged to cover losses from reserves. On-chain investigators at <a href="https://publicaml.org/antarctic-wallet-hack/">PublicAML</a> traced roughly 1,565 ETH (~$2.5 million) entering the attacker's main wallet from networks including TRON, Ethereum, BNB Chain, Polygon, Arbitrum, Base, Optimism, Avalanche, and Solana.</p>
+<p>About 913.5 ETH was dispersed across 55 addresses before the company confirmed the breach, with roughly 251 ETH reaching deposit addresses at Bybit, HitBTC, and HTX and 390.1 ETH still sitting in the main wallet as of 10:20 AM PT. Users are warned not to send funds to Antarctic Wallet deposit addresses until recovery is confirmed; see also <a href="https://www.panews.io/articles/01a2b24f-00d0-773c-bf7c-b07b51ca13a2">PANews</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Linux TCP exploit chain (THE-TCP-RCE) achieves pre-auth remote root via two older kernel bugs</title>
+      <link>https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html</link>
+      <guid isPermaLink="false">linux-tcp-rce-chain-the-tcp-rce-20261226100212</guid>
+      <pubDate>Sat, 26 Dec 2026 10:02:12 -0800</pubDate>
+      <enclosure url="https://securityaffairs.com/wp-content/uploads/2026/12/image-51.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://securityaffairs.com/wp-content/uploads/2026/12/image-51.png" alt=""/></p>
+<p>Security researcher Hyunwoo Kim published research and a public proof-of-concept exploit (THE-TCP-RCE) demonstrating unauthenticated remote root command execution against a plain Linux TCP listener with KASLR enabled, reported by <a href="https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html">Security Affairs</a> on December 26, 2026.</p>
+<p>The chain pairs an IPv4 Record Route options race condition in TCP request-socket handling (commit c92e8c02fe66) with a KASLR bypass based on IP-ID leaks (CVE-2019-10639) that requires an attacker-controlled /24 IPv4 range. The PoC was demonstrated against a Debian VM running kernel 4.12.13-1~bpo9+1 with default nginx, rather than modern patched kernels, and no in-the-wild exploitation has been reported.</p>]]></description>
+    </item>
+    <item>
+      <title>Google Agent Mesh discloses five flaws (CVE-2026-158226 to CVE-2026-158230) in MCP policy enforcement and JWT handling</title>
+      <link>https://www.rescana.com/post/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now</link>
+      <guid isPermaLink="false">google-agent-mesh-five-cves-20261226094634</guid>
+      <pubDate>Sat, 26 Dec 2026 09:46:34 -0800</pubDate>
+      <enclosure url="https://www.rescana.com/post/img/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now-cover-v1.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.rescana.com/post/img/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now-cover-v1.png" alt=""/></p>
+<p><a href="https://www.rescana.com/post/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now">Rescana analyzed</a> five CVEs published by Google as CNA on December 23, 2026 affecting open-source Google Agent Mesh v0.1.0-rc.9 through v0.2.0. The flaws, topped by CVSS v4.0 8.6 High ratings on <a href="https://www.cve.org/CVERecord?id=CVE-2026-158226">CVE-2026-158226</a> and CVE-2026-158229, include MCP tool-policy bypasses via a spoofed <code>X-Mesh-Mcp-Tool</code> header and Go JSON key-parsing mismatch (CVE-2026-158227).</p>
+<p>Additional flaws cover raw upstream credential exposure on sidecar endpoints (CVE-2026-158228), unpinned border JWT audience acceptance (CVE-2026-158229), and fail-open storage errors (CVE-2026-158230). Fixes shipped in v0.3.0 (current release v0.4.0); none of the five CVEs are in CISA KEV as of December 26.</p>]]></description>
+    </item>
 <item>
       <title>Suez cyberattack suspends 27+ French water service customer portals</title>
       <link>https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html</link>
@@ -30,122 +117,6 @@
       <guid isPermaLink="false">apache-activemq-cve-2026-149118-20261226190530</guid>
       <pubDate>Sat, 26 Dec 2026 09:19:09 -0800</pubDate>
       <description><![CDATA[<p>Apache published a critical advisory on December 26, 2026 (9:19 AM PT) for CVE-2026-149118, affecting Apache ActiveMQ, ActiveMQ HTTP, ActiveMQ OSGi, and ActiveMQ All versions 5.14.0 before 5.19.13 and 6.0.0 before 6.4.1. Insufficient restriction of transport-factory selection during WebSocket subprotocol negotiation allows a remote, unauthenticated attacker to send a crafted HTTP upgrade request that loads attacker-controlled broker configuration and can execute arbitrary code as the broker process.</p><p>The flaw occurs before broker authentication and authorization, so passwords and ACLs do not protect exposed instances; however, exploitation requires an enabled and reachable WS or WSS connector, which is disabled by default in the standard configuration. Upgrade to ActiveMQ 5.19.13 or 6.4.1, or disable unused WS/WSS connectors. Found by Kimheng Lim (scarface); no active exploitation or public exploit has been reported and it is not in CISA KEV.</p><p>Sources: <a href="https://lists.apache.org/thread/6lfpmrkq32xy9k93md6k12jyjo7fnltq">Apache ActiveMQ Advisory (users@activemq.apache.org)</a>, <a href="https://www.cve.org/CVERecord?id=CVE-2026-149118">CVE Record</a>, <a href="https://hol.org/blog/apache-activemq-149118-websocket-rce">HOL Analysis</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Paris law firm Darrois Villey Maillot Brochier confirms cyberattack; Anubis claims 991 GB stolen</title>
-      <link>https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226</link>
-      <guid isPermaLink="false">darrois-law-firm-cyberattack-20261226171200</guid>
-      <pubDate>Sat, 26 Dec 2026 10:20:00 -0800</pubDate>
-      <enclosure url="https://i.f1g.fr/media/cms/1200x630_crop/2026/12/26/9d750895d9069be5afeda6e35acaec2f3d6f5bd26800169ae3611db2b6dfade6.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://i.f1g.fr/media/cms/1200x630_crop/2026/12/26/9d750895d9069be5afeda6e35acaec2f3d6f5bd26800169ae3611db2b6dfade6.jpg" alt=""/></p><p>Leading Paris corporate law firm Darrois Villey Maillot Brochier confirmed to AFP on December 26, 2026 that it suffered a cybersecurity incident, filed a criminal complaint, and is notifying clients directly. The firm represents high-profile clients including former French President Nicolas Sarkozy, Telegram founder Pavel Durov, and the Altrad Group.</p><p>Ransomware group Anubis claimed responsibility on December 24, alleging theft of 991 GB of confidential legal, financial, and commercial files with a leak threat around December 29; French Breaches noted the authenticity and scope of the stolen data remain unverified. Sources: <a href="https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226">Le Figaro</a> and <a href="https://gladiacteur.com/le-cabinet-d-avocats-darrois-revendique-un-piratage-de-991-go/">Gladiacteur</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Sklavenitis hit by second cyberattack in a week; online store customer data exposed</title>
-      <link>https://www.tovima.com/society/sklavenitis-supermarket-hit-by-second-cyberattack-customer-data-exposed/</link>
-      <guid isPermaLink="false">sklavenitis-second-cyberattack-20261226171200</guid>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 -0800</pubDate>
-      <enclosure url="https://www.tovima.com/wp-content/uploads/2026/07/30/Sklavenitis-supermarket-expands.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.tovima.com/wp-content/uploads/2026/07/30/Sklavenitis-supermarket-expands.jpg" alt=""/></p><p>Greek supermarket chain Sklavenitis disclosed on December 26, 2026 that its online store suffered a cyberattack on December 24, exposing customer names, phone numbers, and email addresses. The incident comes six days after a separate breach exposed personal data belonging to roughly 700 employees.</p><p>The company said payment card details and account passwords were not compromised, warned customers to watch for phishing attempts, and kept its online store offline while addressing the incident. Sources: <a href="https://www.tovima.com/society/sklavenitis-supermarket-hit-by-second-cyberattack-customer-data-exposed/">To Vima</a> and <a href="https://www.ekathimerini.com/society/1325599/sklavenitis-supermarket-chain-hit-by-second-cyberattack-in-less-than-a-week/">eKathimerini</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>PruvaSoft Apinizer API Gateway CVE-2026-160189 (CVSS 9.1): critical auth bypass, urgent re-patch to 2027.01.2</title>
-      <link>https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820</link>
-      <guid isPermaLink="false">apinizer-cve-2026-160189-20261226171200</guid>
-      <pubDate>Sat, 26 Dec 2026 04:18:30 -0800</pubDate>
-      <description><![CDATA[<p>Turkey's Cybersecurity Presidency updated advisory TR-26-1820 on December 26, 2026 warning of critical authentication, session security, and access-control flaws across PruvaSoft Apinizer Gateway, API Manager, and Cache Server. NVD published CVE-2026-160189 (CVSS 3.1 9.1) for improper cryptographic signature verification enabling authentication bypass.</p><p>Versions prior to 2027.01.2 are affected, and organizations that already upgraded to the initial December 25 patch (2027.01.01) must upgrade again to 2027.01.2 after follow-up reviews uncovered additional flaws. Sources: <a href="https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820">T.C. Siber Güvenlik Başkanlığı (TR-26-1820)</a> and <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160189">NVD</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>xmlseclibs CVE-2026-160417 (CVSS 4.0 9.1): XML signature forgery via empty HMAC-SHA1 key</title>
-      <link>https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq</link>
-      <guid isPermaLink="false">xmlseclibs-cve-2026-160417-20261226160900</guid>
-      <pubDate>Sat, 26 Dec 2026 13:34:32 -0800</pubDate>
-      <enclosure url="https://opengraph.githubassets.com/8621645687d2c52bb0b8b1d91a2c604e94ad645bce96c8085b3cbfe5055ec49b/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://opengraph.githubassets.com/8621645687d2c52bb0b8b1d91a2c604e94ad645bce96c8085b3cbfe5055ec49b/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq" alt=""/></p>
-<p>VulnCheck published CVE-2026-160417 (CVSS 4.0 9.1, CVSS 3.1 7.4, CWE-347) on December 26, 2026 at 1:34 PM PT alongside maintainer advisory GHSA-mwcm-wf7h-hmgq (7:48 AM PT) for robrichards/xmlseclibs, a widely used PHP XML security library. In versions before 3.2.1 and 4.0.0 before 5.0.3, XMLSecurityKey::verifySignature() accepts empty or unset HMAC-SHA1 keys (5.0.0–5.0.2 only when legacy mode, allowedSignatureAlgorithms, or direct verifySignature() calls are used).</p>
-<p>Where an application's HMAC key is empty or unset, unauthenticated attackers can compute a valid HMAC using the publicly known empty key to forge signed XML such as authentication assertions. Maintainers fixed the issue in xmlseclibs 3.2.1 and 5.0.3, and no active exploitation in the wild has been reported.</p>
-<p>Sources: <a href="https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq">GHSA-mwcm-wf7h-hmgq</a>, <a href="https://www.vulncheck.com/advisories/xmlseclibs-before-3.2.1-and-4.0.0-before-5.0.3-signature-forgery-via-empty-hmac-key">VulnCheck advisory</a>, <a href="https://cveawg.mitre.org/api/cve/CVE-2026-160417">CVE-2026-160417 record</a>, <a href="https://github.com/robrichards/xmlseclibs/releases/tag/3.2.1">3.2.1 release</a>, <a href="https://github.com/robrichards/xmlseclibs/releases/tag/5.0.3">5.0.3 release</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>KLM third-party uniform vendor breach exposes personal data of ~30,000 employees</title>
-      <link>https://www.air-journal.fr/en/2026-12-26-tense-christmas-at-klm-30000-staff-asked-to-change-their-passwords-following-a-cyberattack-on-their-uniform-supplier-5285257.html</link>
-      <guid isPermaLink="false">klm-uniform-supplier-breach-20261226160900</guid>
-      <pubDate>Sat, 26 Dec 2026 07:00:22 -0800</pubDate>
-      <enclosure url="https://www.air-journal.fr/wp-content/uploads/air-journal-passager-aeroport-amsterdam-schiphol-source-KLM-640x360.jpg" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://www.air-journal.fr/wp-content/uploads/air-journal-passager-aeroport-amsterdam-schiphol-source-KLM-640x360.jpg" alt=""/></p>
-<p>KLM Royal Dutch Airlines confirmed a breach of its third-party uniform supplier's online ordering system affecting roughly 30,000 staff members (including Transavia employees, per reporting citing De Telegraaf). Exposed data includes employee names, home addresses, job positions, order histories, and clothing sizes.</p>
-<p>KLM said its own internal networks were not impacted and asked affected employees to reset their Air France-KLM "Aravel" portal passwords as a precaution while warning against phishing. No passwords, ID copies, or financial records are reported stolen.</p>
-<p>Sources: <a href="https://www.air-journal.fr/en/2026-12-26-tense-christmas-at-klm-30000-staff-asked-to-change-their-passwords-following-a-cyberattack-on-their-uniform-supplier-5285257.html">Air Journal</a>, <a href="https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach">NL Times</a>, <a href="https://www.ibnews.com/2026/12/25/klm-third-party-uniform-system-hacked-exposing-data-of-around-30000-staff/">International Business News</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>OpenSign CVE-2026-160414 (CVSS 4.0 9.3): unauthenticated contact account takeover via default email password</title>
-      <link>https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password</link>
-      <guid isPermaLink="false">opensign-cve-2026-160414-20261226150838</guid>
-      <pubDate>Sat, 26 Dec 2026 13:34:35 -0800</pubDate>
-      <enclosure url="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_OpenSign+through+3.3.3+Account+Takeover+via+Email+Address+Default+Password,date_2026-12-26,headline_Advisories,cves_CVE-2026-160414,props_eyJhZmZlY3RpbmciOlsiT3BlblNpZ24gPD0gMy4zLjMiXX0,severity_CRITICAL,cvss_9.3,p_Ii9hZHZpc29yaWVzL29wZW5zaWduLXRocm91Z2gtMy4zLjMtYWNjb3VudC10YWtlb3Zlci12aWEtZW1haWwtYWRkcmVzcy1kZWZhdWx0LXBhc3N3b3JkIg,s_Jrr4BrTIpUTMNBof.png" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_OpenSign+through+3.3.3+Account+Takeover+via+Email+Address+Default+Password,date_2026-12-26,headline_Advisories,cves_CVE-2026-160414,props_eyJhZmZlY3RpbmciOlsiT3BlblNpZ24gPD0gMy4zLjMiXX0,severity_CRITICAL,cvss_9.3,p_Ii9hZHZpc29yaWVzL29wZW5zaWduLXRocm91Z2gtMy4zLjMtYWNjb3VudC10YWtlb3Zlci12aWEtZW1haWwtYWRkcmVzcy1kZWZhdWx0LXBhc3N3b3JkIg,s_Jrr4BrTIpUTMNBof.png" alt=""/></p>
-<p>VulnCheck published CVE-2026-160414 (CVSS 4.0 9.3, CVSS 3.1 9.1, CWE-1393) on December 26, 2026 at 1:34 PM PT for an authentication bypass affecting OpenSignLabs OpenSign through version 3.3.3. Unauthenticated attackers can log in as contacts via /app/login or the loginuser function by using the target contact&#x27;s email address as both the username and password.</p>
-<p>Once authenticated, an attacker can read, download, and modify signer documents and change the password to take over the account. No active exploitation in the wild has been reported, and v3.3.3 remains the latest published release tag on GitHub as of disclosure.</p>
-<p>Sources: <a href="https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password">VulnCheck advisory</a>, <a href="https://cveawg.mitre.org/api/cve/CVE-2026-160414">CVE-2026-160414 record</a>, <a href="https://github.com/OpenSignLabs/OpenSign/pull/2375#discussion_r4997855803">OpenSign PR #2375</a>, <a href="https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.3">OpenSign v3.3.3 release</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>University of Arizona disables NetID systems, email, and Teams after cybersecurity incident</title>
-      <link>https://www.kold.com/2026/12/26/u-limits-access-university-systems-after-cybersecurity-incident/</link>
-      <guid isPermaLink="false">uofa-cybersecurity-incident-netid-outage-20261226141000</guid>
-      <pubDate>Sat, 26 Dec 2026 11:49:10 -0800</pubDate>
-      <enclosure url="https://gray-kold-prod.gtv-cdn.com/resizer/v2/RRDL2W5YEFFGXKSEHUWGWH4V4Y.jpg?auth=d8b1c8ce63620fac0b18fb13263fa56b0eaad60a04c6e9fc9b1e87bab73daa12&amp;width=1200&amp;height=600&amp;smart=true" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://gray-kold-prod.gtv-cdn.com/resizer/v2/RRDL2W5YEFFGXKSEHUWGWH4V4Y.jpg?auth=d8b1c8ce63620fac0b18fb13263fa56b0eaad60a04c6e9fc9b1e87bab73daa12&width=1200&height=600&smart=true" alt=""/></p>
-<p>The University of Arizona announced at 11:00 AM PT on December 26, 2026 that it is responding to a cybersecurity incident that occurred on December 24. As a precaution, the university temporarily cut off access to systems requiring NetID authentication, including Microsoft 365 (Outlook email and Teams), UAccess, EDGE Learning, Brightspace (D2L), and Box.</p>
-<p>Officials urged students and staff to report any suspicious email activity or unexpected Duo two-factor authentication prompts to security@arizona.edu, and university police noted there is no physical threat to campus. No threat actor or scope of impact has been disclosed yet.</p>
-<p>Sources: <a href="https://it.arizona.edu/incident">University of Arizona UITS Incident Updates</a>, <a href="https://www.kold.com/2026/12/26/u-limits-access-university-systems-after-cybersecurity-incident/">KOLD 13 News</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Lido exits 1,144 Launchnodes Ethereum validators (~259,596 ETH) after infrastructure compromise</title>
-      <link>https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340</link>
-      <guid isPermaLink="false">lido-launchnodes-validator-exits-20261226141000</guid>
-      <pubDate>Sat, 26 Dec 2026 08:14:28 -0800</pubDate>
-      <enclosure url="https://europe1.discourse-cdn.com/flex013/uploads/lido/original/1X/8d3e77d0e4936c97f2b6189ab18370bd88fbe91e.png" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://europe1.discourse-cdn.com/flex013/uploads/lido/original/1X/8d3e77d0e4936c97f2b6189ab18370bd88fbe91e.png" alt=""/></p>
-<p>In a December 26, 2026 update on the Lido Governance forum, contributors confirmed an orderly precautionary exit of 1,144 Ethereum validators operated by Launchnodes—holding 259,596 ETH (~2.75% of Lido stake), with 182,897 ETH currently offline—following an infrastructure compromise. Launchnodes took the potentially impacted infrastructure offline on December 23, and Lido said its own protocol and smart contracts are unaffected.</p>
-<p>There is no indication that validator keys were accessed or of elevated slashing risk, and stETH holders and integrators need take no action. Most stake is migrating to other Curated Module operators over roughly 17 days, with an estimated reward impact of ~421 ETH (~0.17% of annual rewards) that Launchnodes will be asked to reimburse.</p>
-<p>Sources: <a href="https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340">Lido Governance Security Disclosure</a>, <a href="https://ripplecoinnews.com/lido-exits-launchnodes-validators-259596-eth/">RippleCoinNews</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Linux TCP exploit chain (THE-TCP-RCE) achieves pre-auth remote root via two older kernel bugs</title>
-      <link>https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html</link>
-      <guid isPermaLink="false">linux-tcp-rce-chain-the-tcp-rce-20261226100212</guid>
-      <pubDate>Sat, 26 Dec 2026 10:02:12 -0800</pubDate>
-      <enclosure url="https://securityaffairs.com/wp-content/uploads/2026/12/image-51.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://securityaffairs.com/wp-content/uploads/2026/12/image-51.png" alt=""/></p>
-<p>Security researcher Hyunwoo Kim published research and a public proof-of-concept exploit (THE-TCP-RCE) demonstrating unauthenticated remote root command execution against a plain Linux TCP listener with KASLR enabled, reported by <a href="https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html">Security Affairs</a> on December 26, 2026.</p>
-<p>The chain pairs an IPv4 Record Route options race condition in TCP request-socket handling (commit c92e8c02fe66) with a KASLR bypass based on IP-ID leaks (CVE-2019-10639) that requires an attacker-controlled /24 IPv4 range. The PoC was demonstrated against a Debian VM running kernel 4.12.13-1~bpo9+1 with default nginx, rather than modern patched kernels, and no in-the-wild exploitation has been reported.</p>]]></description>
-    </item>
-    <item>
-      <title>PointClickCare confirms Senior Care EHR outage is a security incident; phased restoration underway</title>
-      <link>https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306</link>
-      <guid isPermaLink="false">pointclickcare-security-incident-confirmed-20261226110700</guid>
-      <pubDate>Sat, 26 Dec 2026 11:07:00 -0800</pubDate>
-      <description><![CDATA[<p>At 11:07 AM PT (2:07 PM EST) on December 26, 2026, PointClickCare updated its <a href="https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306">incident status page</a> to confirm that the disruption affecting its Senior Care EHR platform is a security incident, escalating from yesterday's notice of "suspicious activity."</p>
-<p>The company said its security team and external cybersecurity consultants completed necessary security checks and that it is bringing the platform back online in phases today while monitoring performance and security. PointClickCare has not named an attacker or disclosed whether resident data was accessed; see also the <a href="https://status.pointclickcare.com/">PointClickCare service status page</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Antarctic Wallet confirms internal system hack as on-chain trackers trace ~1,565 ETH (~$2.5M) drained</title>
-      <link>https://publicaml.org/antarctic-wallet-hack/</link>
-      <guid isPermaLink="false">antarctic-wallet-hack-20261226102000</guid>
-      <pubDate>Sat, 26 Dec 2026 10:20:00 -0800</pubDate>
-      <enclosure url="https://publicaml.org/og-image.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://publicaml.org/og-image.png" alt=""/></p>
-<p>Custodial crypto service Antarctic Wallet confirmed an internal system hack at 3:12 AM PT on December 26, shut down its servers, and pledged to cover losses from reserves. On-chain investigators at <a href="https://publicaml.org/antarctic-wallet-hack/">PublicAML</a> traced roughly 1,565 ETH (~$2.5 million) entering the attacker's main wallet from networks including TRON, Ethereum, BNB Chain, Polygon, Arbitrum, Base, Optimism, Avalanche, and Solana.</p>
-<p>About 913.5 ETH was dispersed across 55 addresses before the company confirmed the breach, with roughly 251 ETH reaching deposit addresses at Bybit, HitBTC, and HTX and 390.1 ETH still sitting in the main wallet as of 10:20 AM PT. Users are warned not to send funds to Antarctic Wallet deposit addresses until recovery is confirmed; see also <a href="https://www.panews.io/articles/01a2b24f-00d0-773c-bf7c-b07b51ca13a2">PANews</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Google Agent Mesh discloses five flaws (CVE-2026-158226 to CVE-2026-158230) in MCP policy enforcement and JWT handling</title>
-      <link>https://www.rescana.com/post/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now</link>
-      <guid isPermaLink="false">google-agent-mesh-five-cves-20261226094634</guid>
-      <pubDate>Sat, 26 Dec 2026 09:46:34 -0800</pubDate>
-      <enclosure url="https://www.rescana.com/post/img/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now-cover-v1.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.rescana.com/post/img/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now-cover-v1.png" alt=""/></p>
-<p><a href="https://www.rescana.com/post/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now">Rescana analyzed</a> five CVEs published by Google as CNA on December 23, 2026 affecting open-source Google Agent Mesh v0.1.0-rc.9 through v0.2.0. The flaws, topped by CVSS v4.0 8.6 High ratings on <a href="https://www.cve.org/CVERecord?id=CVE-2026-158226">CVE-2026-158226</a> and CVE-2026-158229, include MCP tool-policy bypasses via a spoofed <code>X-Mesh-Mcp-Tool</code> header and Go JSON key-parsing mismatch (CVE-2026-158227).</p>
-<p>Additional flaws cover raw upstream credential exposure on sidecar endpoints (CVE-2026-158228), unpinned border JWT audience acceptance (CVE-2026-158229), and fail-open storage errors (CVE-2026-158230). Fixes shipped in v0.3.0 (current release v0.4.0); none of the five CVEs are in CISA KEV as of December 26.</p>]]></description>
     </item>
     <item>
       <title>Spendesk discloses Dec 13 intrusion that may have exposed customer banking and expense data</title>
@@ -172,6 +143,14 @@
       <description><![CDATA[<p><img src="https://breachhistory.com/og/blog/hellofresh-data-breach-december-2026.png?v=3ddbf501f540" alt=""/></p><p>HelloFresh Group disclosed Dec 24, 2026 that unauthorized actors used AI-powered methods to access customer information across its brands after discovery on Dec 21, 2026, and Australian customers were emailed Dec 26, 2026 following France/Canada notices. Names, email/phone, postal/billing addresses and order information may be exposed; HelloFresh says passwords and full payment details were not, and operations are unaffected. The number of affected customers, countries/brands in full, and entry method remain undisclosed as investigation continues.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant multi-brand customer breach with Dec 26 Australia notification expansion; below breaking bar, count unknown.</p><p><b>Affected:</b> HelloFresh Group customers across brands (8 brands, 16 countries); notified in France/Canada Dec 24 and Australia Dec 26, 2026.</p><p><b>Exploitation evidence:</b> Company Dec 24, 2026 statement via customer notices; no actor/tool/entry disclosed; separate unauthenticated forum file not tied to this breach.</p><p><b>Patch remediation:</b> Systems secured, external experts investigating, added measures; customers warned about phishing/order scams.</p><p><b>Primary source:</b> https://breachhistory.com/blog/hellofresh-data-breach-december-2026</p><p><b>Dedup subject key:</b> hellofresh-ai-customer-breach-20261226</p><p>Source: <a href="https://breachhistory.com/blog/hellofresh-data-breach-december-2026">breachhistory.com</a>.</p>]]></description>
     </item>
     <item>
+      <title>Sklavenitis hit by second cyberattack in a week; online store customer data exposed</title>
+      <link>https://www.tovima.com/society/sklavenitis-supermarket-hit-by-second-cyberattack-customer-data-exposed/</link>
+      <guid isPermaLink="false">sklavenitis-second-cyberattack-20261226171200</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 -0800</pubDate>
+      <enclosure url="https://www.tovima.com/wp-content/uploads/2026/07/30/Sklavenitis-supermarket-expands.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.tovima.com/wp-content/uploads/2026/07/30/Sklavenitis-supermarket-expands.jpg" alt=""/></p><p>Greek supermarket chain Sklavenitis disclosed on December 26, 2026 that its online store suffered a cyberattack on December 24, exposing customer names, phone numbers, and email addresses. The incident comes six days after a separate breach exposed personal data belonging to roughly 700 employees.</p><p>The company said payment card details and account passwords were not compromised, warned customers to watch for phishing attempts, and kept its online store offline while addressing the incident. Sources: <a href="https://www.tovima.com/society/sklavenitis-supermarket-hit-by-second-cyberattack-customer-data-exposed/">To Vima</a> and <a href="https://www.ekathimerini.com/society/1325599/sklavenitis-supermarket-chain-hit-by-second-cyberattack-in-less-than-a-week/">eKathimerini</a>.</p>]]></description>
+    </item>
+    <item>
       <title>Gem recruiting platform remains offline 48+ hours after security incident and credential revocation</title>
       <link>https://techbytes.app/posts/we-are-investigating-a-security-incident-affecting-the-gem-platform/</link>
       <guid isPermaLink="false">gem-platform-security-outage-20261226101500</guid>
@@ -196,6 +175,17 @@
     <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg" alt=""/></p><p>Florida healthcare system Orlando Health confirmed on Dec 26, 2026 that the IT outage it initiated on the evening of Dec 20 was caused by an ARTEX AI-powered cyberattack, adding in a Saturday update that it believes the attack is contained while verification continues. The disruption forced staff onto pen-and-paper workflows and watermarked paper prescription forms, triggered employee password resets, and prompted Epic to supply 400 Chromebooks, with recovery projected to take days to several weeks.</p><p>MyChart has been partially restored, though scheduling, bill payments, and refill requests remain unavailable, and Orlando Health has not disclosed the initial access vector or whether patient or employee data was stolen. ThreatLocker CEO Danny Jenkins also told <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">BleepingComputer</a> that his firm saw a sharp surge in exploit attempts amid the ongoing wave of AI-assisted attacks.</p>]]></description>
   </item>
     <item>
+      <title>Lido exits 1,144 Launchnodes Ethereum validators (~259,596 ETH) after infrastructure compromise</title>
+      <link>https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340</link>
+      <guid isPermaLink="false">lido-launchnodes-validator-exits-20261226141000</guid>
+      <pubDate>Sat, 26 Dec 2026 08:14:28 -0800</pubDate>
+      <enclosure url="https://europe1.discourse-cdn.com/flex013/uploads/lido/original/1X/8d3e77d0e4936c97f2b6189ab18370bd88fbe91e.png" type="image/jpeg" length="0" />
+      <description><![CDATA[<p><img src="https://europe1.discourse-cdn.com/flex013/uploads/lido/original/1X/8d3e77d0e4936c97f2b6189ab18370bd88fbe91e.png" alt=""/></p>
+<p>In a December 26, 2026 update on the Lido Governance forum, contributors confirmed an orderly precautionary exit of 1,144 Ethereum validators operated by Launchnodes—holding 259,596 ETH (~2.75% of Lido stake), with 182,897 ETH currently offline—following an infrastructure compromise. Launchnodes took the potentially impacted infrastructure offline on December 23, and Lido said its own protocol and smart contracts are unaffected.</p>
+<p>There is no indication that validator keys were accessed or of elevated slashing risk, and stETH holders and integrators need take no action. Most stake is migrating to other Curated Module operators over roughly 17 days, with an estimated reward impact of ~421 ETH (~0.17% of annual rewards) that Launchnodes will be asked to reimburse.</p>
+<p>Sources: <a href="https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340">Lido Governance Security Disclosure</a>, <a href="https://ripplecoinnews.com/lido-exits-launchnodes-validators-259596-eth/">RippleCoinNews</a>.</p>]]></description>
+    </item>
+    <item>
     <title>AI-assisted attacks hit 50+ Chinese third-party payment firms via ERP/OA compromises</title>
     <link>https://cryptobriefing.com/ai-cyberattack-chinese-payment-firms-millions-yuan/</link>
     <guid isPermaLink="false">chinese-payment-firms-ai-erp-attack-20261226091250</guid>
@@ -210,6 +200,17 @@
     <pubDate>Sat, 26 Dec 2026 07:33:26 -0800</pubDate>
     <description><![CDATA[<p>Apache disclosed six vulnerabilities in the Apache MINA SSHD Java library on Dec 26, 2026 (fixed in 2.21.0 and 3.0.0-M8), led by CVE-2026-113878 (CVSS 3.1 8.1), which allows bypassing the MIC check in server-side gssapi-with-mic SSH authentication across versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7. Also disclosed was CVE-2026-133125 (CVSS 3.1 7.5), an out-of-memory condition in sshd-core that can enable pre-authentication denial of service.</p><p>Four lower-severity flaws cover an SFTP file handle leak (CVE-2026-120321, CVSS 6.5), client-side authentication MitM exposure (CVE-2026-147699, CVSS 5.9), server-side SCP memory exhaustion with WinSCP clients (CVE-2026-124322), and accepting multiple service requests for the same service (CVE-2026-145781). See the <a href="https://www.openwall.com/lists/oss-security/2026/12/26/7">CVE-2026-113878</a>, <a href="https://www.openwall.com/lists/oss-security/2026/12/26/10">CVE-2026-133125</a>, and <a href="https://www.openwall.com/lists/oss-security/2026/12/26/12">CVE-2026-147699</a> oss-security advisories.</p>]]></description>
   </item>
+    <item>
+      <title>KLM third-party uniform vendor breach exposes personal data of ~30,000 employees</title>
+      <link>https://www.air-journal.fr/en/2026-12-26-tense-christmas-at-klm-30000-staff-asked-to-change-their-passwords-following-a-cyberattack-on-their-uniform-supplier-5285257.html</link>
+      <guid isPermaLink="false">klm-uniform-supplier-breach-20261226160900</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:22 -0800</pubDate>
+      <enclosure url="https://www.air-journal.fr/wp-content/uploads/air-journal-passager-aeroport-amsterdam-schiphol-source-KLM-640x360.jpg" type="image/jpeg" length="0" />
+      <description><![CDATA[<p><img src="https://www.air-journal.fr/wp-content/uploads/air-journal-passager-aeroport-amsterdam-schiphol-source-KLM-640x360.jpg" alt=""/></p>
+<p>KLM Royal Dutch Airlines confirmed a breach of its third-party uniform supplier's online ordering system affecting roughly 30,000 staff members (including Transavia employees, per reporting citing De Telegraaf). Exposed data includes employee names, home addresses, job positions, order histories, and clothing sizes.</p>
+<p>KLM said its own internal networks were not impacted and asked affected employees to reset their Air France-KLM "Aravel" portal passwords as a precaution while warning against phishing. No passwords, ID copies, or financial records are reported stolen.</p>
+<p>Sources: <a href="https://www.air-journal.fr/en/2026-12-26-tense-christmas-at-klm-30000-staff-asked-to-change-their-passwords-following-a-cyberattack-on-their-uniform-supplier-5285257.html">Air Journal</a>, <a href="https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach">NL Times</a>, <a href="https://www.ibnews.com/2026/12/25/klm-third-party-uniform-system-hacked-exposing-data-of-around-30000-staff/">International Business News</a>.</p>]]></description>
+    </item>
     <item>
     <title>Rogers warns customers of cybersecurity incident exposing contact details</title>
     <link>https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997</link>
@@ -245,6 +246,13 @@
       <description><![CDATA[<p><img src="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_MySqlConnector+2.4.0+before+3.1.0+Authentication+Relay+via+Deferred+TLS+Validation,date_2026-12-26,headline_Advisories,cves_CVE-2026-160212,props_eyJhZmZlY3RpbmciOlsiTXlTcWxDb25uZWN0b3IgPj0gMi40LjAsIDwgMy4xLjAiXX0,severity_CRITICAL,cvss_9.1,p_Ii9hZHZpc29yaWVzL215c3FsY29ubmVjdG9yLTIuNC4wLWJlZm9yZS0zLjEuMC1hdXRoZW50aWNhdGlvbi1yZWxheS12aWEtZGVmZXJyZWQtdGxzLXZhbGlkYXRpb24i,s_k7CRbOxN31u3yk04.png" alt=""/></p>
 <p><a href="https://www.vulncheck.com/advisories/mysqlconnector-2.4.0-before-3.1.0-authentication-relay-via-deferred-tls-validation">VulnCheck published</a> <a href="https://www.cve.org/CVERecord?id=CVE-2026-160212">CVE-2026-160212</a> (CVSS v4.0 9.1 Critical; CVSS v3.1 7.4 High) affecting the .NET NuGet driver MySqlConnector 2.4.0 before 3.1.0. Under <code>SslMode=VerifyCA</code> or <code>VerifyFull</code>, <code>ServerSession</code> accepted any TLS certificate prior to authentication.</p>
 <p>A network-positioned attacker can present an arbitrary certificate, relay the server scramble, and replay the client response to gain authenticated database sessions as the application's account. Users should upgrade to MySqlConnector 3.1.0; see <a href="https://github.com/advisories/GHSA-7mx5-fvfm-f6jj">GHSA-7mx5-fvfm-f6jj</a> for details.</p>]]></description>
+    </item>
+    <item>
+      <title>PruvaSoft Apinizer API Gateway CVE-2026-160189 (CVSS 9.1): critical auth bypass, urgent re-patch to 2027.01.2</title>
+      <link>https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820</link>
+      <guid isPermaLink="false">apinizer-cve-2026-160189-20261226171200</guid>
+      <pubDate>Sat, 26 Dec 2026 04:18:30 -0800</pubDate>
+      <description><![CDATA[<p>Turkey's Cybersecurity Presidency updated advisory TR-26-1820 on December 26, 2026 warning of critical authentication, session security, and access-control flaws across PruvaSoft Apinizer Gateway, API Manager, and Cache Server. NVD published CVE-2026-160189 (CVSS 3.1 9.1) for improper cryptographic signature verification enabling authentication bypass.</p><p>Versions prior to 2027.01.2 are affected, and organizations that already upgraded to the initial December 25 patch (2027.01.01) must upgrade again to 2027.01.2 after follow-up reviews uncovered additional flaws. Sources: <a href="https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820">T.C. Siber Güvenlik Başkanlığı (TR-26-1820)</a> and <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160189">NVD</a>.</p>]]></description>
     </item>
     <item>
       <title>Zambia Cyber Security Agency investigates Christmas defacement of multiple government websites</title>
