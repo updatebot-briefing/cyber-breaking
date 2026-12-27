@@ -7,8 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 19:05:30 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:10:04 -0800</lastBuildDate>
     <item>
+<title>Vodafone data breach exposes banking details of some UK customers</title>
+<link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
+<guid isPermaLink="false">vodafone-uk-breach-20261227084000</guid>
+<pubDate>Sun, 27 Dec 2026 08:40:00 -0800</pubDate>
+<enclosure url="https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg" alt=""/></p><p>Vodafone confirmed that an unauthorized third party accessed its systems, exposing personal information, bank account details, and partial payment card data for fewer than 25,000 UK customers. The company says it discovered the access on December 22, 2026, took the affected systems offline right away, and has notified affected customers directly.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">BleepingComputer</a></p>]]></description>
+</item>
+<item>
       <title>Suez cyberattack suspends 27+ French water service customer portals</title>
       <link>https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html</link>
       <guid isPermaLink="false">suez-france-water-portals-cyberattack-20261226190530</guid>
@@ -417,13 +425,5 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg" alt=""/></p><p><a href="https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html">The Hacker News reported</a> that researcher Abhinav Agarwal disclosed three mutual TLS (mTLS) client-certificate authentication bypasses in wolfSSL tested against nginx 1.28.1 with <code>ssl_verify_client on</code> (off by default). The bugs allowed a rejected client CA to remain trusted on subsequent connections in the same worker, trusted certificates from the server&rsquo;s own chain as client issuers, and let resumed TLS 1.3 sessions bypass proof of key possession.</p><p>Two flaws were patched in <a href="https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.4-stable">wolfSSL 5.9.4</a> and the third in <a href="https://github.com/wolfSSL/wolfssl/releases/tag/v5.9.6-stable">5.9.6</a>, with no dedicated CVE identifiers assigned, meaning CVE-only patch tracking would miss them. No in-the-wild exploitation has been reported.</p>]]></description>
     </item>
-    <item>
-      <title>Eclipse Adoptium update: secrets rotated and API restored with no evidence of tampered Temurin binaries</title>
-      <link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
-      <guid isPermaLink="false">adoptium-api-restored-secrets-rotated-20261225011024</guid>
-      <pubDate>Fri, 25 Dec 2026 01:10:24 -0800</pubDate>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg" alt=""/></p><p>Following the Dec 24 compromise of two Adoptium bot accounts, <a href="https://x.com/adoptium/status/2136177602809225510">Eclipse Adoptium confirmed the incident</a>, rotated all affected secrets, and temporarily took the Adoptium API offline to verify build systems and Temurin releases. At 1:10 AM PT on Dec 25, <a href="https://x.com/adoptium/status/2136389083517567181">Adoptium announced</a> the API was back online and that integrity checks to date found no evidence of tampering with Eclipse Temurin release binaries, though <a href="https://status.adoptium.net/">status.adoptium.net</a> still showed API/V3/TRSS as major outages during the morning check.</p><p><a href="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html">The Hacker News noted</a> that the leaked marketplace signing key is separate from the GPG key signing Temurin binaries and that the altered Temurin 17 listing kept the original SHA-256 checksum, so checksum-verifying clients would reject external downloads.</p>]]></description>
-    </item>
-</channel>
+    </channel>
 </rss>
