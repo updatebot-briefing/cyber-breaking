@@ -7,8 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 11:15:00 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:10:00 -0800</lastBuildDate>
     <item>
+<title>Italy's CSIRT reports active exploitation of unpatched Windows/Samba SMB signing flaw CVE-2026-126983</title>
+<link>https://www.acn.gov.it/portale/w/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb</link>
+<guid isPermaLink="false">smb-cve-2026-126983-exploited-20261226071532</guid>
+<pubDate>Sat, 26 Dec 2026 07:15:32 -0800</pubDate>
+<enclosure url="https://www.acn.gov.it/portale/documents/20119/1427037/Exploitation_9.webp/537cc3c8-f88c-8b02-cf36-c1c2476fb4bc?version=1.0&amp;t=1798298132644&amp;download=true" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://www.acn.gov.it/portale/documents/20119/1427037/Exploitation_9.webp/537cc3c8-f88c-8b02-cf36-c1c2476fb4bc?version=1.0&amp;t=1798298132644&amp;download=true" alt=""/></p><p>Italy's national cybersecurity agency (ACN / CSIRT Italia) issued alert AL01/261226/CSIRT-ITA on Dec 26 saying it detected active exploitation of CVE-2026-126983 (CVSS 7.4). The flaw is AES-GMAC nonce reuse in SMB 3.1.1 message signing in Windows and Samba. An on-path (man-in-the-middle) attacker can forge signed SMB requests and responses and read or modify the user's files. Microsoft advisory ADV260003 (Dec 23) offers mitigations but no patch, still marks the flaw as not exploited, and it is not in CISA KEV. ACN gave no details on targets or scale.</p><p>Sources: <a href="https://www.acn.gov.it/portale/w/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb">ACN / CSIRT Italia alert</a>, <a href="https://www.rescana.com/post/microsoft-windows-smb-aes-gmac-signing-nonce-reuse-forge-signed-traffic-mitigate-now">Rescana analysis</a></p>]]></description>
+</item>
+<item>
 <title>Bank of Cyprus suspends web banking and Joey app after suspected cyberattack</title>
 <link>https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack</link>
 <guid isPermaLink="false">bank-of-cyprus-suspected-cyberattack-20261227011800</guid>
@@ -417,14 +425,6 @@
       <pubDate>Fri, 25 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://seclists.org/images/oss-sec-img.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://seclists.org/images/oss-sec-img.png" alt=""/></p><p>On Dec 24, 2026 at 21:47 PT, researcher Abhinav Agarwal disclosed on oss-security three wolfSSL client-certificate authentication bypasses (proposed CVSS 9.1 each), reproduced against nginx with ssl_verify_client on, fixed in wolfSSL 5.9.4/5.9.6 but issued without CVEs. Affected ranges span v3.11.0-v5.9.4 depending on flaw, so CVE-based scanners may miss them. Upgrade to wolfSSL 5.9.6 and restart services; no in-the-wild exploitation reported.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major mTLS auth bypasses in widely embedded TLS library, no CVE tracking; below breaking bar, no confirmed exploitation.</p><p><b>Affected:</b> wolfSSL 4.2.0-5.9.4 (client CA stays trusted, fixed 5.9.6); 3.11.0-5.9.2 and 5.2.0-5.9.2 (fixed 5.9.4).</p><p><b>Exploitation evidence:</b> Researcher primary oss-sec post Dec 24 2026 21:47 PT with nginx reproduction; no ITW exploitation reported.</p><p><b>Patch remediation:</b> Upgrade to wolfSSL 5.9.6, rebuild statically linked apps, fully restart services.</p><p><b>Primary source:</b> https://seclists.org/oss-sec/2026/q4/1329</p><p><b>Dedup subject key:</b> wolfssl-client-cert-bypasses-no-cve-20261225</p><p>Source: <a href="https://seclists.org/oss-sec/2026/q4/1329">seclists.org</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Iberia cyberattack exposes passenger data in lost-luggage system breach</title>
-      <link>https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach</link>
-      <guid isPermaLink="false">iberia-lost-luggage-breach-20261225130541</guid>
-      <pubDate>Fri, 25 Dec 2026 08:26:28 -0800</pubDate>
-      <enclosure url="https://images.euronews.com/articles/stories/10/04/84/62/1200x675_cmsv2_c994defc-a858-59b5-9920-0aa20d20c4b5-10048462.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://images.euronews.com/articles/stories/10/04/84/62/1200x675_cmsv2_c994defc-a858-59b5-9920-0aa20d20c4b5-10048462.jpg" alt=""/></p><p>Spanish airline Iberia notified affected travelers starting Christmas Eve that attackers gained unauthorized access to its lost-luggage management system, exposing names, email addresses, phone numbers, passenger IDs, ticket numbers, flight routes, baggage tags, and delivery addresses. Iberia says passwords and payment card details were not compromised and characterizes the incident as small-scale without disclosing a victim count.</p><p>The airline warns affected passengers to watch for targeted phishing using stolen ticket and route details and says it has reported the breach to data protection authorities. Iberia previously disclosed a November 2025 supplier breach and received a 650,000 euro penalty in March 2026 over earlier security shortcomings.</p><p>Source: <a href="https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach">Euronews</a></p>]]></description>
     </item>
     
 </channel>
