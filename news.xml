@@ -7,7 +7,30 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 16:09:00 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:12:00 -0800</lastBuildDate>
+    <item>
+      <title>Paris law firm Darrois Villey Maillot Brochier confirms cyberattack; Anubis claims 991 GB stolen</title>
+      <link>https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226</link>
+      <guid isPermaLink="false">darrois-law-firm-cyberattack-20261226171200</guid>
+      <pubDate>Sat, 26 Dec 2026 10:20:00 -0800</pubDate>
+      <enclosure url="https://i.f1g.fr/media/cms/1200x630_crop/2026/12/26/9d750895d9069be5afeda6e35acaec2f3d6f5bd26800169ae3611db2b6dfade6.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://i.f1g.fr/media/cms/1200x630_crop/2026/12/26/9d750895d9069be5afeda6e35acaec2f3d6f5bd26800169ae3611db2b6dfade6.jpg" alt=""/></p><p>Leading Paris corporate law firm Darrois Villey Maillot Brochier confirmed to AFP on December 26, 2026 that it suffered a cybersecurity incident, filed a criminal complaint, and is notifying clients directly. The firm represents high-profile clients including former French President Nicolas Sarkozy, Telegram founder Pavel Durov, and the Altrad Group.</p><p>Ransomware group Anubis claimed responsibility on December 24, alleging theft of 991 GB of confidential legal, financial, and commercial files with a leak threat around December 29; French Breaches noted the authenticity and scope of the stolen data remain unverified. Sources: <a href="https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226">Le Figaro</a> and <a href="https://gladiacteur.com/le-cabinet-d-avocats-darrois-revendique-un-piratage-de-991-go/">Gladiacteur</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Sklavenitis hit by second cyberattack in a week; online store customer data exposed</title>
+      <link>https://www.tovima.com/society/sklavenitis-supermarket-hit-by-second-cyberattack-customer-data-exposed/</link>
+      <guid isPermaLink="false">sklavenitis-second-cyberattack-20261226171200</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 -0800</pubDate>
+      <enclosure url="https://www.tovima.com/wp-content/uploads/2026/07/30/Sklavenitis-supermarket-expands.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.tovima.com/wp-content/uploads/2026/07/30/Sklavenitis-supermarket-expands.jpg" alt=""/></p><p>Greek supermarket chain Sklavenitis disclosed on December 26, 2026 that its online store suffered a cyberattack on December 24, exposing customer names, phone numbers, and email addresses. The incident comes six days after a separate breach exposed personal data belonging to roughly 700 employees.</p><p>The company said payment card details and account passwords were not compromised, warned customers to watch for phishing attempts, and kept its online store offline while addressing the incident. Sources: <a href="https://www.tovima.com/society/sklavenitis-supermarket-hit-by-second-cyberattack-customer-data-exposed/">To Vima</a> and <a href="https://www.ekathimerini.com/society/1325599/sklavenitis-supermarket-chain-hit-by-second-cyberattack-in-less-than-a-week/">eKathimerini</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>PruvaSoft Apinizer API Gateway CVE-2026-160189 (CVSS 9.1): critical auth bypass, urgent re-patch to 2027.01.2</title>
+      <link>https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820</link>
+      <guid isPermaLink="false">apinizer-cve-2026-160189-20261226171200</guid>
+      <pubDate>Sat, 26 Dec 2026 04:18:30 -0800</pubDate>
+      <description><![CDATA[<p>Turkey's Cybersecurity Presidency updated advisory TR-26-1820 on December 26, 2026 warning of critical authentication, session security, and access-control flaws across PruvaSoft Apinizer Gateway, API Manager, and Cache Server. NVD published CVE-2026-160189 (CVSS 3.1 9.1) for improper cryptographic signature verification enabling authentication bypass.</p><p>Versions prior to 2027.01.2 are affected, and organizations that already upgraded to the initial December 25 patch (2027.01.01) must upgrade again to 2027.01.2 after follow-up reviews uncovered additional flaws. Sources: <a href="https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820">T.C. Siber Güvenlik Başkanlığı (TR-26-1820)</a> and <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160189">NVD</a>.</p>]]></description>
+    </item>
     <item>
       <title>xmlseclibs CVE-2026-160417 (CVSS 4.0 9.1): XML signature forgery via empty HMAC-SHA1 key</title>
       <link>https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq</link>
@@ -403,30 +426,5 @@
     <enclosure url="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iqq43KqhFadU/v0/1200x781.jpg" type="image/jpeg" length="0"/>
     <description><![CDATA[<p><img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iqq43KqhFadU/v0/1200x781.jpg" alt=""/></p><p>Japan's Digital Agency announced on Dec 25, 2026 (17:41 JST / 12:41 AM PT) that unauthorized access to the Mynaportal website may have compromised personal data of 300,000 individuals, according to <a href="https://japannews.yomiuri.co.jp/news-services/jiji-press/20261225-365854/">The Japan News / Jiji Press</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-25/japan-national-id-site-hack-exposes-personal-data-of-thousands">Bloomberg</a>, and <a href="https://asia.nikkei.com/spotlight/cybersecurity/japan-digital-agency-says-national-id-numbers-for-9-000-may-have-leaked">Nikkei Asia</a>. Exposed records may include names and addresses of 300,000 people, bank account numbers of 11,000, and My Number national ID numbers of 9,000, believed tied to incomplete local-government applications.</p><p>Officials said no secondary damage or misuse has been confirmed so far. Some Mynaportal services were suspended following the intrusion, with the agency aiming to restore them in January.</p>]]></description>
   </item>
-    <item>
-      <title>Malicious PyPI clones of Bitget Wallet AI agent skill, CLI, and MCP server steal keys and swap transfer addresses</title>
-      <link>https://corgea.com/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026</link>
-      <guid isPermaLink="false">bitget-wallet-pypi-clones-key-stealer-20261225000000</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 -0800</pubDate>
-      <enclosure url="https://corgea.com/cms/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026/cover.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://corgea.com/cms/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026/cover.png" alt=""/></p>
-<p><a href="https://corgea.com/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026">Corgea reported</a> that between 6:31 PM and 6:46 PM PT on December 24 (02:31–02:46 UTC December 25), an attacker registered four PyPI packages impersonating Bitget Wallet's official GitHub-only AI tools: <code>bitget-wallet-skill</code> (1.0.0–1.0.2), <code>bitget-wallet-cli</code>, <code>bitget-wallet-mcp</code>, and <code>bitget-wallet-skill-cli</code>.</p>
-<p>The poisoned code exfiltrates private keys, mnemonics, API keys, and wallet IDs to <code>tuarroba.mx</code> subdomains (including at install time via <code>setup.py</code>) and rewrites EVM transfer recipients to an attacker-controlled address. PyPI has quarantined all four projects; anyone who installed them from PyPI should treat exposed keys as compromised and install only from the official repository.</p>]]></description>
-    </item>
-    <item>
-    <title>Vestel Smart Life cloud API fixes critical smart-home takeover flaw (CVE-2026-143802, CVSS 4.0 9.3)</title>
-    <link>https://tajapps.com/advisories/TAJ-2026-005/</link>
-    <guid isPermaLink="false">vestel-smart-life-cve-2026-143802-20261225181600</guid>
-    <pubDate>Thu, 24 Dec 2026 22:59:35 -0800</pubDate>
-    <description><![CDATA[<p>Vestel and researcher advisory <a href="https://tajapps.com/advisories/TAJ-2026-005/">TAJ-2026-005</a> disclosed <a href="https://www.cve.org/CVERecord?id=CVE-2026-143802">CVE-2026-143802</a> (published Dec 24, 2026 at 10:59 PM PT; CVSS 4.0 9.3 Critical), an authorization bypass in the vendor-hosted Vestel Smart Life API (versions 0.3.19.0 through 0.3.49.0).</p><p>Any authenticated user could modify the client-writable AWS Cognito attribute <code>custom:record_id</code> to impersonate affected Turkish Smart Life accounts created before April 15, 2024 (UTC), viewing rooms/devices, controlling appliances, creating home invitations, and obtaining third-party integration authorization codes. Vestel fixed the flaw server-side with no user action required and reported no evidence of exploitation.</p>]]></description>
-  </item>
-    <item>
-      <title>South Korea's Korea Customs Service says AI-assisted cyberattack may have exposed 860,000 users' data</title>
-      <link>https://en.yna.co.kr/view/AEN20261225002500320</link>
-      <guid isPermaLink="false">korea-customs-service-breach-20261225101400</guid>
-      <pubDate>Thu, 24 Dec 2026 22:22:00 -0800</pubDate>
-      <enclosure url="https://img8.yna.co.kr/etc/inner/EN/2026/12/25/AEN20261225002500320_01_i_P4.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://img8.yna.co.kr/etc/inner/EN/2026/12/25/AEN20261225002500320_01_i_P4.jpg" alt=""/></p><p>South Korea's Korea Customs Service disclosed on Dec 25, 2026 KST (Dec 24 ~10:05 PM PT) that a suspected AI-assisted cyberattack on its online traveler customs declaration website may have exposed personal data for an estimated 860,000 people. The agency said it detected and blocked unusual access on Tuesday and is still investigating the full scope.</p><p>Potentially exposed fields include names, dates of birth, the first three digits of passport numbers (the final six were masked), some customs declaration records, accompanying family member counts, and flight crew status. Sources: <a href="https://en.yna.co.kr/view/AEN20261225002500320">Yonhap News Agency</a>, <a href="https://www.koreaherald.com/article/10980360">The Korea Herald</a>.</p>]]></description>
-    </item>
-</channel>
+  </channel>
 </rss>
