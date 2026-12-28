@@ -7,8 +7,23 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 09:16:01 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:09:14 -0800</lastBuildDate>
     <item>
+  <title>Ansible Galaxy taken offline after attacker exploited zero-day to breach registry production infrastructure</title>
+  <link>https://lava.security/blog/ansible-galaxy-compromise</link>
+  <guid isPermaLink="false">ansible-galaxy-registry-breach-20261228100100</guid>
+  <pubDate>Mon, 28 Dec 2026 10:01:00 -0800</pubDate>
+  <enclosure url="https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format" type="image/jpeg" length="0"/>
+  <description><![CDATA[<p><img src="https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format" alt=""/></p><p>Lava says an attacker exploited a zero-day on Dec 7, 2026 to compromise Ansible Galaxy's production infrastructure, raising the risk of malicious updates to trusted collections. Lava found and reported it to Red Hat on Dec 26, and Galaxy has been offline since. On Dec 28 the Ansible Community team publicly confirmed a security incident and said the site stays offline during the investigation. Tampered collections are not confirmed yet; anyone who pulled collections since Dec 7, directly or via a mirror or cache, should verify their integrity.</p><p>Sources: <a href="https://lava.security/blog/ansible-galaxy-compromise">Lava</a>, <a href="https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041">Ansible Forum</a></p>]]></description>
+</item>
+<item>
+  <title>XWiki CVE-2026-160819 (9.3): guests can run code via default WikiManager.CreateWiki page</title>
+  <link>https://hol.org/blog/xwiki-createwiki-unauthenticated-rce</link>
+  <guid isPermaLink="false">xwiki-cve-2026-160819-unauth-rce-20261228100000</guid>
+  <pubDate>Mon, 28 Dec 2026 10:00:00 -0800</pubDate>
+  <description><![CDATA[<p>XWiki published an advisory on Dec 28, 2026 for CVE-2026-160819 (GHSA-4q5f-cqm8-gc83, CVSS 9.3): the WikiManager.CreateWiki page, reachable by unauthenticated guests in default installs, lets anyone execute code on the server. Fixes are in XWiki 16.10.18, 17.10.9 and 18.4.0-rc-1; instances that never create wikis can delete the page. No in-the-wild exploitation has been reported so far.</p><p>Source: <a href="https://hol.org/blog/xwiki-createwiki-unauthenticated-rce">HOL write-up</a></p>]]></description>
+</item>
+<item>
       <title><![CDATA[Cacti CVE-scored 9.8 auth bypass lets unauthenticated attackers create admin accounts on some nginx/PHP-FPM setups (PoC public, no fix)]]></title>
       <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
       <guid isPermaLink="false">cacti-nginx-auth-bypass-20261228090719</guid>
@@ -413,36 +428,5 @@
     <enclosure url="https://live-production.wcms.abc-cdn.net.au/c7eeba3776a8a75e1b408ed4495d4311?impolicy=wcms_watermark_news&amp;cropH=1080&amp;cropW=1920&amp;xPos=0&amp;yPos=0&amp;width=862&amp;height=485&amp;imformat=generic" type="image/jpeg" length="0" />
     <description><![CDATA[<p><img src="https://live-production.wcms.abc-cdn.net.au/c7eeba3776a8a75e1b408ed4495d4311?impolicy=wcms_watermark_news&amp;cropH=1080&amp;cropW=1920&amp;xPos=0&amp;yPos=0&amp;width=862&amp;height=485&amp;imformat=generic" alt=""/></p><p>Electrolux Group disabled online payment gateways across five Australian e-commerce websites after researchers confirmed live credit-card skimming code targeting Electrolux Australia, Westinghouse, AEG Australia, Beefeater BBQ, and Unilux, according to <a href="https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006">ABC News Australia</a> and <a href="https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks">The Guardian</a>.</p><p>Cybersecurity firm Dvuln verified that the malicious script remained live on Dec 25 (AEDT) and had been active on the Westinghouse storefront since at least Nov 30, connecting to an attacker-controlled server during checkout. Electrolux is investigating whether customer payment data was compromised.</p>]]></description>
   </item>
-    <item>
-    <title>Docusnap Server deserialization flaw enables unauthenticated RCE (CVE-2026-108172, CVSS 9.6)</title>
-    <link>https://blog.redteam-pentesting.de/2026/docusnap-deserialization/</link>
-    <guid isPermaLink="false">docusnap-rce-cve-2026-108172-20261225161111</guid>
-    <pubDate>Fri, 25 Dec 2026 14:41:15 -0800</pubDate>
-    <enclosure url="https://blog.redteam-pentesting.de/2026/docusnap-deserialization/banner2.png" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p><img src="https://blog.redteam-pentesting.de/2026/docusnap-deserialization/banner2.png" alt=""/></p><p><a href="https://www.cve.org/CVERecord?id=CVE-2026-108172">CVE-2026-108172</a> was published on Dec 25, 2026 at 2:41 PM PT for a critical remote code execution flaw (CVSS 3.1 9.6) in Docusnap Server. Insecure JSON deserialization during discovery-client snapshot processing combined with a static salt for discovery-client passwords lets unauthenticated attackers with network access to the Docusnap HTTPS API execute arbitrary system commands.</p><p><a href="https://www.redteam-pentesting.de/advisories/rt-sa-2026-002">RedTeam Pentesting's advisory (RT-SA-2026-002)</a> and <a href="https://blog.redteam-pentesting.de/2026/docusnap-deserialization/">technical write-up</a> list fixed versions 14.0.2895.26300 and 15.0.517.26300, while the MITRE CVE record cites Docusnap 15 prior to 15.0.528.26302; the vendor's <a href="https://www.docusnap.com/de/on-premises/docs/release-notes/2026-10-27/">October 2026 release notes</a> and <a href="https://www.docusnap.com/en/on-premises/download">download page</a> provide updates.</p>]]></description>
-  </item>
-    <item>
-      <title>INTERPOL-led Operation HAECHI VII seizes ~$142M and identifies 5,760 cyber-fraud suspects</title>
-      <link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
-      <guid isPermaLink="false">interpol-haechi-vii-142m-20261225141054</guid>
-      <pubDate>Fri, 25 Dec 2026 14:10:54 -0800</pubDate>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png" alt=""/></p><p>INTERPOL announced provisional results from Operation HAECHI VII (July–November 2026), a five-month effort across 48 jurisdictions targeting voice phishing, romance scams, online sextortion, investment fraud, illegal online gambling laundering, BEC fraud, and e-commerce fraud. Authorities identified 5,760 suspects, blocked roughly 163,000 bank accounts, froze 50 virtual asset wallets, and seized about $142 million ($132 million in fiat, $8 million in virtual assets, and $2 million in physical assets). Highlights included Palau freezing roughly $1.6 million in stablecoins and Cambodia recovering close to $13 million via I-GRIP after a BEC scam against a Singaporean company.</p><p>Sources: <a href="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html">The Hacker News</a>, <a href="https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets">INTERPOL</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Springer Nature platforms including Nature.com and SpringerLink hit by global 503 outage amid cybersecurity probe</title>
-      <link>https://www.the-geyser.com/http-503-at-springer-nature/</link>
-      <guid isPermaLink="false">springer-nature-cyber-outage-20261225140830</guid>
-      <pubDate>Fri, 25 Dec 2026 14:08:30 -0800</pubDate>
-      <enclosure url="https://storage.ghost.io/c/1a/b9/1ab97af1-2e61-435d-92ab-17aad24cb4ad/content/images/2026/12/Screenshot-2026-12-25-at-10-44-05-Springer-Nature.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://storage.ghost.io/c/1a/b9/1ab97af1-2e61-435d-92ab-17aad24cb4ad/content/images/2026/12/Screenshot-2026-12-25-at-10-44-05-Springer-Nature.png" alt=""/></p><p>Academic publisher Springer Nature's major platforms, including Nature.com and SpringerLink, have been returning HTTP 503 errors worldwide since Christmas Eve (Dec 24), preventing university libraries and researchers from accessing subscription and open-access journals and e-books. Checks at roughly 2:08 PM PT on Dec 25 confirmed HTTP 503 responses on springernature.com and nature.com and an HTTP 500 error on status.springernature.com.</p><p>On Dec 25, Springer Nature acknowledged in a LinkedIn update cited by researchers and librarians that it is investigating a cybersecurity incident with external cybersecurity specialists to determine its scope. No restoration timeline has been publicly provided yet.</p><p>Sources: <a href="https://www.the-geyser.com/http-503-at-springer-nature/">The Geyser</a>, <a href="https://www.kulib.kyoto-u.ac.jp/bulletin/1410514">Kyoto University Library</a></p>]]></description>
-    </item>
-    <item>
-    <title>Foodstuffs NZ keeps New World and PAK'nSAVE online shopping offline into Boxing Day after cyber incident</title>
-    <link>https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update</link>
-    <guid isPermaLink="false">foodstuffs-nz-outage-update-20261225161111</guid>
-    <pubDate>Fri, 25 Dec 2026 13:15:00 -0800</pubDate>
-    <description><![CDATA[<p>New Zealand supermarket cooperative Foodstuffs updated customers on Boxing Day (<a href="https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update">Foodstuffs Newsroom</a>, 1:15 PM PT Dec 25 / 10:15 AM NZDT Dec 26) that New World, PAK'nSAVE, and Four Square online shopping remains offline after the company detected malicious activity attempting to access its digital systems on Christmas Eve.</p><p>Physical stores remain open with checkouts and grocery supply chains operating normally, though a small number of home-delivery orders placed before 4 PM NZDT on Christmas Eve cannot currently be fulfilled. Separate <a href="https://hol.org/blog/foodstuffs-nz-christmas-eve-attacks">reporting from HOL Blog</a> notes Foodstuffs says no customer data was accessed, while Coastguard New Zealand and Kernel disclosed separate unauthorized-access incidents the same day.</p>]]></description>
-  </item>
-  </channel>
+</channel>
 </rss>
