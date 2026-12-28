@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 09:07:19 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:15:23 -0800</lastBuildDate>
     <item>
       <title><![CDATA[Cacti CVE-scored 9.8 auth bypass lets unauthenticated attackers create admin accounts on some nginx/PHP-FPM setups (PoC public, no fix)]]></title>
       <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
@@ -23,6 +23,14 @@
       <pubDate>Mon, 28 Dec 2026 09:07:19 -0800</pubDate>
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg" alt=""/></p><p>StepSecurity found that attackers uploaded nine malicious versions (1.1.5 to 1.1.13) of the AdalFlow LLM prompt-optimization library to PyPI on Dec 24, 2026, along with poisoned adalflow-runtime and adalflow-common packages. Importing the package pulls a second-stage stealer that harvests AI API keys, cloud credentials, SSH keys and other developer secrets.</p><p>The last clean version is 1.1.4, and PyPI has quarantined the packages. How the attackers got publishing access is unknown. Source: <a href="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">The Hacker News</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Krakow City Hall confirmed a cyberattack on Dec 23-24, 2026 and, with CSIRT NASK, disconnected its IT infrastructure from the internet; as of Dec 28…</title>
+      <link>https://polandinsight.com/krakow-cyberattack-municipal-services-disruption/</link>
+      <guid isPermaLink="false">krakow-city-hall-cyberattack-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://cdn.polandinsight.com/2026/07/krakow.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://cdn.polandinsight.com/2026/07/krakow.webp" alt=""/></p><p>Krakow City Hall confirmed a cyberattack on Dec 23-24, 2026 and, with CSIRT NASK, disconnected its IT infrastructure from the internet; as of Dec 28, 2026 PT most e-services, documents/certificates, cash-desk payments, email/phones and the mKrakow parking/transit app remain disrupted. The city says most systems are technically operational, found no encryption/mass data destruction, and cannot rule out residents' personal data involvement; no restoration date or attribution announced.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant municipal cyberattack with multi-day service disruption, reported/updated Dec 28; below breaking bar.</p><p><b>Affected:</b> Krakow City Hall services and mKrakow app users</p><p><b>Exploitation:</b> City-confirmed attack Dec 23-24, 2026; entry/actor unknown</p><p><b>Patch:</b> Infrastructure disconnected with CSIRT NASK; phased restoration, no date</p><p><b>Primary source:</b> https://polandinsight.com/krakow-cyberattack-municipal-services-disruption/</p><p><b>Dedup subject key:</b> krakow-city-hall-cyberattack-20261223</p><p>Source: <a href="https://polandinsight.com/krakow-cyberattack-municipal-services-disruption/">polandinsight.com</a>.</p>]]></description>
     </item>
     <item>
 <title>Japan's Mynaportal national ID portal hack may have leaked data on 300,000 people, including 9,000 My Numbers</title>
