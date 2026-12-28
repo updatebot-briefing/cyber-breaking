@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 17:02:59 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:09:48 -0800</lastBuildDate>
+    <item>
+      <title>Halo2Shell: public unauthenticated RCE exploit for HaloPSA forces Halo to take hosted clients offline</title>
+      <link>https://www.huntress.com/blog/halo2shell-halopsa</link>
+      <guid isPermaLink="false">halo2shell-halopsa-rce-20261227181000</guid>
+      <pubDate>Sun, 27 Dec 2026 18:10:00 -0800</pubDate>
+      <enclosure url="https://images.huntress.com/asset/file/266936e4b61b4dd6821599adf741b9db" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://images.huntress.com/asset/file/266936e4b61b4dd6821599adf741b9db" alt=""/></p><p>On December 27, 2026, an independent researcher published a proof-of-concept exploit chain called "Halo2Shell" for HaloPSA, the ticketing and billing platform many MSPs use. It needs no login and reaches Windows SYSTEM on the server. The researcher rates it 9.8 against HaloPSA 2.250.112, and no CVE has been assigned.</p><p>Halo took all hosted clients offline as a precaution and says it has patched the zero-day, but hosted instances were still offline and an on-prem fix was still pending. Huntress has not seen exploitation so far. It found about 56 likely HaloPSA servers running its agent and notified those partners. It advises keeping on-prem servers offline and hunting /api/auth/login logs.</p><p>Sources: <a href="https://www.huntress.com/blog/halo2shell-halopsa">Huntress Rapid Response</a>, <a href="https://x.com/HuntressLabs/status/2137346092534579378">Huntress on X</a>, <a href="https://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell">Researcher PoC (GitHub)</a></p>]]></description>
+    </item>
     <item>
       <title>Mistral AI discloses November breach of Vibe coding sandboxes</title>
       <link>https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says</link>
@@ -417,14 +425,6 @@
       <pubDate>Fri, 25 Dec 2026 09:35:40 -0800</pubDate>
       <enclosure url="https://securityaffairs.com/wp-content/uploads/2026/12/image-47.png" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://securityaffairs.com/wp-content/uploads/2026/12/image-47.png" alt=""/></p><p>Italian payments group Nexi disclosed that unauthorized access detected on Dec 10, 2026 resulted in the theft of payment transaction data, including card details, a limited number of CVV security codes, and fewer contact records. Nexi says the breach affects a small fraction of cards, strong customer authentication mitigates unauthorized transactions where required, and Italy's data protection authority and card networks have been notified. Italy's Il Sole 24 Ore reported roughly 42,000 transactions were impacted, though Nexi's own notice did not state a figure.</p><p>Sources: <a href="https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html">SecurityAffairs</a>, <a href="https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali">Nexi notice</a>, <a href="https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC">Il Sole 24 Ore</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>ZeroTier disclosed on Dec 24, 2026 (evening ET) that unauthorized access Dec 18-22, 2026, detected Dec 21, reached its internal network, databases…</title>
-      <link>https://cyberinsider.com/zerotier-data-breach-network-security/</link>
-      <guid isPermaLink="false">zerotier-breach-controller-keys-20261225</guid>
-      <pubDate>Fri, 25 Dec 2026 09:01:00 -0800</pubDate>
-      <enclosure url="https://cyberinsider.com/wp-content/uploads/2026/12/ZeroTier-confirms-data-breach-urges-users-to-recreate-their-networks.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://cyberinsider.com/wp-content/uploads/2026/12/ZeroTier-confirms-data-breach-urges-users-to-recreate-their-networks.png" alt=""/></p><p>ZeroTier disclosed on Dec 24, 2026 (evening ET) that unauthorized access Dec 18-22, 2026, detected Dec 21, reached its internal network, databases, limited billing data and potentially code repositories, and may have exposed ZeroTier-hosted controller keys. ZeroTier cannot confirm key access and has no evidence of misuse, but urges users to recreate networks (new networks use new keys), migrate devices and reset MFA. Traffic remains end-to-end encrypted.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach of virtual networking provider with possible hosted controller key exposure; below breaking bar, no confirmed misuse or mass exploitation.</p><p><b>Affected:</b> Legacy/New Central Dashboard, Controller Pool, Identity Management; hosted-controller networks created before notice.</p><p><b>Exploitation evidence:</b> ZeroTier status notice Dec 24 2026 evening ET: access Dec 18-22, detected Dec 21; credentials/keys rotated, vulns patched, new servers deployed.</p><p><b>Patch remediation:</b> Recreate ZeroTier networks and migrate devices, reset MFA, monitor for unexpected devices/admins/settings.</p><p><b>Primary source:</b> https://cyberinsider.com/zerotier-data-breach-network-security/</p><p><b>Dedup subject key:</b> zerotier-breach-controller-keys-20261225</p><p>Source: <a href="https://cyberinsider.com/zerotier-data-breach-network-security/">cyberinsider.com</a>.</p>]]></description>
     </item>
     
 </channel>
