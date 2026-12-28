@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 12:02:27 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:15:22 -0800</lastBuildDate>
     <item>
   <title>HaloPSA Halo2Shell now exploited in the wild; Halo urges self-hosted customers to go offline and patch</title>
   <link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
@@ -22,6 +22,13 @@
   <pubDate>Mon, 28 Dec 2026 12:04:00 -0800</pubDate>
   <description><![CDATA[<p>CISA's KEV catalog moved to version 2026.12.28 (1870 entries) with three actively exploited flaws, all due Dec 31, 2026: CVE-2026-152654 in SonicWall SMA1000 (unauthenticated auth bypass in the management console REST API that exposes appliance configuration), CVE-2026-139968 in Six Apart Movable Type (unauthenticated Perl code injection), and CVE-2026-155261 in Rocket Terminal Emulator Web Edition (missing auth lets attackers use it as a TCP proxy). Ransomware use is listed as unknown for all three.</p><p>Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a></p>]]></description>
 </item>
+    <item>
+      <title>CISA added CVE-2026-139968 to its Known Exploited Vulnerabilities catalog on Dec 28, 2026 PT, with a Dec 31, 2026 federal deadline</title>
+      <link>https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">cisa-kev-movable-type-cve-2026-139968-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 12:01:00 -0800</pubDate>
+      <description><![CDATA[<p>CISA added CVE-2026-139968 to its Known Exploited Vulnerabilities catalog on Dec 28, 2026 PT, with a Dec 31, 2026 federal deadline. The Six Apart Movable Type Listing Framework code-injection flaw (CVSS 9.8 v3 / 9.3 v4) lets a remote unauthenticated attacker run arbitrary Perl code via mt.cgi/mt-data-api.cgi; Six Apart confirmed observed attacks on Dec 24, 2026. Upgrade to Movable Type 9.3.3, 9.0.13 or 8.8.9 (Premium 9.3.3/9.0.13/2.21), or disable mt-data-api.cgi and restrict access to trusted IPs, and hunt logs for prior compromise.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> KEV addition is material new development after Dec 24 exploitation report; exploited unauthenticated RCE below breaking bar (no mass/worm evidence).</p><p><b>Affected:</b> Movable Type 9.3.2 and earlier, 9.0.12 and earlier, 8.8.8 and earlier incl. Advanced/Premium and EOL 5.1+; Cloud patched Dec 22</p><p><b>Exploitation:</b> Six Apart observed attacks Dec 24, 2026; CISA KEV added Dec 28, 2026, due Dec 31</p><p><b>Patch:</b> 9.3.3 / 9.0.13 / 8.8.9 (Premium 9.3.3/9.0.13/2.21); workaround disable mt-data-api.cgi, restrict mt.cgi to trusted IPs</p><p><b>Primary source:</b> https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog</p><p><b>Dedup subject key:</b> cve-2026-139968-movable-type-kev-add</p><p>Source: <a href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog">cisa.gov</a>.</p>]]></description>
+    </item>
 <item>
   <title>Ansible Galaxy taken offline after attacker exploited zero-day to breach registry production infrastructure</title>
   <link>https://lava.security/blog/ansible-galaxy-compromise</link>
