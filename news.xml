@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 09:15:23 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:16:01 -0800</lastBuildDate>
     <item>
       <title><![CDATA[Cacti CVE-scored 9.8 auth bypass lets unauthenticated attackers create admin accounts on some nginx/PHP-FPM setups (PoC public, no fix)]]></title>
       <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
@@ -31,6 +31,14 @@
       <pubDate>Mon, 28 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://cdn.polandinsight.com/2026/07/krakow.webp" type="image/webp" length="0"/>
       <description><![CDATA[<p><img src="https://cdn.polandinsight.com/2026/07/krakow.webp" alt=""/></p><p>Krakow City Hall confirmed a cyberattack on Dec 23-24, 2026 and, with CSIRT NASK, disconnected its IT infrastructure from the internet; as of Dec 28, 2026 PT most e-services, documents/certificates, cash-desk payments, email/phones and the mKrakow parking/transit app remain disrupted. The city says most systems are technically operational, found no encryption/mass data destruction, and cannot rule out residents' personal data involvement; no restoration date or attribution announced.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant municipal cyberattack with multi-day service disruption, reported/updated Dec 28; below breaking bar.</p><p><b>Affected:</b> Krakow City Hall services and mKrakow app users</p><p><b>Exploitation:</b> City-confirmed attack Dec 23-24, 2026; entry/actor unknown</p><p><b>Patch:</b> Infrastructure disconnected with CSIRT NASK; phased restoration, no date</p><p><b>Primary source:</b> https://polandinsight.com/krakow-cyberattack-municipal-services-disruption/</p><p><b>Dedup subject key:</b> krakow-city-hall-cyberattack-20261223</p><p>Source: <a href="https://polandinsight.com/krakow-cyberattack-municipal-services-disruption/">polandinsight.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>The Vim project disclosed CVE-2026-160591 (CVSS 8.5) on Dec 27, 2026 PT: opening a crafted text file in terminal Vim before patch 9.2.1608 on…</title>
+      <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
+      <guid isPermaLink="false">vim-cve-2026-160591-modeline-rce-20261228</guid>
+      <pubDate>Mon, 28 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1700-nu-rw-lo-l85-e365/vim-linux.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1700-nu-rw-lo-l85-e365/vim-linux.jpg" alt=""/></p><p>The Vim project disclosed CVE-2026-160591 (CVSS 8.5) on Dec 27, 2026 PT: opening a crafted text file in terminal Vim before patch 9.2.1608 on Unix-like systems can run OS commands as the user, bypassing strict modeline checks via terminal key codes; gVim is not affected. It is the high-severity item in a six-fix batch through 9.2.1611, with public PoCs and no reported exploitation as of Dec 28, 2026 PT. Update to 9.2.1611 or a patched distro build; set nomodeline as a stopgap.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major patch for ubiquitous editor, crafted-file command execution, public PoC; user interaction required, no exploitation, below breaking bar.</p><p><b>Affected:</b> Terminal Vim before 9.2.1608 on Unix-like systems; batch through 9.2.1611</p><p><b>Exploitation:</b> None reported as of Dec 28, 2026; public PoCs</p><p><b>Patch:</b> Vim 9.2.1611+ or patched distro package; set nomodeline stopgap (tags-file route remains)</p><p><b>Primary source:</b> https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</p><p><b>Dedup subject key:</b> vim-cve-2026-160591-20261227</p><p>Source: <a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html">thehackernews.com</a>.</p>]]></description>
     </item>
     <item>
 <title>Japan's Mynaportal national ID portal hack may have leaked data on 300,000 people, including 9,000 My Numbers</title>
