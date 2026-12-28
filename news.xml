@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 19:02:20 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:15:13 -0800</lastBuildDate>
     <item>
 <title>Japan's Mynaportal national ID portal hack may have leaked data on 300,000 people, including 9,000 My Numbers</title>
 <link>https://mainichi.jp/english/articles/20261225/p2g/00m/0na/026000c</link>
@@ -16,6 +16,14 @@
 <enclosure url="https://cdn.mainichi.jp/vol1/2026/12/25/20261225p2g00m0na025000p/0c10.jpg?1" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://cdn.mainichi.jp/vol1/2026/12/25/20261225p2g00m0na025000p/0c10.jpg?1" alt=""/></p><p>Japan's Digital Agency said on Dec 25, 2026 that unauthorized access to the Mynaportal electronic application system (one-stop services such as corporate incorporation) may have leaked personal information of about 300,000 people, including roughly 9,000 My Number national ID numbers and about 11,000 bank account numbers. The intrusion was detected Saturday, Dec 19; external communications were blocked and the system suspended, taking some services such as address-change filings offline. No misuse has been reported so far.</p><p>Sources: <a href="https://mainichi.jp/english/articles/20261225/p2g/00m/0na/026000c">The Mainichi</a>, <a href="https://asia.nikkei.com/spotlight/cybersecurity/japan-digital-agency-says-national-id-numbers-for-9-000-may-have-leaked">Nikkei Asia</a>, <a href="https://www.digital.go.jp/en/press/20261225_01">Digital Agency notice</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin">Bloomberg (Asia holiday attacks)</a></p>]]></description>
 </item>
+    <item>
+      <title>Blackboard confirmed on Dec 27, 2026 that its global LMS outage, begun Dec 26 at 04:47 EST, involved unauthorized access affecting a limited number…</title>
+      <link>https://status.blackboard.com/incidents/c35ypdd8l8zq</link>
+      <guid isPermaLink="false">blackboard-unauthorized-access-restoration-20261227</guid>
+      <pubDate>Sun, 27 Dec 2026 19:01:00 -0800</pubDate>
+      <enclosure url="https://dka575ofm4ao0.cloudfront.net/assets/logos/favicon-2b86ed00cfa6258307d4a3d0c482fd733c7973f82de213143b24fc062c540367.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://dka575ofm4ao0.cloudfront.net/assets/logos/favicon-2b86ed00cfa6258307d4a3d0c482fd733c7973f82de213143b24fc062c540367.png" alt=""/></p><p>Blackboard confirmed on Dec 27, 2026 that its global LMS outage, begun Dec 26 at 04:47 EST, involved unauthorized access affecting a limited number of directly affected customers, with vulnerabilities remediated during ~35 hours offline. Restoration began Dec 27 at 19:00 EST (16:00 PST), Stage/Test first then Production, with services expected back over 24-36 hours and a SAML signed-assertion update included; some customers must change configuration before access returns.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material scope change: vendor confirmed unauthorized access and limited directly affected customers, plus restoration start, after Dec 26 outage-only report already in downstream feed.</p><p><b>Affected:</b> Blackboard LMS SaaS customers globally; limited number directly affected per vendor</p><p><b>Exploitation evidence:</b> Vendor-confirmed unauthorized access; root cause/data types not disclosed on status page</p><p><b>Patch remediation:</b> Vulnerabilities remediated; restoration 24-36h from Dec 27 19:00 EST; SAML signed assertion update included; some customers need config changes</p><p><b>Primary source:</b> https://status.blackboard.com/incidents/c35ypdd8l8zq</p><p><b>Dedup subject key:</b> blackboard-lms-global-outage-20261226</p><p>Source: <a href="https://status.blackboard.com/incidents/c35ypdd8l8zq">status.blackboard.com</a>.</p>]]></description>
+    </item>
 <item>
       <title>Halo2Shell: public unauthenticated RCE exploit for HaloPSA forces Halo to take hosted clients offline</title>
       <link>https://www.huntress.com/blog/halo2shell-halopsa</link>
@@ -32,22 +40,6 @@
       <enclosure url="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ilKnP8h85YkQ/v1/1200x805.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ilKnP8h85YkQ/v1/1200x805.jpg" alt=""/></p><p>French AI company Mistral has disclosed that an unauthorized party got into a small number of its Vibe cloud coding sandboxes on November 3 and 4, 2026. Code, files, credentials and session histories stored in those sandboxes may have been exposed.</p><p>Mistral says it contained the intrusion within hours, revoked the stolen credentials and shut down the affected sandboxes. It notified affected users on December 24, about 50 days later, and told them to rotate any API keys or secrets they had stored there.</p><p>Sources: <a href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says">Bloomberg</a>, <a href="https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227">Le Figaro</a>, <a href="https://www.ainewstoday.net/mistral-confirms-vibe-intrusion-and-cannot-say-what-data-was-copied">AI News Today</a></p>]]></description>
     </item>
-    <item>
-<title>Italy's CSIRT reports active exploitation of unpatched Windows/Samba SMB signing flaw CVE-2026-126983</title>
-<link>https://www.acn.gov.it/portale/w/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb</link>
-<guid isPermaLink="false">smb-cve-2026-126983-exploited-20261226071532</guid>
-<pubDate>Sat, 26 Dec 2026 07:15:32 -0800</pubDate>
-<enclosure url="https://www.acn.gov.it/portale/documents/20119/1427037/Exploitation_9.webp/537cc3c8-f88c-8b02-cf36-c1c2476fb4bc?version=1.0&amp;t=1798298132644&amp;download=true" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://www.acn.gov.it/portale/documents/20119/1427037/Exploitation_9.webp/537cc3c8-f88c-8b02-cf36-c1c2476fb4bc?version=1.0&amp;t=1798298132644&amp;download=true" alt=""/></p><p>Italy's national cybersecurity agency (ACN / CSIRT Italia) issued alert AL01/261226/CSIRT-ITA on Dec 26 saying it detected active exploitation of CVE-2026-126983 (CVSS 7.4). The flaw is AES-GMAC nonce reuse in SMB 3.1.1 message signing in Windows and Samba. An on-path (man-in-the-middle) attacker can forge signed SMB requests and responses and read or modify the user's files. Microsoft advisory ADV260003 (Dec 23) offers mitigations but no patch, still marks the flaw as not exploited, and it is not in CISA KEV. ACN gave no details on targets or scale.</p><p>Sources: <a href="https://www.acn.gov.it/portale/w/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb">ACN / CSIRT Italia alert</a>, <a href="https://www.rescana.com/post/microsoft-windows-smb-aes-gmac-signing-nonce-reuse-forge-signed-traffic-mitigate-now">Rescana analysis</a></p>]]></description>
-</item>
-<item>
-<title>Bank of Cyprus suspends web banking and Joey app after suspected cyberattack</title>
-<link>https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack</link>
-<guid isPermaLink="false">bank-of-cyprus-suspected-cyberattack-20261227011800</guid>
-<pubDate>Sun, 27 Dec 2026 01:18:00 -0800</pubDate>
-<enclosure url="https://cyprus-mail.com/wp-content/uploads/2025/09/the-bank-of-cyprus-BoC-image-credit-Kyriacos-Nicolaou-1.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://cyprus-mail.com/wp-content/uploads/2025/09/the-bank-of-cyprus-BoC-image-credit-Kyriacos-Nicolaou-1.jpg" alt=""/></p><p>Bank of Cyprus, the island's largest lender (about €30 billion in assets), temporarily suspended Web Banking, the Joey app and several insurance portals (myGenikes, myEurolife) on Dec 27 after detecting suspicious activity possibly tied to a cyberattack. The bank says the incident was contained, with no indication so far of personal-data leakage or unauthorized transactions. The mobile banking app and cards keep working, and restoration awaits security checks.</p><p>Source: <a href="https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack">Cyprus Mail</a></p>]]></description>
-</item>
 <item>
       <title>ZeroTier said in a Dec 26, 2026 7:00 PM PT (Dec 27 03:00 UTC) status update that initial root-cause analysis points to a previously unknown zero-day…</title>
       <link>https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach</link>
@@ -86,6 +78,14 @@
 <pubDate>Sun, 27 Dec 2026 08:40:00 -0800</pubDate>
 <enclosure url="https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg" type="image/jpeg" length="0"/>
 <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg" alt=""/></p><p>Vodafone confirmed that an unauthorized third party accessed its systems, exposing personal information, bank account details, and partial payment card data for fewer than 25,000 UK customers. The company says it discovered the access on December 22, 2026, took the affected systems offline right away, and has notified affected customers directly.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">BleepingComputer</a></p>]]></description>
+</item>
+<item>
+<title>Bank of Cyprus suspends web banking and Joey app after suspected cyberattack</title>
+<link>https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack</link>
+<guid isPermaLink="false">bank-of-cyprus-suspected-cyberattack-20261227011800</guid>
+<pubDate>Sun, 27 Dec 2026 01:18:00 -0800</pubDate>
+<enclosure url="https://cyprus-mail.com/wp-content/uploads/2025/09/the-bank-of-cyprus-BoC-image-credit-Kyriacos-Nicolaou-1.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://cyprus-mail.com/wp-content/uploads/2025/09/the-bank-of-cyprus-BoC-image-credit-Kyriacos-Nicolaou-1.jpg" alt=""/></p><p>Bank of Cyprus, the island's largest lender (about €30 billion in assets), temporarily suspended Web Banking, the Joey app and several insurance portals (myGenikes, myEurolife) on Dec 27 after detecting suspicious activity possibly tied to a cyberattack. The bank says the incident was contained, with no indication so far of personal-data leakage or unauthorized transactions. The mobile banking app and cards keep working, and restoration awaits security checks.</p><p>Source: <a href="https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack">Cyprus Mail</a></p>]]></description>
 </item>
     <item>
       <title>OpenSign CVE-2026-160414 (CVSS 4.0 9.3): unauthenticated contact account takeover via default email password</title>
@@ -263,6 +263,14 @@
     <pubDate>Sat, 26 Dec 2026 07:33:26 -0800</pubDate>
     <description><![CDATA[<p>Apache disclosed six vulnerabilities in the Apache MINA SSHD Java library on Dec 26, 2026 (fixed in 2.21.0 and 3.0.0-M8), led by CVE-2026-113878 (CVSS 3.1 8.1), which allows bypassing the MIC check in server-side gssapi-with-mic SSH authentication across versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7. Also disclosed was CVE-2026-133125 (CVSS 3.1 7.5), an out-of-memory condition in sshd-core that can enable pre-authentication denial of service.</p><p>Four lower-severity flaws cover an SFTP file handle leak (CVE-2026-120321, CVSS 6.5), client-side authentication MitM exposure (CVE-2026-147699, CVSS 5.9), server-side SCP memory exhaustion with WinSCP clients (CVE-2026-124322), and accepting multiple service requests for the same service (CVE-2026-145781). See the <a href="https://www.openwall.com/lists/oss-security/2026/12/26/7">CVE-2026-113878</a>, <a href="https://www.openwall.com/lists/oss-security/2026/12/26/10">CVE-2026-133125</a>, and <a href="https://www.openwall.com/lists/oss-security/2026/12/26/12">CVE-2026-147699</a> oss-security advisories.</p>]]></description>
   </item>
+    <item>
+<title>Italy's CSIRT reports active exploitation of unpatched Windows/Samba SMB signing flaw CVE-2026-126983</title>
+<link>https://www.acn.gov.it/portale/w/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb</link>
+<guid isPermaLink="false">smb-cve-2026-126983-exploited-20261226071532</guid>
+<pubDate>Sat, 26 Dec 2026 07:15:32 -0800</pubDate>
+<enclosure url="https://www.acn.gov.it/portale/documents/20119/1427037/Exploitation_9.webp/537cc3c8-f88c-8b02-cf36-c1c2476fb4bc?version=1.0&amp;t=1798298132644&amp;download=true" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://www.acn.gov.it/portale/documents/20119/1427037/Exploitation_9.webp/537cc3c8-f88c-8b02-cf36-c1c2476fb4bc?version=1.0&amp;t=1798298132644&amp;download=true" alt=""/></p><p>Italy's national cybersecurity agency (ACN / CSIRT Italia) issued alert AL01/261226/CSIRT-ITA on Dec 26 saying it detected active exploitation of CVE-2026-126983 (CVSS 7.4). The flaw is AES-GMAC nonce reuse in SMB 3.1.1 message signing in Windows and Samba. An on-path (man-in-the-middle) attacker can forge signed SMB requests and responses and read or modify the user's files. Microsoft advisory ADV260003 (Dec 23) offers mitigations but no patch, still marks the flaw as not exploited, and it is not in CISA KEV. ACN gave no details on targets or scale.</p><p>Sources: <a href="https://www.acn.gov.it/portale/w/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb">ACN / CSIRT Italia alert</a>, <a href="https://www.rescana.com/post/microsoft-windows-smb-aes-gmac-signing-nonce-reuse-forge-signed-traffic-mitigate-now">Rescana analysis</a></p>]]></description>
+</item>
     <item>
       <title>KLM third-party uniform vendor breach exposes personal data of ~30,000 employees</title>
       <link>https://www.air-journal.fr/en/2026-12-26-tense-christmas-at-klm-30000-staff-asked-to-change-their-passwords-following-a-cyberattack-on-their-uniform-supplier-5285257.html</link>
