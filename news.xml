@@ -7,8 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 12:15:22 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:08:40 -0800</lastBuildDate>
     <item>
+  <title>MSPbots breach: attackers pulled M365 app secrets and IT Glue credentials; customers told to revoke all keys</title>
+  <link>https://www.channelinsider.com/security/halopsa-mspbots-security-incidents-msp-response/</link>
+  <guid isPermaLink="false">mspbots-breach-it-glue-m365-20261228131000</guid>
+  <pubDate>Mon, 28 Dec 2026 13:10:00 -0800</pubDate>
+  <enclosure url="https://assets.channelinsider.com/uploads/2026/12/msp-third-party-integration-security-incidents.png?f=jpeg" type="image/jpeg" length="0"/>
+  <description><![CDATA[<p><img src="https://assets.channelinsider.com/uploads/2026/12/msp-third-party-integration-security-incidents.png?f=jpeg" alt=""/></p><p>MSPbots disclosed a breach on Dec 25, 2026, and CEO Daniel Wang told current and former customers to revoke every API key, access token and application permission tied to the platform. Huntress reports that attackers extracted Microsoft 365 application secrets, accessed IT Glue credentials and misused MSPbots enterprise apps in Microsoft Entra. At one MSP it saw more than 450 IT Glue passwords revealed in about 12 minutes. MSPbots says about 10 clients' IT Glue credentials were exposed. MSPs should disable the MSPbots agent and its Entra apps in their own and client tenants.</p><p>Sources: <a href="https://www.channelinsider.com/security/halopsa-mspbots-security-incidents-msp-response/">Channel Insider</a>, <a href="https://emailexpert.com/mspbots-breach-revoke-api-keys-microsoft-365/">emailexpert</a></p>]]></description>
+</item>
+<item>
   <title>HaloPSA Halo2Shell now exploited in the wild; Halo urges self-hosted customers to go offline and patch</title>
   <link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
   <guid isPermaLink="false">halopsa-halo2shell-itw-20261228120500</guid>
@@ -418,21 +426,6 @@
     <pubDate>Fri, 25 Dec 2026 18:18:53 -0800</pubDate>
     <enclosure url="https://opengraph.githubassets.com/678d6ed6b911aafdb6abbd04df26bd4da46eaa5985351d483b2d973ada4f6338/jackc/pgx/security/advisories/GHSA-w722-7wvf-5whx" type="image/jpeg" length="0" />
     <description><![CDATA[<p><img src="https://opengraph.githubassets.com/678d6ed6b911aafdb6abbd04df26bd4da46eaa5985351d483b2d973ada4f6338/jackc/pgx/security/advisories/GHSA-w722-7wvf-5whx" alt=""/></p><p>NVD published <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160082">CVE-2026-160082</a> (CVSS 4.0 9.1; CVSS 3.1 7.4) at 6:18 PM PT on Dec 25, 2026, affecting the widely used Go PostgreSQL driver jackc/pgx versions 5.0.0 before 5.14.0. When <code>sslmode=verify-ca</code> is configured without a root certificate file, <code>configTLS()</code> accepts any publicly trusted certificate for any hostname.</p><p>Per the <a href="https://github.com/jackc/pgx/security/advisories/GHSA-w722-7wvf-5whx">GitHub security advisory</a>, an on-path network attacker holding a publicly trusted certificate could impersonate the database server to capture client passwords and read or alter query traffic. No in-the-wild exploitation is reported; users should upgrade to pgx 5.14.0.</p>]]></description>
-  </item>
-    <item>
-    <title>RSA Authentication Manager discloses critical unauthenticated RCE in CT-KIP service (CVE-2026-103052, CVSS 9.8)</title>
-    <link>https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager</link>
-    <guid isPermaLink="false">rsa-am-cve-2026-103052-20261225171300</guid>
-    <pubDate>Fri, 25 Dec 2026 15:59:42 -0800</pubDate>
-    <description><![CDATA[<p>MITRE published <a href="https://www.cve.org/CVERecord?id=CVE-2026-103052">CVE-2026-103052</a> on Dec 25, 2026 at 3:59 PM PT (CVSS 3.1 9.8 Critical), detailing an unauthenticated remote code execution chain in the CT-KIP web service (ctkip-ws) of RSA Authentication Manager, related to the Apache Axis 1.x flaw <a href="https://www.cve.org/CVERecord?id=CVE-2026-90436">CVE-2026-90436</a>. Because ctkip-ws provisions SecurID tokens to clients, it is designed to face untrusted networks without authentication.</p><p>Per <a href="https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager">RSA-2026-21</a> (last modified Nov 16, 2026), affected versions are AM 8.9–8.9 P3, 8.8–8.8 P4, 8.7–8.7 SP2 P7, and earlier; fixed releases are 8.9 P4, 8.8 P5, and 8.7 SP2 P8. Temporary mitigations include enforcing WAF/reverse-proxy structural validation against the CtkipService WSDL or disabling CT-KIP on every Web Tier. No active exploitation has been reported publicly.</p>]]></description>
-  </item>
-    <item>
-    <title>Haivision Streamhub discloses critical hardcoded JWT auth bypass (CVE-2026-150062, CVSS 9.8) and RCE (CVE-2026-150061, CVSS 9.1)</title>
-    <link>https://support.haivision.com/s/vulnerabilities#target-CVE-2026-150062</link>
-    <guid isPermaLink="false">haivision-streamhub-cve-2026-150062-20261225171300</guid>
-    <pubDate>Fri, 25 Dec 2026 15:43:57 -0800</pubDate>
-    <enclosure url="https://www.haivision.com/wp-content/uploads/haivision-streamhub-product.webp" type="image/jpeg" length="0"/>
-    <description><![CDATA[<p><img src="https://www.haivision.com/wp-content/uploads/haivision-streamhub-product.webp" alt=""/></p><p>MITRE published two critical Haivision (Aviwest) Streamhub flaws on Dec 25, 2026 (~3:42–3:43 PM PT): <a href="https://www.cve.org/CVERecord?id=CVE-2026-150062">CVE-2026-150062</a> (CVSS 9.8) affects versions before 4.0.0 and lets a hardcoded value be used to forge a JWT for administrative access to WebSocket resources, exposing configuration data and system controls.</p><p>A companion flaw, <a href="https://www.cve.org/CVERecord?id=CVE-2026-150061">CVE-2026-150061</a> (CVSS 9.1), affects Streamhub before 4.4.9 and allows an authenticated user to execute arbitrary Linux commands with administrator privileges via improper input sanitization when updating Samba/FTP passwords. No active exploitation has been reported publicly; operators should review the <a href="https://support.haivision.com/s/vulnerabilities#target-CVE-2026-150062">Haivision vulnerability advisory</a> and <a href="https://www.haivision.com/products/streamhub-receiver-decoder/">product page</a>.</p>]]></description>
   </item>
 </channel>
 </rss>
