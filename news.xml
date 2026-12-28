@@ -7,8 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 18:09:48 -0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:02:20 -0800</lastBuildDate>
     <item>
+<title>Japan's Mynaportal national ID portal hack may have leaked data on 300,000 people, including 9,000 My Numbers</title>
+<link>https://mainichi.jp/english/articles/20261225/p2g/00m/0na/026000c</link>
+<guid isPermaLink="false">japan-mynaportal-breach-20261227190220</guid>
+<pubDate>Sun, 27 Dec 2026 19:02:20 -0800</pubDate>
+<enclosure url="https://cdn.mainichi.jp/vol1/2026/12/25/20261225p2g00m0na025000p/0c10.jpg?1" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://cdn.mainichi.jp/vol1/2026/12/25/20261225p2g00m0na025000p/0c10.jpg?1" alt=""/></p><p>Japan's Digital Agency said on Dec 25, 2026 that unauthorized access to the Mynaportal electronic application system (one-stop services such as corporate incorporation) may have leaked personal information of about 300,000 people, including roughly 9,000 My Number national ID numbers and about 11,000 bank account numbers. The intrusion was detected Saturday, Dec 19; external communications were blocked and the system suspended, taking some services such as address-change filings offline. No misuse has been reported so far.</p><p>Sources: <a href="https://mainichi.jp/english/articles/20261225/p2g/00m/0na/026000c">The Mainichi</a>, <a href="https://asia.nikkei.com/spotlight/cybersecurity/japan-digital-agency-says-national-id-numbers-for-9-000-may-have-leaked">Nikkei Asia</a>, <a href="https://www.digital.go.jp/en/press/20261225_01">Digital Agency notice</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin">Bloomberg (Asia holiday attacks)</a></p>]]></description>
+</item>
+<item>
       <title>Halo2Shell: public unauthenticated RCE exploit for HaloPSA forces Halo to take hosted clients offline</title>
       <link>https://www.huntress.com/blog/halo2shell-halopsa</link>
       <guid isPermaLink="false">halo2shell-halopsa-rce-20261227181000</guid>
@@ -418,14 +426,5 @@
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg" alt=""/></p><p>Censys researchers disclosed a WordPress mass-exploitation campaign that abused an Indonesian university's FreeBSD-based OPNsense firewall as attack infrastructure starting Dec 22, 2026, hosting 1,103 exposed files including web shells, scripts, and callback listeners. The operator scanned over 351,000 sites for Drag and Drop Multiple File Upload for Contact Form 7, plus 54,029 for Forminator and 24,995 for File Manager, targeting 14 vulnerabilities disclosed in 2026 and CVE-less file-upload plugins to drop the Alfa Team web shell. Only six websites across five organizations were confirmed compromised, and researchers noted hallmarks of AI-assisted tooling (compiled scanners referencing OpenCode) alongside UTC+03:30 archive timestamps overlapping Iran Standard Time. Sources: <a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html">The Hacker News</a>, <a href="https://censys.com/blog/operator-mass-exploits-wordpress-file-upload-plugins-university-firewall/">Censys</a>.</p>]]></description>
     </item>
-    <item>
-      <title>Italian payments group Nexi confirms Dec 10 breach exposing card details and limited CVVs</title>
-      <link>https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html</link>
-      <guid isPermaLink="false">nexi-payments-card-breach-20261225120651</guid>
-      <pubDate>Fri, 25 Dec 2026 09:35:40 -0800</pubDate>
-      <enclosure url="https://securityaffairs.com/wp-content/uploads/2026/12/image-47.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://securityaffairs.com/wp-content/uploads/2026/12/image-47.png" alt=""/></p><p>Italian payments group Nexi disclosed that unauthorized access detected on Dec 10, 2026 resulted in the theft of payment transaction data, including card details, a limited number of CVV security codes, and fewer contact records. Nexi says the breach affects a small fraction of cards, strong customer authentication mitigates unauthorized transactions where required, and Italy's data protection authority and card networks have been notified. Italy's Il Sole 24 Ore reported roughly 42,000 transactions were impacted, though Nexi's own notice did not state a figure.</p><p>Sources: <a href="https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html">SecurityAffairs</a>, <a href="https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali">Nexi notice</a>, <a href="https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC">Il Sole 24 Ore</a>.</p>]]></description>
-    </item>
-    
-</channel>
+    </channel>
 </rss>
