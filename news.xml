@@ -7,8 +7,22 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 10:09:14 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:02:27 -0800</lastBuildDate>
     <item>
+  <title>HaloPSA Halo2Shell now exploited in the wild; Halo urges self-hosted customers to go offline and patch</title>
+  <link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
+  <guid isPermaLink="false">halopsa-halo2shell-itw-20261228120500</guid>
+  <pubDate>Mon, 28 Dec 2026 12:05:00 -0800</pubDate>
+  <description><![CDATA[<p>Huntress says attackers started trying the public Halo2Shell exploit against unpatched self-hosted HaloPSA servers on Dec 28, 2026: three IPs sent more than 220 exploit requests, and the follow-up admin-page requests it saw were denied. The unauthenticated chain reaches SYSTEM through /api/tickets and a second endpoint, /api/kbarticle/vote. Halo restored its hosted platform Monday after patching and urges self-hosted customers to take instances offline and apply the fix; no CVEs are assigned yet. An MSP's HaloPSA server can hold M365 and RMM credentials, so one compromise can reach downstream clients.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/">BleepingComputer</a></p>]]></description>
+</item>
+<item>
+  <title>CISA KEV adds SonicWall SMA1000 auth bypass, Movable Type code injection and Rocket Terminal Emulator flaw</title>
+  <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
+  <guid isPermaLink="false">cisa-kev-2026-12-28-three-adds-20261228120400</guid>
+  <pubDate>Mon, 28 Dec 2026 12:04:00 -0800</pubDate>
+  <description><![CDATA[<p>CISA's KEV catalog moved to version 2026.12.28 (1870 entries) with three actively exploited flaws, all due Dec 31, 2026: CVE-2026-152654 in SonicWall SMA1000 (unauthenticated auth bypass in the management console REST API that exposes appliance configuration), CVE-2026-139968 in Six Apart Movable Type (unauthenticated Perl code injection), and CVE-2026-155261 in Rocket Terminal Emulator Web Edition (missing auth lets attackers use it as a TCP proxy). Ransomware use is listed as unknown for all three.</p><p>Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a></p>]]></description>
+</item>
+<item>
   <title>Ansible Galaxy taken offline after attacker exploited zero-day to breach registry production infrastructure</title>
   <link>https://lava.security/blog/ansible-galaxy-compromise</link>
   <guid isPermaLink="false">ansible-galaxy-registry-breach-20261228100100</guid>
@@ -412,21 +426,6 @@
     <pubDate>Fri, 25 Dec 2026 15:43:57 -0800</pubDate>
     <enclosure url="https://www.haivision.com/wp-content/uploads/haivision-streamhub-product.webp" type="image/jpeg" length="0"/>
     <description><![CDATA[<p><img src="https://www.haivision.com/wp-content/uploads/haivision-streamhub-product.webp" alt=""/></p><p>MITRE published two critical Haivision (Aviwest) Streamhub flaws on Dec 25, 2026 (~3:42–3:43 PM PT): <a href="https://www.cve.org/CVERecord?id=CVE-2026-150062">CVE-2026-150062</a> (CVSS 9.8) affects versions before 4.0.0 and lets a hardcoded value be used to forge a JWT for administrative access to WebSocket resources, exposing configuration data and system controls.</p><p>A companion flaw, <a href="https://www.cve.org/CVERecord?id=CVE-2026-150061">CVE-2026-150061</a> (CVSS 9.1), affects Streamhub before 4.4.9 and allows an authenticated user to execute arbitrary Linux commands with administrator privileges via improper input sanitization when updating Samba/FTP passwords. No active exploitation has been reported publicly; operators should review the <a href="https://support.haivision.com/s/vulnerabilities#target-CVE-2026-150062">Haivision vulnerability advisory</a> and <a href="https://www.haivision.com/products/streamhub-receiver-decoder/">product page</a>.</p>]]></description>
-  </item>
-    <item>
-    <title>InfoScale License Management Service discloses critical OS command injection (CVE-2026-112890, CVSS 4.0 9.3)</title>
-    <link>https://supportinfoscale.cloud.com/support-home/kbsearch/article?articleNumber=1000766234&amp;articleTitle=InfoScale_License_Management_Service_LMS_Security_Bulletin_for_CVE_2026_112890</link>
-    <guid isPermaLink="false">infoscale-lms-cve-2026-112890-20261225161111</guid>
-    <pubDate>Fri, 25 Dec 2026 15:32:10 -0800</pubDate>
-    <description><![CDATA[<p>MITRE published <a href="https://www.cve.org/CVERecord?id=CVE-2026-112890">CVE-2026-112890</a> on Dec 25, 2026 at 3:32 PM PT, an OS command injection vulnerability in InfoScale License Management Service (LMS) 9 prior to version 9.2.0. The flaw carries a CVSS 4.0 score of 9.3 (Critical) with network attack vector, low complexity, no privileges required, and no user interaction.</p><p>No active exploitation has been reported publicly. Administrators should review the <a href="https://supportinfoscale.cloud.com/support-home/kbsearch/article?articleNumber=1000766234&amp;articleTitle=InfoScale_License_Management_Service_LMS_Security_Bulletin_for_CVE_2026_112890">InfoScale LMS security bulletin</a> and <a href="https://www.veritas.com/support/en_US/doc/170200499-170200512-1">Veritas documentation</a> and upgrade to LMS 9.2.0 or later.</p>]]></description>
-  </item>
-    <item>
-    <title>Electrolux Australia disables online payments after card-skimming code found on five brand sites</title>
-    <link>https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006</link>
-    <guid isPermaLink="false">electrolux-australia-skimmer-20261225191300</guid>
-    <pubDate>Fri, 25 Dec 2026 15:21:51 -0800</pubDate>
-    <enclosure url="https://live-production.wcms.abc-cdn.net.au/c7eeba3776a8a75e1b408ed4495d4311?impolicy=wcms_watermark_news&amp;cropH=1080&amp;cropW=1920&amp;xPos=0&amp;yPos=0&amp;width=862&amp;height=485&amp;imformat=generic" type="image/jpeg" length="0" />
-    <description><![CDATA[<p><img src="https://live-production.wcms.abc-cdn.net.au/c7eeba3776a8a75e1b408ed4495d4311?impolicy=wcms_watermark_news&amp;cropH=1080&amp;cropW=1920&amp;xPos=0&amp;yPos=0&amp;width=862&amp;height=485&amp;imformat=generic" alt=""/></p><p>Electrolux Group disabled online payment gateways across five Australian e-commerce websites after researchers confirmed live credit-card skimming code targeting Electrolux Australia, Westinghouse, AEG Australia, Beefeater BBQ, and Unilux, according to <a href="https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006">ABC News Australia</a> and <a href="https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks">The Guardian</a>.</p><p>Cybersecurity firm Dvuln verified that the malicious script remained live on Dec 25 (AEDT) and had been active on the Westinghouse storefront since at least Nov 30, connecting to an attacker-controlled server during checkout. Electrolux is investigating whether customer payment data was compromised.</p>]]></description>
   </item>
 </channel>
 </rss>
