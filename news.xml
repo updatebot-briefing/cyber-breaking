@@ -7,7 +7,23 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 19:15:13 -0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:07:19 -0800</lastBuildDate>
+    <item>
+      <title><![CDATA[Cacti CVE-scored 9.8 auth bypass lets unauthenticated attackers create admin accounts on some nginx/PHP-FPM setups (PoC public, no fix)]]></title>
+      <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
+      <guid isPermaLink="false">cacti-nginx-auth-bypass-20261228090719</guid>
+      <pubDate>Mon, 28 Dec 2026 09:07:19 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg" alt=""/></p><p>A Cacti GitHub advisory published Dec 27, 2026 describes a 9.8-rated flaw in versions 1.2.0 through 1.2.31 that lets someone with no login create a permanent administrator account where nginx forwards requests to PHP-FPM without checking that the file exists. Proof-of-concept code is public and no fixed release is named yet.</p><p>Setups with an nginx file check, cgi.fix_pathinfo=0, or the EPEL 1.2.30-2.el9 package blocked the attack in lab tests. No in-the-wild exploitation has been reported. Source: <a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">The Hacker News</a>.</p>]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Nine backdoored AdalFlow releases on PyPI pushed a credential stealer targeting AI API keys, cloud creds and SSH keys]]></title>
+      <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
+      <guid isPermaLink="false">adalflow-pypi-backdoor-20261228090719</guid>
+      <pubDate>Mon, 28 Dec 2026 09:07:19 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg" alt=""/></p><p>StepSecurity found that attackers uploaded nine malicious versions (1.1.5 to 1.1.13) of the AdalFlow LLM prompt-optimization library to PyPI on Dec 24, 2026, along with poisoned adalflow-runtime and adalflow-common packages. Importing the package pulls a second-stage stealer that harvests AI API keys, cloud credentials, SSH keys and other developer secrets.</p><p>The last clean version is 1.1.4, and PyPI has quarantined the packages. How the attackers got publishing access is unknown. Source: <a href="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">The Hacker News</a>.</p>]]></description>
+    </item>
     <item>
 <title>Japan's Mynaportal national ID portal hack may have leaked data on 300,000 people, including 9,000 My Numbers</title>
 <link>https://mainichi.jp/english/articles/20261225/p2g/00m/0na/026000c</link>
@@ -412,27 +428,5 @@
     <pubDate>Fri, 25 Dec 2026 13:15:00 -0800</pubDate>
     <description><![CDATA[<p>New Zealand supermarket cooperative Foodstuffs updated customers on Boxing Day (<a href="https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update">Foodstuffs Newsroom</a>, 1:15 PM PT Dec 25 / 10:15 AM NZDT Dec 26) that New World, PAK'nSAVE, and Four Square online shopping remains offline after the company detected malicious activity attempting to access its digital systems on Christmas Eve.</p><p>Physical stores remain open with checkouts and grocery supply chains operating normally, though a small number of home-delivery orders placed before 4 PM NZDT on Christmas Eve cannot currently be fulfilled. Separate <a href="https://hol.org/blog/foodstuffs-nz-christmas-eve-attacks">reporting from HOL Blog</a> notes Foodstuffs says no customer data was accessed, while Coastguard New Zealand and Kernel disclosed separate unauthorized-access incidents the same day.</p>]]></description>
   </item>
-    <item>
-      <title>Greek digital bank Snappi discloses Dec 24 breach affecting 20,737 customers</title>
-      <link>https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/</link>
-      <guid isPermaLink="false">snappi-bank-breach-20261225120651</guid>
-      <pubDate>Fri, 25 Dec 2026 12:06:51 -0800</pubDate>
-      <description><![CDATA[<p>Greek digital bank Snappi disclosed on Dec 25, 2026 that a cybersecurity incident on Dec 24 may have exposed personal data belonging to 20,737 customers, including names, tax IDs, contact details, addresses, dates of birth, and account, transaction, loan, or card details. In a small number of cases, ID or passport numbers and third-party transfer counterparty details were also affected, though Snappi says passwords, PINs, CVVs, and readable full card numbers were not included. The bank says regulators and affected customers have been notified, services remain operational, and no evidence suggests customer funds were impacted.</p><p>Sources: <a href="https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/">Snappi announcement</a>.</p>]]></description>
-    </item>
-    <item>
-    <title>PointClickCare takes Senior Care EHR offline on Christmas Day after detecting suspicious activity</title>
-    <link>https://status.io/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157</link>
-    <guid isPermaLink="false">pointclickcare-suspicious-activity-20261225181600</guid>
-    <pubDate>Fri, 25 Dec 2026 11:04:57 -0800</pubDate>
-    <description><![CDATA[<p>PointClickCare escalated its Christmas Day outage to a confirmed security-driven shutdown at 11:00 AM PT (2:00 PM EST, updated 11:04 AM PT) on Dec 25, 2026, stating on its <a href="https://status.io/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157">service disruption notice</a> and <a href="https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306">SNF ADT status alert</a> that it detected suspicious activity related to its Senior Care EHR platform and proactively took the system offline out of an abundance of caution.</p><p>The full service disruption began around 2:00 AM PT (5:00 AM EST) and affects Senior Care EHR, QuickMAR/QuickMAR RX, Billing Advisor, Single Sign-On, Secure File Exchange, Secure FTP, Care Insights, and US/Canada environments. PointClickCare urged long-term care facilities to activate downtime procedures and plan for an extended interruption until further notice. See earlier outage coverage from <a href="https://www.ibtimes.com.au/pointclickcare-outage-nursing-home-software-1881843">IBTimes Australia</a>.</p>]]></description>
-  </item>
-    <item>
-      <title>Attacker abuses Indonesian university OPNsense firewall to scan 351,000+ WordPress sites</title>
-      <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
-      <guid isPermaLink="false">censys-opnsense-wordpress-351k-20261225102852</guid>
-      <pubDate>Fri, 25 Dec 2026 10:28:52 -0800</pubDate>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg" alt=""/></p><p>Censys researchers disclosed a WordPress mass-exploitation campaign that abused an Indonesian university's FreeBSD-based OPNsense firewall as attack infrastructure starting Dec 22, 2026, hosting 1,103 exposed files including web shells, scripts, and callback listeners. The operator scanned over 351,000 sites for Drag and Drop Multiple File Upload for Contact Form 7, plus 54,029 for Forminator and 24,995 for File Manager, targeting 14 vulnerabilities disclosed in 2026 and CVE-less file-upload plugins to drop the Alfa Team web shell. Only six websites across five organizations were confirmed compromised, and researchers noted hallmarks of AI-assisted tooling (compiled scanners referencing OpenCode) alongside UTC+03:30 archive timestamps overlapping Iran Standard Time. Sources: <a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html">The Hacker News</a>, <a href="https://censys.com/blog/operator-mass-exploits-wordpress-file-upload-plugins-university-firewall/">Censys</a>.</p>]]></description>
-    </item>
-    </channel>
+  </channel>
 </rss>
