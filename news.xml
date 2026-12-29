@@ -7,13 +7,20 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 10:07:16 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:15:11 -0800</lastBuildDate>
     <item>
       <title>CISA KEV adds Nu.Validator, GLPI GenericObject, GLPI 2020 file-exposure and CAREL boss flaws</title>
       <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
       <guid isPermaLink="false">cisa-kev-adds-nuvalidator-glpi-carel-20261229100716</guid>
       <pubDate>Tue, 29 Dec 2026 10:07:16 -0800</pubDate>
       <description><![CDATA[<p>CISA added four actively exploited flaws to its Known Exploited Vulnerabilities catalog on Dec 29, 2026 (catalog 2026.12.29, 1,874 entries), with a Jan 1, 2027 federal deadline: Validator Nu.Validator CVE-2026-161211 (unauthenticated command execution via malicious schema), GLPI GenericObject plugin CVE-2026-52728 (authenticated PHP code injection), Teclib GLPI CVE-2020-15175 (unauthenticated .htaccess removal exposing files), and CAREL boss supervisors CVE-2026-149358 (predictable built-in admin credentials).</p><p>None are mass internet-scale events; patch or restrict exposed GLPI, Nu.Validator checker services and CAREL web interfaces.</p><p>Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a></p>]]></description>
+    </item>
+    <item>
+      <title>Dec 29, 2026 PT reporting highlights QEMU CVE-2026-137688 (CVSS 8.2), a vhost-net use-after-free letting a guest admin escape to code execution in…</title>
+      <link>https://access.redhat.com/security/cve/CVE-2026-137688</link>
+      <guid isPermaLink="false">qemu-cve-2026-137688-vm-escape-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 10:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Dec 29, 2026 PT reporting highlights QEMU CVE-2026-137688 (CVSS 8.2), a vhost-net use-after-free letting a guest admin escape to code execution in the host QEMU process; Red Hat says host code execution was demonstrated, with no in-the-wild attacks reported. German host netcup required customers to fully power-cycle virtual servers (a guest reboot is insufficient), while fixes remain uneven across Proxmox, Debian, Ubuntu and Red Hat.</p><p><b>Affected:</b> QEMU since 5.1.0 with virtio-net on vhost-net; multi-tenant/untrusted guests highest risk. RHEL 6, 7, 8.4 not affected.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Dedup subject key:</b> cve-2026-137688-qemu</p><p><b>Exploitation:</b> Lab-demonstrated host code execution (researcher: full host root on Proxmox VE 9.2); no attacks reported, not in CISA KEV as of Dec 29, 2026 PT.</p><p><b>Patch:</b> Install vendor fix (e.g. Proxmox pve-qemu-kvm 11.1.3-5+, follow-up 11.1.3-7) and fully stop/start VMs; Red Hat workaround: disable vhost-net via &amp;lt;backend type='qemu'/&amp;gt; and restart guest.</p><p><b>Preview image url:</b> https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8SlUaWVYy1PjYvrQMuTLc7Czj9mgLuKrAMqcO8uTcQxlD7NHprK8DlL_bW0r8XPwG287Rn89zqmoDvviqM4iy9-VLfvhDeuc9Mi1vPtD90y9rnTxO3oHdJIfnlvJVQHbwa_rlbAMKQAbxsTz62M0ZL5Mn9LPs7yhc4lLSJdlNWm36nMsISZ2zgKrF3uo/s1600/servers.jpg</p><p><b>Primary source:</b> https://access.redhat.com/security/cve/CVE-2026-137688</p><p><b>Reason:</b> Major VM-escape flaw forcing host power-cycles, incomplete distro fixes; no exploitation, below breaking bar.</p><p>Source: <a href="https://access.redhat.com/security/cve/CVE-2026-137688">access.redhat.com</a>.</p>]]></description>
     </item>
     <item>
       <title>Ansible Galaxy attackers uploaded malicious collections that queried users' GitHub OAuth tokens</title>
