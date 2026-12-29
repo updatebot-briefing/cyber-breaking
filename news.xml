@@ -7,7 +7,14 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 09:21:39 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:07:16 -0800</lastBuildDate>
+    <item>
+      <title>CISA KEV adds Nu.Validator, GLPI GenericObject, GLPI 2020 file-exposure and CAREL boss flaws</title>
+      <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">cisa-kev-adds-nuvalidator-glpi-carel-20261229100716</guid>
+      <pubDate>Tue, 29 Dec 2026 10:07:16 -0800</pubDate>
+      <description><![CDATA[<p>CISA added four actively exploited flaws to its Known Exploited Vulnerabilities catalog on Dec 29, 2026 (catalog 2026.12.29, 1,874 entries), with a Jan 1, 2027 federal deadline: Validator Nu.Validator CVE-2026-161211 (unauthenticated command execution via malicious schema), GLPI GenericObject plugin CVE-2026-52728 (authenticated PHP code injection), Teclib GLPI CVE-2020-15175 (unauthenticated .htaccess removal exposing files), and CAREL boss supervisors CVE-2026-149358 (predictable built-in admin credentials).</p><p>None are mass internet-scale events; patch or restrict exposed GLPI, Nu.Validator checker services and CAREL web interfaces.</p><p>Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a></p>]]></description>
+    </item>
     <item>
       <title>Ansible Galaxy attackers uploaded malicious collections that queried users' GitHub OAuth tokens</title>
       <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
@@ -406,90 +413,5 @@
       <enclosure url="https://breachhistory.com/og/blog/hellofresh-data-breach-december-2026.png?v=3ddbf501f540" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://breachhistory.com/og/blog/hellofresh-data-breach-december-2026.png?v=3ddbf501f540" alt=""/></p><p>HelloFresh Group disclosed Dec 24, 2026 that unauthorized actors used AI-powered methods to access customer information across its brands after discovery on Dec 21, 2026, and Australian customers were emailed Dec 26, 2026 following France/Canada notices. Names, email/phone, postal/billing addresses and order information may be exposed; HelloFresh says passwords and full payment details were not, and operations are unaffected. The number of affected customers, countries/brands in full, and entry method remain undisclosed as investigation continues.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant multi-brand customer breach with Dec 26 Australia notification expansion; below breaking bar, count unknown.</p><p><b>Affected:</b> HelloFresh Group customers across brands (8 brands, 16 countries); notified in France/Canada Dec 24 and Australia Dec 26, 2026.</p><p><b>Exploitation evidence:</b> Company Dec 24, 2026 statement via customer notices; no actor/tool/entry disclosed; separate unauthenticated forum file not tied to this breach.</p><p><b>Patch remediation:</b> Systems secured, external experts investigating, added measures; customers warned about phishing/order scams.</p><p><b>Primary source:</b> https://breachhistory.com/blog/hellofresh-data-breach-december-2026</p><p><b>Dedup subject key:</b> hellofresh-ai-customer-breach-20261226</p><p>Source: <a href="https://breachhistory.com/blog/hellofresh-data-breach-december-2026">breachhistory.com</a>.</p>]]></description>
     </item>
-    <item>
-      <title>Sklavenitis hit by second cyberattack in a week; online store customer data exposed</title>
-      <link>https://www.tovima.com/society/sklavenitis-supermarket-hit-by-second-cyberattack-customer-data-exposed/</link>
-      <guid isPermaLink="false">sklavenitis-second-cyberattack-20261226171200</guid>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 -0800</pubDate>
-      <enclosure url="https://www.tovima.com/wp-content/uploads/2026/07/30/Sklavenitis-supermarket-expands.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.tovima.com/wp-content/uploads/2026/07/30/Sklavenitis-supermarket-expands.jpg" alt=""/></p><p>Greek supermarket chain Sklavenitis disclosed on December 26, 2026 that its online store suffered a cyberattack on December 24, exposing customer names, phone numbers, and email addresses. The incident comes six days after a separate breach exposed personal data belonging to roughly 700 employees.</p><p>The company said payment card details and account passwords were not compromised, warned customers to watch for phishing attempts, and kept its online store offline while addressing the incident. Sources: <a href="https://www.tovima.com/society/sklavenitis-supermarket-hit-by-second-cyberattack-customer-data-exposed/">To Vima</a> and <a href="https://www.ekathimerini.com/society/1325599/sklavenitis-supermarket-chain-hit-by-second-cyberattack-in-less-than-a-week/">eKathimerini</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Gem recruiting platform remains offline 48+ hours after security incident and credential revocation</title>
-      <link>https://techbytes.app/posts/we-are-investigating-a-security-incident-affecting-the-gem-platform/</link>
-      <guid isPermaLink="false">gem-platform-security-outage-20261226101500</guid>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 -0800</pubDate>
-      <enclosure url="https://techbytes.app/assets/thumbnails/post-we-are-investigating-a-security-incident-affecting-the-gem-platform-og.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://techbytes.app/assets/thumbnails/post-we-are-investigating-a-security-incident-affecting-the-gem-platform-og.png" alt=""/></p><p>Recruiting platform Gem has been offline since Dec 24, 2026 at 9:22 AM PT, with all seven components listed under Major Outage on its status page as of Dec 26. At 2:40 PM PT on Dec 24, Gem said it took the platform offline as a precaution, ended all active sessions, and revoked API and integration credentials affecting ATS, Slack, and other connected tools.</p><p>No public update has confirmed restoration or disclosed the cause or data impact.</p><p>Sources: <a href="https://status.gem.com/">Gem Status</a>, <a href="https://techbytes.app/posts/we-are-investigating-a-security-incident-affecting-the-gem-platform/">Tech Bytes</a></p>]]></description>
-    </item>
-    <item>
-      <title>Blackboard pulls LMS offline globally while investigating security incident</title>
-      <link>https://shiftdelete.net/en/blackboard-lms-offline-worldwide-security-incident</link>
-      <guid isPermaLink="false">blackboard-lms-global-outage-20261226101500</guid>
-      <pubDate>Sat, 26 Dec 2026 08:59:00 -0800</pubDate>
-      <enclosure url="https://ares.shiftdelete.net/static/img/content/26-12/26/ku-leuven-university-hall-blackboard-outage-en-2612.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://ares.shiftdelete.net/static/img/content/26-12/26/ku-leuven-university-hall-blackboard-outage-en-2612.jpg" alt=""/></p><p>Blackboard took its global SaaS learning management system offline as a precaution early Dec 26, 2026 (first posted at 1:47 AM PT / 4:47 AM ET), disrupting universities worldwide including KU Leuven in Belgium. In an 8:59 AM PT (11:59 AM ET) update, Blackboard said it had made progress investigating and remediating the security issue and promised its next update by 11:00 AM PT (2:00 PM ET).</p><p>No details on the root cause, threat actor, or potential data exposure have been disclosed.</p><p>Sources: <a href="https://status.blackboard.com/incidents/c35ypdd8l8zq">Blackboard Status Page</a>, <a href="https://shiftdelete.net/en/blackboard-lms-offline-worldwide-security-incident">ShiftDelete.Net</a>, <a href="https://casrai.org/news/blackboard-lms-offline-worldwide-security-incident-2026">CASRAI</a></p>]]></description>
-    </item>
-    <item>
-    <title>Orlando Health confirms AI-powered ARTEX cyberattack; says incident appears contained</title>
-    <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
-    <guid isPermaLink="false">orlando-health-artex-confirmed-20261226091250</guid>
-    <pubDate>Sat, 26 Dec 2026 08:49:00 -0800</pubDate>
-    <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg" type="image/jpeg" length="0" />
-    <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg" alt=""/></p><p>Florida healthcare system Orlando Health confirmed on Dec 26, 2026 that the IT outage it initiated on the evening of Dec 20 was caused by an ARTEX AI-powered cyberattack, adding in a Saturday update that it believes the attack is contained while verification continues. The disruption forced staff onto pen-and-paper workflows and watermarked paper prescription forms, triggered employee password resets, and prompted Epic to supply 400 Chromebooks, with recovery projected to take days to several weeks.</p><p>MyChart has been partially restored, though scheduling, bill payments, and refill requests remain unavailable, and Orlando Health has not disclosed the initial access vector or whether patient or employee data was stolen. ThreatLocker CEO Danny Jenkins also told <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">BleepingComputer</a> that his firm saw a sharp surge in exploit attempts amid the ongoing wave of AI-assisted attacks.</p>]]></description>
-  </item>
-    <item>
-      <title>Lido exits 1,144 Launchnodes Ethereum validators (~259,596 ETH) after infrastructure compromise</title>
-      <link>https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340</link>
-      <guid isPermaLink="false">lido-launchnodes-validator-exits-20261226141000</guid>
-      <pubDate>Sat, 26 Dec 2026 08:14:28 -0800</pubDate>
-      <enclosure url="https://europe1.discourse-cdn.com/flex013/uploads/lido/original/1X/8d3e77d0e4936c97f2b6189ab18370bd88fbe91e.png" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://europe1.discourse-cdn.com/flex013/uploads/lido/original/1X/8d3e77d0e4936c97f2b6189ab18370bd88fbe91e.png" alt=""/></p>
-<p>In a December 26, 2026 update on the Lido Governance forum, contributors confirmed an orderly precautionary exit of 1,144 Ethereum validators operated by Launchnodes—holding 259,596 ETH (~2.75% of Lido stake), with 182,897 ETH currently offline—following an infrastructure compromise. Launchnodes took the potentially impacted infrastructure offline on December 23, and Lido said its own protocol and smart contracts are unaffected.</p>
-<p>There is no indication that validator keys were accessed or of elevated slashing risk, and stETH holders and integrators need take no action. Most stake is migrating to other Curated Module operators over roughly 17 days, with an estimated reward impact of ~421 ETH (~0.17% of annual rewards) that Launchnodes will be asked to reimburse.</p>
-<p>Sources: <a href="https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340">Lido Governance Security Disclosure</a>, <a href="https://ripplecoinnews.com/lido-exits-launchnodes-validators-259596-eth/">RippleCoinNews</a>.</p>]]></description>
-    </item>
-    <item>
-    <title>AI-assisted attacks hit 50+ Chinese third-party payment firms via ERP/OA compromises</title>
-    <link>https://cryptobriefing.com/ai-cyberattack-chinese-payment-firms-millions-yuan/</link>
-    <guid isPermaLink="false">chinese-payment-firms-ai-erp-attack-20261226091250</guid>
-    <pubDate>Sat, 26 Dec 2026 07:55:49 -0800</pubDate>
-    <enclosure url="https://static.cryptobriefing.com/wp-content/uploads/2026/12/26105542/library-hackers-using-ai-tools-stole-millions-of-yuan-from-over-.jpg" type="image/jpeg" length="0" />
-    <description><![CDATA[<p><img src="https://static.cryptobriefing.com/wp-content/uploads/2026/12/26105542/library-hackers-using-ai-tools-stole-millions-of-yuan-from-over-.jpg" alt=""/></p><p>Hackers using AI tools compromised more than 50 Chinese third-party payment institutions by breaking into corporate ERP and office automation (OA) systems—with Kingdee and Yonyou products hit hardest—and targeting bank-enterprise direct connection settlement accounts, stealing millions of yuan. Attackers altered code to forge bank transfer instructions without manual review, draining hundreds of thousands to several million yuan from individual corporate accounts, with the most recent incident reported on the evening of Dec 24.</p><p>UnionPay confirmed that a fourth-party provider interface was compromised, allowing attackers to bypass UnionPay's own security controls. Read the full summary via <a href="https://cryptobriefing.com/ai-cyberattack-chinese-payment-firms-millions-yuan/">CryptoBriefing</a> (citing Caixin reporting).</p>]]></description>
-  </item>
-    <item>
-    <title>Apache MINA SSHD 2.21.0 and 3.0.0-M8 patch six flaws, led by gssapi-with-mic auth bypass (CVE-2026-113878)</title>
-    <link>https://www.openwall.com/lists/oss-security/2026/12/26/7</link>
-    <guid isPermaLink="false">apache-mina-sshd-six-cves-20261226091250</guid>
-    <pubDate>Sat, 26 Dec 2026 07:33:26 -0800</pubDate>
-    <description><![CDATA[<p>Apache disclosed six vulnerabilities in the Apache MINA SSHD Java library on Dec 26, 2026 (fixed in 2.21.0 and 3.0.0-M8), led by CVE-2026-113878 (CVSS 3.1 8.1), which allows bypassing the MIC check in server-side gssapi-with-mic SSH authentication across versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7. Also disclosed was CVE-2026-133125 (CVSS 3.1 7.5), an out-of-memory condition in sshd-core that can enable pre-authentication denial of service.</p><p>Four lower-severity flaws cover an SFTP file handle leak (CVE-2026-120321, CVSS 6.5), client-side authentication MitM exposure (CVE-2026-147699, CVSS 5.9), server-side SCP memory exhaustion with WinSCP clients (CVE-2026-124322), and accepting multiple service requests for the same service (CVE-2026-145781). See the <a href="https://www.openwall.com/lists/oss-security/2026/12/26/7">CVE-2026-113878</a>, <a href="https://www.openwall.com/lists/oss-security/2026/12/26/10">CVE-2026-133125</a>, and <a href="https://www.openwall.com/lists/oss-security/2026/12/26/12">CVE-2026-147699</a> oss-security advisories.</p>]]></description>
-  </item>
-    <item>
-<title>Italy's CSIRT reports active exploitation of unpatched Windows/Samba SMB signing flaw CVE-2026-126983</title>
-<link>https://www.acn.gov.it/portale/w/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb</link>
-<guid isPermaLink="false">smb-cve-2026-126983-exploited-20261226071532</guid>
-<pubDate>Sat, 26 Dec 2026 07:15:32 -0800</pubDate>
-<enclosure url="https://www.acn.gov.it/portale/documents/20119/1427037/Exploitation_9.webp/537cc3c8-f88c-8b02-cf36-c1c2476fb4bc?version=1.0&amp;t=1798298132644&amp;download=true" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://www.acn.gov.it/portale/documents/20119/1427037/Exploitation_9.webp/537cc3c8-f88c-8b02-cf36-c1c2476fb4bc?version=1.0&amp;t=1798298132644&amp;download=true" alt=""/></p><p>Italy's national cybersecurity agency (ACN / CSIRT Italia) issued alert AL01/261226/CSIRT-ITA on Dec 26 saying it detected active exploitation of CVE-2026-126983 (CVSS 7.4). The flaw is AES-GMAC nonce reuse in SMB 3.1.1 message signing in Windows and Samba. An on-path (man-in-the-middle) attacker can forge signed SMB requests and responses and read or modify the user's files. Microsoft advisory ADV260003 (Dec 23) offers mitigations but no patch, still marks the flaw as not exploited, and it is not in CISA KEV. ACN gave no details on targets or scale.</p><p>Sources: <a href="https://www.acn.gov.it/portale/w/rilevato-sfruttamento-attivo-in-rete-della-cve-2026-126983-presente-nel-protocollo-smb">ACN / CSIRT Italia alert</a>, <a href="https://www.rescana.com/post/microsoft-windows-smb-aes-gmac-signing-nonce-reuse-forge-signed-traffic-mitigate-now">Rescana analysis</a></p>]]></description>
-</item>
-    <item>
-      <title>KLM third-party uniform vendor breach exposes personal data of ~30,000 employees</title>
-      <link>https://www.air-journal.fr/en/2026-12-26-tense-christmas-at-klm-30000-staff-asked-to-change-their-passwords-following-a-cyberattack-on-their-uniform-supplier-5285257.html</link>
-      <guid isPermaLink="false">klm-uniform-supplier-breach-20261226160900</guid>
-      <pubDate>Sat, 26 Dec 2026 07:00:22 -0800</pubDate>
-      <enclosure url="https://www.air-journal.fr/wp-content/uploads/air-journal-passager-aeroport-amsterdam-schiphol-source-KLM-640x360.jpg" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://www.air-journal.fr/wp-content/uploads/air-journal-passager-aeroport-amsterdam-schiphol-source-KLM-640x360.jpg" alt=""/></p>
-<p>KLM Royal Dutch Airlines confirmed a breach of its third-party uniform supplier's online ordering system affecting roughly 30,000 staff members (including Transavia employees, per reporting citing De Telegraaf). Exposed data includes employee names, home addresses, job positions, order histories, and clothing sizes.</p>
-<p>KLM said its own internal networks were not impacted and asked affected employees to reset their Air France-KLM "Aravel" portal passwords as a precaution while warning against phishing. No passwords, ID copies, or financial records are reported stolen.</p>
-<p>Sources: <a href="https://www.air-journal.fr/en/2026-12-26-tense-christmas-at-klm-30000-staff-asked-to-change-their-passwords-following-a-cyberattack-on-their-uniform-supplier-5285257.html">Air Journal</a>, <a href="https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach">NL Times</a>, <a href="https://www.ibnews.com/2026/12/25/klm-third-party-uniform-system-hacked-exposing-data-of-around-30000-staff/">International Business News</a>.</p>]]></description>
-    </item>
-    <item>
-    <title>Rogers warns customers of cybersecurity incident exposing contact details</title>
-    <link>https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997</link>
-    <guid isPermaLink="false">rogers-cybersecurity-incident-20261226091250</guid>
-    <pubDate>Sat, 26 Dec 2026 06:42:59 -0800</pubDate>
-    <enclosure url="https://i.cbc.ca/ais/1eb7a96e-443e-4db9-b38e-b50b2b520db2,1798295266176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620" type="image/jpeg" length="0" />
-    <description><![CDATA[<p><img src="https://i.cbc.ca/ais/1eb7a96e-443e-4db9-b38e-b50b2b520db2,1798295266176/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3BResize%3D620" alt=""/></p><p>Canadian telecom Rogers disclosed on Dec 26, 2026 that a third party gained unauthorized access to an internal system used by employees serving internet and television customers in Ontario, New Brunswick, and Newfoundland and Labrador. The company said it identified the incident on Dec 20, engaged law enforcement, and has begun notifying affected customers.</p><p>Potentially accessed data includes names, addresses, email addresses, phone numbers, and account numbers; Rogers stated no credit card numbers, dates of birth, or passwords were involved. Details via <a href="https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997">CBC News</a>.</p>]]></description>
-  </item>
 </channel>
 </rss>
