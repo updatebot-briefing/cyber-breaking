@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 09:16:13 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:16:57 -0800</lastBuildDate>
     <item>
       <title>Ansible Galaxy attackers uploaded malicious collections that queried users' GitHub OAuth tokens</title>
       <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
@@ -70,6 +70,14 @@
       <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg" alt=""/></p><p>Google disclosed Dec 29, 2026 PT (Alphabet SEC 8-K and Google blog) that an attacker exploited a vulnerability involving an employee credential on Dec 24-25, 2026 to breach a standalone cloud testing environment and steal copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked access and says there are no signs of model tampering, insider involvement, or access to customer, user or training data; how much code/weights were taken is undisclosed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major AI model code theft disclosed by vendor/SEC; below breaking bar.</p><p><b>Affected:</b> Standalone Gemini cloud testing environment; two widely available models.</p><p><b>Exploitation:</b> Vendor-confirmed Dec 24-25, 2026 intrusion via employee-credential vulnerability.</p><p><b>Patch:</b> Access blocked; law enforcement investigation; no customer action stated.</p><p><b>Primary source:</b> https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</p><p><b>Dedup subject key:</b> google-gemini-4-code-theft-20261224</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/">bleepingcomputer.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Pluto Security reported Dec 28, 2026 PT that CVE-2026-81735 (CVSS 10.0), unauthenticated command execution in ByteDance UI-TARS MCP servers run in…</title>
+      <link>https://forethreat.com/news/bytedance-ui-tars-desktop-mcp-servers-cve-2026-81735-dec-2026/</link>
+      <guid isPermaLink="false">bytedance-ui-tars-cve-2026-81735-exploited-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://forethreat.com/media/2026/12/50bd557df1ff0a56-ui-tars-mcp-zd121-hero.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://forethreat.com/media/2026/12/50bd557df1ff0a56-ui-tars-mcp-zd121-hero.jpg" alt=""/></p><p>Pluto Security reported Dec 28, 2026 PT that CVE-2026-81735 (CVSS 10.0), unauthenticated command execution in ByteDance UI-TARS MCP servers run in HTTP mode, is being exploited in the wild, while the GitHub fix was never published to npm. Affected packages include mcp-http-server 1.2.4 and @agent-infra/mcp-server-commands/filesystem 1.2.29; stop HTTP-mode exposure, use stdio or bind localhost only, and note a separate unpatched DNS-rebinding flaw GHSA-h392-jwjc-v348.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Actively exploited CVSS 10 unauthenticated RCE, npm unpatched; limited install base, below breaking bar.</p><p><b>Affected:</b> UI-TARS-desktop MCP servers in HTTP mode; npm packages listed.</p><p><b>Exploitation:</b> VulnCheck KEV listing; Pluto says active exploitation, details withheld.</p><p><b>Patch:</b> Remove --port/--host (stdio), or --host 127.0.0.1; DNS rebinding remains.</p><p><b>Primary source:</b> https://forethreat.com/news/bytedance-ui-tars-desktop-mcp-servers-cve-2026-81735-dec-2026/</p><p><b>Dedup subject key:</b> cve-2026-81735-ui-tars</p><p>Source: <a href="https://forethreat.com/news/bytedance-ui-tars-desktop-mcp-servers-cve-2026-81735-dec-2026/">forethreat.com</a>.</p>]]></description>
     </item>
     <item>
       <title>PaperCut released NG/MF 26.0.8 and 25.0.15 on Dec 28, 2026 at 3:00 PM PT (23:00 UTC), fixing seven CVEs chained in targeted attacks on…</title>
