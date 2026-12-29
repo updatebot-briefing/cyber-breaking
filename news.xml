@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 09:15:30 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:16:13 -0800</lastBuildDate>
     <item>
       <title>Ansible Galaxy attackers uploaded malicious collections that queried users' GitHub OAuth tokens</title>
       <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
@@ -62,6 +62,14 @@
       <guid isPermaLink="false">citrix-cem-cloud-breach-20261229</guid>
       <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>Citrix disclosed Dec 28, 2026 PT that an attacker exploited Apache Axis CVE-2026-90436 on Dec 24 to breach its Endpoint Management (CEM) cloud production environment and copy customer data, including credentials, tokens, certificates, API keys, device location history and contact details for some customers. Citrix rebuilt the service and rotated its own secrets; all CEM cloud customers should rotate API keys/tokens and certificates, reset AD/Entra credentials and device-policy passwords, and review enrolled devices since Dec 24.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant vendor cloud breach with customer credential exposure; below breaking bar.</p><p><b>Affected:</b> Some CEM cloud customers; XenMobile on-prem not in data incident but patch CTX697472 advised.</p><p><b>Exploitation:</b> Vendor-confirmed Dec 24, 2026 intrusion via CVE-2026-90436; data copied.</p><p><b>Patch:</b> Rotate all CEM-configured secrets/certs, reset directory creds, hunt since Dec 24.</p><p><b>Primary source:</b> https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/</p><p><b>Dedup subject key:</b> citrix-cem-cloud-breach-20261224</p><p>Source: <a href="https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/">community.citrix.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Google disclosed Dec 29, 2026 PT (Alphabet SEC 8-K and Google blog) that an attacker exploited a vulnerability involving an employee credential on…</title>
+      <link>https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</link>
+      <guid isPermaLink="false">google-gemini-4-code-theft-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg" alt=""/></p><p>Google disclosed Dec 29, 2026 PT (Alphabet SEC 8-K and Google blog) that an attacker exploited a vulnerability involving an employee credential on Dec 24-25, 2026 to breach a standalone cloud testing environment and steal copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked access and says there are no signs of model tampering, insider involvement, or access to customer, user or training data; how much code/weights were taken is undisclosed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major AI model code theft disclosed by vendor/SEC; below breaking bar.</p><p><b>Affected:</b> Standalone Gemini cloud testing environment; two widely available models.</p><p><b>Exploitation:</b> Vendor-confirmed Dec 24-25, 2026 intrusion via employee-credential vulnerability.</p><p><b>Patch:</b> Access blocked; law enforcement investigation; no customer action stated.</p><p><b>Primary source:</b> https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</p><p><b>Dedup subject key:</b> google-gemini-4-code-theft-20261224</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/">bleepingcomputer.com</a>.</p>]]></description>
     </item>
     <item>
       <title>PaperCut released NG/MF 26.0.8 and 25.0.15 on Dec 28, 2026 at 3:00 PM PT (23:00 UTC), fixing seven CVEs chained in targeted attacks on…</title>
