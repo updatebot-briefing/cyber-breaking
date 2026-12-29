@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 09:20:36 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:21:39 -0800</lastBuildDate>
     <item>
       <title>Ansible Galaxy attackers uploaded malicious collections that queried users' GitHub OAuth tokens</title>
       <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
@@ -118,6 +118,13 @@
       <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg" alt=""/></p><p>Wyoming Gov. Mark Gordon declared a state of emergency Dec 28, 2026 PT after repeated December cyberattacks (Dec 8 CGI vendor disruption, Dec 9 mass-exploitation alert, Dec 20 and Dec 25 attacks) stole personal information of state employees and citizens and forced many government websites/services offline. Executive Order 2026-13 mobilizes National Guard cyber personnel and federal coordination; 30+ agencies/services are under evaluation/remediation with no restoration timeline.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material scope change: emergency declaration and confirmed personal-data theft; below breaking bar.</p><p><b>Affected:</b> Wyoming state agencies, employees and citizens; public services disrupted.</p><p><b>Exploitation:</b> State-confirmed attacks through Dec 25, 2026; some AI-assisted per ETS.</p><p><b>Patch:</b> Services offline/rebuilding on clean infrastructure; verify wyo.gov domains.</p><p><b>Primary source:</b> https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/</p><p><b>Dedup subject key:</b> wyoming-state-servers-cyberattack-20261221</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/">bleepingcomputer.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Singapore Pools disclosed Dec 29, 2026 PT that a cybersecurity incident detected Dec 26, 2026 in its customer identity-verification/onboarding system…</title>
+      <link>https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/</link>
+      <guid isPermaLink="false">singapore-pools-breach-494k-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Singapore Pools disclosed Dec 29, 2026 PT that a cybersecurity incident detected Dec 26, 2026 in its customer identity-verification/onboarding system exposed names, ID numbers, addresses, dates of birth and nationalities of about 494,000 branch/video-verified customers, plus about 500 supporting documents. The system was suspended/contained Dec 26, Singpass users and betting accounts/balances show no compromise, and affected customers will be emailed Dec 30.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Large identity-data breach (~494k); below breaking bar.</p><p><b>Affected:</b> Branch/video-verified Singapore Pools customers; Singpass unaffected.</p><p><b>Exploitation:</b> Company-confirmed unauthorized access detected Dec 26, 2026.</p><p><b>Patch:</b> System suspended; notifications Dec 30; watch for phishing/identity fraud.</p><p><b>Primary source:</b> https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/</p><p><b>Dedup subject key:</b> singapore-pools-breach-20261226</p><p>Source: <a href="https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/">reuters.com</a>.</p>]]></description>
     </item>
     <item>
       <title>PaperCut released NG/MF 26.0.8 and 25.0.15 on Dec 28, 2026 at 3:00 PM PT (23:00 UTC), fixing seven CVEs chained in targeted attacks on…</title>
