@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 09:16:57 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:17:00 -0800</lastBuildDate>
     <item>
       <title>Ansible Galaxy attackers uploaded malicious collections that queried users' GitHub OAuth tokens</title>
       <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
@@ -78,6 +78,14 @@
       <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://forethreat.com/media/2026/12/50bd557df1ff0a56-ui-tars-mcp-zd121-hero.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://forethreat.com/media/2026/12/50bd557df1ff0a56-ui-tars-mcp-zd121-hero.jpg" alt=""/></p><p>Pluto Security reported Dec 28, 2026 PT that CVE-2026-81735 (CVSS 10.0), unauthenticated command execution in ByteDance UI-TARS MCP servers run in HTTP mode, is being exploited in the wild, while the GitHub fix was never published to npm. Affected packages include mcp-http-server 1.2.4 and @agent-infra/mcp-server-commands/filesystem 1.2.29; stop HTTP-mode exposure, use stdio or bind localhost only, and note a separate unpatched DNS-rebinding flaw GHSA-h392-jwjc-v348.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Actively exploited CVSS 10 unauthenticated RCE, npm unpatched; limited install base, below breaking bar.</p><p><b>Affected:</b> UI-TARS-desktop MCP servers in HTTP mode; npm packages listed.</p><p><b>Exploitation:</b> VulnCheck KEV listing; Pluto says active exploitation, details withheld.</p><p><b>Patch:</b> Remove --port/--host (stdio), or --host 127.0.0.1; DNS rebinding remains.</p><p><b>Primary source:</b> https://forethreat.com/news/bytedance-ui-tars-desktop-mcp-servers-cve-2026-81735-dec-2026/</p><p><b>Dedup subject key:</b> cve-2026-81735-ui-tars</p><p>Source: <a href="https://forethreat.com/news/bytedance-ui-tars-desktop-mcp-servers-cve-2026-81735-dec-2026/">forethreat.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Phoenix Contact said Dec 28, 2026 PT a cyberattack stole data and forced precautionary IT shutdowns disrupting business operations, with restrictions…</title>
+      <link>https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/</link>
+      <guid isPermaLink="false">phoenix-contact-cyberattack-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg" alt=""/></p><p>Phoenix Contact said Dec 28, 2026 PT a cyberattack stole data and forced precautionary IT shutdowns disrupting business operations, with restrictions expected through the week. The German industrial automation giant says the pattern indicates ransomware preparation, but has not confirmed encryption, critical business data theft, or compromise of its industrial products; no group had claimed it as of Dec 29 PT.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant OT vendor data theft/disruption; below breaking bar.</p><p><b>Affected:</b> Phoenix Contact IT systems; product compromise not confirmed.</p><p><b>Exploitation:</b> Vendor-confirmed data theft; ransomware-prep pattern.</p><p><b>Patch:</b> Systems offline/restoring; customers watch PSIRT updates.</p><p><b>Primary source:</b> https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/</p><p><b>Dedup subject key:</b> phoenix-contact-cyberattack-20261228</p><p>Source: <a href="https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/">securityweek.com</a>.</p>]]></description>
     </item>
     <item>
       <title>PaperCut released NG/MF 26.0.8 and 25.0.15 on Dec 28, 2026 at 3:00 PM PT (23:00 UTC), fixing seven CVEs chained in targeted attacks on…</title>
