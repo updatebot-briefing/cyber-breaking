@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 09:07:59 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:15:30 -0800</lastBuildDate>
     <item>
       <title>Ansible Galaxy attackers uploaded malicious collections that queried users' GitHub OAuth tokens</title>
       <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
@@ -55,6 +55,13 @@
       <pubDate>Tue, 29 Dec 2026 09:07:54 -0800</pubDate>
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg" alt=""/></p><p>The MCP servers shipped with UI-TARS-desktop listen on all interfaces in HTTP mode with no authentication, letting attackers run commands as the server user. The fix was merged on GitHub but never published to three npm packages, and the project was archived Nov 9.</p><p>Pluto Security reports active exploitation; remove or firewall exposed UI-TARS MCP servers.</p><p>Source: <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html">The Hacker News</a></p>]]></description>
+    </item>
+    <item>
+      <title>Citrix disclosed Dec 28, 2026 PT that an attacker exploited Apache Axis CVE-2026-90436 on Dec 24 to breach its Endpoint Management (CEM) cloud…</title>
+      <link>https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/</link>
+      <guid isPermaLink="false">citrix-cem-cloud-breach-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Citrix disclosed Dec 28, 2026 PT that an attacker exploited Apache Axis CVE-2026-90436 on Dec 24 to breach its Endpoint Management (CEM) cloud production environment and copy customer data, including credentials, tokens, certificates, API keys, device location history and contact details for some customers. Citrix rebuilt the service and rotated its own secrets; all CEM cloud customers should rotate API keys/tokens and certificates, reset AD/Entra credentials and device-policy passwords, and review enrolled devices since Dec 24.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant vendor cloud breach with customer credential exposure; below breaking bar.</p><p><b>Affected:</b> Some CEM cloud customers; XenMobile on-prem not in data incident but patch CTX697472 advised.</p><p><b>Exploitation:</b> Vendor-confirmed Dec 24, 2026 intrusion via CVE-2026-90436; data copied.</p><p><b>Patch:</b> Rotate all CEM-configured secrets/certs, reset directory creds, hunt since Dec 24.</p><p><b>Primary source:</b> https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/</p><p><b>Dedup subject key:</b> citrix-cem-cloud-breach-20261224</p><p>Source: <a href="https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/">community.citrix.com</a>.</p>]]></description>
     </item>
     <item>
       <title>PaperCut released NG/MF 26.0.8 and 25.0.15 on Dec 28, 2026 at 3:00 PM PT (23:00 UTC), fixing seven CVEs chained in targeted attacks on…</title>
