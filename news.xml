@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 09:17:00 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:18:05 -0800</lastBuildDate>
     <item>
       <title>Ansible Galaxy attackers uploaded malicious collections that queried users' GitHub OAuth tokens</title>
       <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
@@ -86,6 +86,14 @@
       <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg" alt=""/></p><p>Phoenix Contact said Dec 28, 2026 PT a cyberattack stole data and forced precautionary IT shutdowns disrupting business operations, with restrictions expected through the week. The German industrial automation giant says the pattern indicates ransomware preparation, but has not confirmed encryption, critical business data theft, or compromise of its industrial products; no group had claimed it as of Dec 29 PT.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant OT vendor data theft/disruption; below breaking bar.</p><p><b>Affected:</b> Phoenix Contact IT systems; product compromise not confirmed.</p><p><b>Exploitation:</b> Vendor-confirmed data theft; ransomware-prep pattern.</p><p><b>Patch:</b> Systems offline/restoring; customers watch PSIRT updates.</p><p><b>Primary source:</b> https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/</p><p><b>Dedup subject key:</b> phoenix-contact-cyberattack-20261228</p><p>Source: <a href="https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/">securityweek.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>mailcow released 2026-12b on Dec 28, 2026 at 7:11 AM PT (15:11 UTC) as a critical update after reports of exploitation of an unauthenticated SOGo…</title>
+      <link>http://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
+      <guid isPermaLink="false">mailcow-sogo-file-read-exploited-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1700-nu-rw-lo-l85-e365/mailcow.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1700-nu-rw-lo-l85-e365/mailcow.jpg" alt=""/></p><p>mailcow released 2026-12b on Dec 28, 2026 at 7:11 AM PT (15:11 UTC) as a critical update after reports of exploitation of an unauthenticated SOGo file-read flaw that can expose the internal Dovecot master credential and access every mailbox on the server. All mailcow installs before 2026-12b with SOGo enabled (default) are affected, including 2026-12/12a; update now, verify sogo:5.12.14-2/dovecot:2.3.21.1-7 images, and change any manually set DOVECOT_MASTER_PASS.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Exploited unauthenticated flaw exposing all mailboxes; below breaking bar.</p><p><b>Affected:</b> mailcow before 2026-12b with SOGo enabled; upstream SOGo 5.12.14 unpatched release.</p><p><b>Exploitation:</b> mailcow reports attacks already exploiting it Dec 28, 2026.</p><p><b>Patch:</b> Update to 2026-12b; rotate master pass; or disable SOGo/nginx workaround.</p><p><b>Primary source:</b> http://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</p><p><b>Dedup subject key:</b> mailcow-sogo-file-read-20261228</p><p>Source: <a href="http://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html">thehackernews.com</a>.</p>]]></description>
     </item>
     <item>
       <title>PaperCut released NG/MF 26.0.8 and 25.0.15 on Dec 28, 2026 at 3:00 PM PT (23:00 UTC), fixing seven CVEs chained in targeted attacks on…</title>
