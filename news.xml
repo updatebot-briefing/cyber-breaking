@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 09:18:49 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:19:42 -0800</lastBuildDate>
     <item>
       <title>Ansible Galaxy attackers uploaded malicious collections that queried users' GitHub OAuth tokens</title>
       <link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
@@ -102,6 +102,14 @@
       <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1700-nu-rw-lo-l85-e365/linux-firew.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1700-nu-rw-lo-l85-e365/linux-firew.jpg" alt=""/></p><p>Ikotas Labs disclosed BunkerBuster (CVE-2026-157642) on Dec 28, 2026 PT, a Linux kernel IPv6 Netfilter fragment-reassembly flaw present since 3.13 that lets public IPv6 traffic reach services the host firewall blocks, demonstrated against SSH on Ubuntu/Arch (authentication still applies). Upstream fixes are in 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4, separate from CVE-2026-139281; major distros had not shipped stable fixes as of Dec 29 PT and no exploitation was reported.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major firewall-bypass disclosure affecting most unpatched kernels; no exploitation, below breaking bar.</p><p><b>Affected:</b> Linux since 3.13 with IPv6 conntrack; distro kernels pending.</p><p><b>Exploitation:</b> No attacks/public exploit code reported; demo only.</p><p><b>Patch:</b> Patch kernel/distro update; block ports upstream until fixed.</p><p><b>Primary source:</b> http://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html</p><p><b>Dedup subject key:</b> cve-2026-157642-bunkerbuster</p><p>Source: <a href="http://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html">thehackernews.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>New Dec 29, 2026 PT reporting on the Ansible Galaxy breach says the Dec 7, 2026 zero-day import-worker attack exposed in public logs 31 Galaxy API…</title>
+      <link>https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/</link>
+      <guid isPermaLink="false">ansible-galaxy-token-exposure-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://www.securityweek.com/wp-content/uploads/2025/10/Red-Hat.jpeg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2025/10/Red-Hat.jpeg" alt=""/></p><p>New Dec 29, 2026 PT reporting on the Ansible Galaxy breach says the Dec 7, 2026 zero-day import-worker attack exposed in public logs 31 Galaxy API tokens, 62 GitHub user tokens, the production database password, an AWS key pair and admin credentials, while StepSecurity found no malicious changes in 1,026 collection versions published Dec 7-26 (tampering not fully ruled out). Galaxy remains offline, credentials rotated/sessions ended; users should revoke Galaxy GitHub access, rotate publishing tokens, and verify collections fetched since Dec 7.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material scope change: token/credential exposure quantified and collection review results; below breaking bar.</p><p><b>Affected:</b> Ansible Galaxy users/publishers, GitHub-linked accounts, collections since Dec 7.</p><p><b>Exploitation:</b> Vendor/researcher-confirmed Dec 7 zero-day exploitation.</p><p><b>Patch:</b> Revoke GitHub access, rotate tokens, verify downloads since Dec 7.</p><p><b>Primary source:</b> https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/</p><p><b>Dedup subject key:</b> ansible-galaxy-registry-breach-20261228</p><p>Source: <a href="https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/">securityweek.com</a>.</p>]]></description>
     </item>
     <item>
       <title>PaperCut released NG/MF 26.0.8 and 25.0.15 on Dec 28, 2026 at 3:00 PM PT (23:00 UTC), fixing seven CVEs chained in targeted attacks on…</title>
