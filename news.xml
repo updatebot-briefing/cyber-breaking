@@ -7,8 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 09:30:08 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:15:00 -0800</lastBuildDate>
     <item>
+<title>Princess Cruises phishing emails use real customer booking data</title>
+<link>https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/</link>
+<guid isPermaLink="false">princess-cruises-booking-data-phishing-20261230101500</guid>
+<pubDate>Wed, 30 Dec 2026 10:15:00 -0800</pubDate>
+<enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/30/princess-cruise-sun-princess.jpg" type="image/jpeg" length="0"/>
+<description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/30/princess-cruise-sun-princess.jpg" alt=""/></p><p>Since Dec 27, 2026, Princess Cruises customers have been getting phishing emails that contain accurate reservation details: names, booking references, sailing dates, cabin numbers and exact fares. That suggests customer booking data was exposed. The emails came from a legitimate princesscruises.com address, passed SPF, DKIM and DMARC, and threatened to cancel bookings unless victims "updated" their card on the look-alike site princesscruises-booking[.]com.</p><p>Princess has not confirmed a breach. Customers should not click payment links in these emails and should contact the cruise line directly.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/">BleepingComputer</a></p>]]></description>
+</item>
+<item>
       <title>CISA KEV adds 8 exploited flaws: VMware vCenter, Trellix HX Console chain, four PaperCut NG/MF bugs</title>
       <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
       <guid isPermaLink="false">kev-20261230-vcenter-trellix-papercut-20261230092400</guid>
@@ -386,88 +394,14 @@
       <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>Bunnings emailed all online customers on Dec 26-27, 2026 warning their personal information may have been illegally accessed, expanding beyond the roughly 70,000 Australian/New Zealand customer and supplier records first disclosed after discovery on Dec 9, 2026. The warning covers possible names, emails, phone and billing/delivery addresses, online order details and Flybuys numbers, including some customers earlier told they were unaffected; Bunnings says no evidence passwords, dates of birth or card details were accessed. Two linked incidents in different systems shared a root-cause vulnerability Bunnings says is remediated, and total affected remains unknown.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material scope expansion of significant retail breach to all online customers; below breaking bar.</p><p><b>Affected:</b> Bunnings AU/NZ online customers (total unknown) plus ~70,000 initially identified customer/supplier records.</p><p><b>Exploitation evidence:</b> Bunnings incident page (updated Dec 18, 2026) and Dec 26-27 customer emails reported Dec 27, 2026.</p><p><b>Patch remediation:</b> Root cause remediated per Bunnings; customers warned about phishing, verify sender domain.</p><p><b>Primary source:</b> https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident</p><p><b>Dedup subject key:</b> bunnings-breach-scope-expansion-20261227</p><p>Source: <a href="https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident">bunnings.com.au</a>.</p>]]></description>
     </item>
-    <item>
-      <title>South Korean food company Orion disclosed Dec 27, 2026 that attackers intruded into its supplier cooperation portal and some internal systems on Dec…</title>
-      <link>https://en.sedaily.com/business/2026/12/27/orion-partner-portal-hacked-leaking-2440-pieces-of-personal</link>
-      <guid isPermaLink="false">orion-supplier-portal-breach-2440-20261227</guid>
-      <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
-      <enclosure url="https://wimg.sedaily.com/news/cms/2026/12/27/news-p.v1.20261227.55242a03282a4c689343ddc32685603f_P1.jpeg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://wimg.sedaily.com/news/cms/2026/12/27/news-p.v1.20261227.55242a03282a4c689343ddc32685603f_P1.jpeg" alt=""/></p><p>South Korean food company Orion disclosed Dec 27, 2026 that attackers intruded into its supplier cooperation portal and some internal systems on Dec 23-24, 2026, exposing 2,440 personal records including 65 employee contacts. Exposed supplier data includes names, dates of birth, mobile numbers, emails, home addresses and resident registration numbers, with some documents also containing bank, passport or licence details. Orion said it isolated servers, revoked stolen cloud access, reported the breach to authorities on Dec 24, 2026 and is still investigating the entry route and full scope.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant supplier-portal breach with national ID numbers; below breaking bar.</p><p><b>Affected:</b> 2,440 records, supplier representatives and 65 Orion employees.</p><p><b>Exploitation evidence:</b> Orion Dec 27, 2026 disclosure via Korean reporting; attachments/posts accessed Dec 23-24, 2026.</p><p><b>Patch remediation:</b> Servers isolated, stolen cloud access revoked, authorities notified, notifications underway.</p><p><b>Primary source:</b> https://en.sedaily.com/business/2026/12/27/orion-partner-portal-hacked-leaking-2440-pieces-of-personal</p><p><b>Dedup subject key:</b> orion-supplier-portal-breach-20261227</p><p>Source: <a href="https://en.sedaily.com/business/2026/12/27/orion-partner-portal-hacked-leaking-2440-pieces-of-personal">en.sedaily.com</a>.</p>]]></description>
-    </item>
-    <item>
-<title>Vodafone data breach exposes banking details of some UK customers</title>
-<link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
-<guid isPermaLink="false">vodafone-uk-breach-20261227084000</guid>
-<pubDate>Sun, 27 Dec 2026 08:40:00 -0800</pubDate>
-<enclosure url="https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg" alt=""/></p><p>Vodafone confirmed that an unauthorized third party accessed its systems, exposing personal information, bank account details, and partial payment card data for fewer than 25,000 UK customers. The company says it discovered the access on December 22, 2026, took the affected systems offline right away, and has notified affected customers directly.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">BleepingComputer</a></p>]]></description>
-</item>
-    <item>
-<title>Bank of Cyprus suspends web banking and Joey app after suspected cyberattack</title>
-<link>https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack</link>
-<guid isPermaLink="false">bank-of-cyprus-suspected-cyberattack-20261227011800</guid>
-<pubDate>Sun, 27 Dec 2026 01:18:00 -0800</pubDate>
-<enclosure url="https://cyprus-mail.com/wp-content/uploads/2025/09/the-bank-of-cyprus-BoC-image-credit-Kyriacos-Nicolaou-1.jpg" type="image/jpeg" length="0"/>
-<description><![CDATA[<p><img src="https://cyprus-mail.com/wp-content/uploads/2025/09/the-bank-of-cyprus-BoC-image-credit-Kyriacos-Nicolaou-1.jpg" alt=""/></p><p>Bank of Cyprus, the island's largest lender (about €30 billion in assets), temporarily suspended Web Banking, the Joey app and several insurance portals (myGenikes, myEurolife) on Dec 27 after detecting suspicious activity possibly tied to a cyberattack. The bank says the incident was contained, with no indication so far of personal-data leakage or unauthorized transactions. The mobile banking app and cards keep working, and restoration awaits security checks.</p><p>Source: <a href="https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack">Cyprus Mail</a></p>]]></description>
-</item>
-    <item>
-      <title>OpenSign CVE-2026-160414 (CVSS 4.0 9.3): unauthenticated contact account takeover via default email password</title>
-      <link>https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password</link>
-      <guid isPermaLink="false">opensign-cve-2026-160414-20261226150838</guid>
-      <pubDate>Sat, 26 Dec 2026 13:34:35 -0800</pubDate>
-      <enclosure url="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_OpenSign+through+3.3.3+Account+Takeover+via+Email+Address+Default+Password,date_2026-12-26,headline_Advisories,cves_CVE-2026-160414,props_eyJhZmZlY3RpbmciOlsiT3BlblNpZ24gPD0gMy4zLjMiXX0,severity_CRITICAL,cvss_9.3,p_Ii9hZHZpc29yaWVzL29wZW5zaWduLXRocm91Z2gtMy4zLjMtYWNjb3VudC10YWtlb3Zlci12aWEtZW1haWwtYWRkcmVzcy1kZWZhdWx0LXBhc3N3b3JkIg,s_Jrr4BrTIpUTMNBof.png" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://www.vulncheck.com/_og/d/c_Advisory,icon_i-mdi-comment-alert,title_OpenSign+through+3.3.3+Account+Takeover+via+Email+Address+Default+Password,date_2026-12-26,headline_Advisories,cves_CVE-2026-160414,props_eyJhZmZlY3RpbmciOlsiT3BlblNpZ24gPD0gMy4zLjMiXX0,severity_CRITICAL,cvss_9.3,p_Ii9hZHZpc29yaWVzL29wZW5zaWduLXRocm91Z2gtMy4zLjMtYWNjb3VudC10YWtlb3Zlci12aWEtZW1haWwtYWRkcmVzcy1kZWZhdWx0LXBhc3N3b3JkIg,s_Jrr4BrTIpUTMNBof.png" alt=""/></p>
-<p>VulnCheck published CVE-2026-160414 (CVSS 4.0 9.3, CVSS 3.1 9.1, CWE-1393) on December 26, 2026 at 1:34 PM PT for an authentication bypass affecting OpenSignLabs OpenSign through version 3.3.3. Unauthenticated attackers can log in as contacts via /app/login or the loginuser function by using the target contact&#x27;s email address as both the username and password.</p>
-<p>Once authenticated, an attacker can read, download, and modify signer documents and change the password to take over the account. No active exploitation in the wild has been reported, and v3.3.3 remains the latest published release tag on GitHub as of disclosure.</p>
-<p>Sources: <a href="https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password">VulnCheck advisory</a>, <a href="https://cveawg.mitre.org/api/cve/CVE-2026-160414">CVE-2026-160414 record</a>, <a href="https://github.com/OpenSignLabs/OpenSign/pull/2375#discussion_r4997855803">OpenSign PR #2375</a>, <a href="https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.3">OpenSign v3.3.3 release</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>xmlseclibs CVE-2026-160417 (CVSS 4.0 9.1): XML signature forgery via empty HMAC-SHA1 key</title>
-      <link>https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq</link>
-      <guid isPermaLink="false">xmlseclibs-cve-2026-160417-20261226160900</guid>
-      <pubDate>Sat, 26 Dec 2026 13:34:32 -0800</pubDate>
-      <enclosure url="https://opengraph.githubassets.com/8621645687d2c52bb0b8b1d91a2c604e94ad645bce96c8085b3cbfe5055ec49b/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://opengraph.githubassets.com/8621645687d2c52bb0b8b1d91a2c604e94ad645bce96c8085b3cbfe5055ec49b/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq" alt=""/></p>
-<p>VulnCheck published CVE-2026-160417 (CVSS 4.0 9.1, CVSS 3.1 7.4, CWE-347) on December 26, 2026 at 1:34 PM PT alongside maintainer advisory GHSA-mwcm-wf7h-hmgq (7:48 AM PT) for robrichards/xmlseclibs, a widely used PHP XML security library. In versions before 3.2.1 and 4.0.0 before 5.0.3, XMLSecurityKey::verifySignature() accepts empty or unset HMAC-SHA1 keys (5.0.0–5.0.2 only when legacy mode, allowedSignatureAlgorithms, or direct verifySignature() calls are used).</p>
-<p>Where an application's HMAC key is empty or unset, unauthenticated attackers can compute a valid HMAC using the publicly known empty key to forge signed XML such as authentication assertions. Maintainers fixed the issue in xmlseclibs 3.2.1 and 5.0.3, and no active exploitation in the wild has been reported.</p>
-<p>Sources: <a href="https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq">GHSA-mwcm-wf7h-hmgq</a>, <a href="https://www.vulncheck.com/advisories/xmlseclibs-before-3.2.1-and-4.0.0-before-5.0.3-signature-forgery-via-empty-hmac-key">VulnCheck advisory</a>, <a href="https://cveawg.mitre.org/api/cve/CVE-2026-160417">CVE-2026-160417 record</a>, <a href="https://github.com/robrichards/xmlseclibs/releases/tag/3.2.1">3.2.1 release</a>, <a href="https://github.com/robrichards/xmlseclibs/releases/tag/5.0.3">5.0.3 release</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>University of Arizona disables NetID systems, email, and Teams after cybersecurity incident</title>
-      <link>https://www.kold.com/2026/12/26/u-limits-access-university-systems-after-cybersecurity-incident/</link>
-      <guid isPermaLink="false">uofa-cybersecurity-incident-netid-outage-20261226141000</guid>
-      <pubDate>Sat, 26 Dec 2026 11:49:10 -0800</pubDate>
-      <enclosure url="https://gray-kold-prod.gtv-cdn.com/resizer/v2/RRDL2W5YEFFGXKSEHUWGWH4V4Y.jpg?auth=d8b1c8ce63620fac0b18fb13263fa56b0eaad60a04c6e9fc9b1e87bab73daa12&amp;width=1200&amp;height=600&amp;smart=true" type="image/jpeg" length="0" />
-      <description><![CDATA[<p><img src="https://gray-kold-prod.gtv-cdn.com/resizer/v2/RRDL2W5YEFFGXKSEHUWGWH4V4Y.jpg?auth=d8b1c8ce63620fac0b18fb13263fa56b0eaad60a04c6e9fc9b1e87bab73daa12&width=1200&height=600&smart=true" alt=""/></p>
-<p>The University of Arizona announced at 11:00 AM PT on December 26, 2026 that it is responding to a cybersecurity incident that occurred on December 24. As a precaution, the university temporarily cut off access to systems requiring NetID authentication, including Microsoft 365 (Outlook email and Teams), UAccess, EDGE Learning, Brightspace (D2L), and Box.</p>
-<p>Officials urged students and staff to report any suspicious email activity or unexpected Duo two-factor authentication prompts to security@arizona.edu, and university police noted there is no physical threat to campus. No threat actor or scope of impact has been disclosed yet.</p>
-<p>Sources: <a href="https://it.arizona.edu/incident">University of Arizona UITS Incident Updates</a>, <a href="https://www.kold.com/2026/12/26/u-limits-access-university-systems-after-cybersecurity-incident/">KOLD 13 News</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>PointClickCare confirms Senior Care EHR outage is a security incident; phased restoration underway</title>
-      <link>https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306</link>
-      <guid isPermaLink="false">pointclickcare-security-incident-confirmed-20261226110700</guid>
-      <pubDate>Sat, 26 Dec 2026 11:07:00 -0800</pubDate>
-      <description><![CDATA[<p>At 11:07 AM PT (2:07 PM EST) on December 26, 2026, PointClickCare updated its <a href="https://status.io/pages/incident/5294ba94eb31165352000040/6b2ebe591c9a31195ed83306">incident status page</a> to confirm that the disruption affecting its Senior Care EHR platform is a security incident, escalating from yesterday's notice of "suspicious activity."</p>
-<p>The company said its security team and external cybersecurity consultants completed necessary security checks and that it is bringing the platform back online in phases today while monitoring performance and security. PointClickCare has not named an attacker or disclosed whether resident data was accessed; see also the <a href="https://status.pointclickcare.com/">PointClickCare service status page</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Paris law firm Darrois Villey Maillot Brochier confirms cyberattack; Anubis claims 991 GB stolen</title>
-      <link>https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226</link>
-      <guid isPermaLink="false">darrois-law-firm-cyberattack-20261226171200</guid>
-      <pubDate>Sat, 26 Dec 2026 10:20:00 -0800</pubDate>
-      <enclosure url="https://i.f1g.fr/media/cms/1200x630_crop/2026/12/26/9d750895d9069be5afeda6e35acaec2f3d6f5bd26800169ae3611db2b6dfade6.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://i.f1g.fr/media/cms/1200x630_crop/2026/12/26/9d750895d9069be5afeda6e35acaec2f3d6f5bd26800169ae3611db2b6dfade6.jpg" alt=""/></p><p>Leading Paris corporate law firm Darrois Villey Maillot Brochier confirmed to AFP on December 26, 2026 that it suffered a cybersecurity incident, filed a criminal complaint, and is notifying clients directly. The firm represents high-profile clients including former French President Nicolas Sarkozy, Telegram founder Pavel Durov, and the Altrad Group.</p><p>Ransomware group Anubis claimed responsibility on December 24, alleging theft of 991 GB of confidential legal, financial, and commercial files with a leak threat around December 29; French Breaches noted the authenticity and scope of the stolen data remain unverified. Sources: <a href="https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226">Le Figaro</a> and <a href="https://gladiacteur.com/le-cabinet-d-avocats-darrois-revendique-un-piratage-de-991-go/">Gladiacteur</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Antarctic Wallet confirms internal system hack as on-chain trackers trace ~1,565 ETH (~$2.5M) drained</title>
-      <link>https://publicaml.org/antarctic-wallet-hack/</link>
-      <guid isPermaLink="false">antarctic-wallet-hack-20261226102000</guid>
-      <pubDate>Sat, 26 Dec 2026 10:20:00 -0800</pubDate>
-      <enclosure url="https://publicaml.org/og-image.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://publicaml.org/og-image.png" alt=""/></p>
-<p>Custodial crypto service Antarctic Wallet confirmed an internal system hack at 3:12 AM PT on December 26, shut down its servers, and pledged to cover losses from reserves. On-chain investigators at <a href="https://publicaml.org/antarctic-wallet-hack/">PublicAML</a> traced roughly 1,565 ETH (~$2.5 million) entering the attacker's main wallet from networks including TRON, Ethereum, BNB Chain, Polygon, Arbitrum, Base, Optimism, Avalanche, and Solana.</p>
-<p>About 913.5 ETH was dispersed across 55 addresses before the company confirmed the breach, with roughly 251 ETH reaching deposit addresses at Bybit, HitBTC, and HTX and 390.1 ETH still sitting in the main wallet as of 10:20 AM PT. Users are warned not to send funds to Antarctic Wallet deposit addresses until recovery is confirmed; see also <a href="https://www.panews.io/articles/01a2b24f-00d0-773c-bf7c-b07b51ca13a2">PANews</a>.</p>]]></description>
-    </item>
+    
+    
+    
+    
+    
+    
+    
+    
+    
   </channel>
 </rss>
