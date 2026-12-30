@@ -7,7 +7,14 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 10:15:00 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:15:10 -0800</lastBuildDate>
+    <item>
+      <title>Vagaro disclosed that on Oct 23, 2026 an unauthorized party using automated AI-enabled tools accessed account information for business owners…</title>
+      <link>https://support.vagaro.com/hc/en-us/articles/60114863147419-Security-Notice-What-to-Know-About-a-Recent-Vagaro-Data-Breach</link>
+      <guid isPermaLink="false">vagaro-breach-16-9m-credentials-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 14:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Vagaro disclosed that on Oct 23, 2026 an unauthorized party using automated AI-enabled tools accessed account information for business owners, employees and customers, and notifications ran Dec 21-30, 2026 (PT). Delaware's breach database lists 16,880,667 people affected, with names, dates of birth, usernames, emails and login credentials involved; reporting on Vagaro's Washington AG letter says encrypted passwords and the decryption-key file were taken, so passwords are treated as readable. Vagaro says no payment, bank, SSN or driver's-license data was involved, made 2FA mandatory for new logins, and urges password changes anywhere the password was reused.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach: 16.9M listed affected and readable-password risk; below breaking bar.</p><p><b>Affected:</b> Vagaro business owners, employees and customers; Delaware database total 16,880,667 (people vs accounts not specified there).</p><p><b>Exploitation:</b> Unauthorized access Oct 23, 2026 via automated AI-enabled tools; investigation concluded Dec 7, 2026; no evidence of misuse reported by Vagaro.</p><p><b>Patch:</b> Change Vagaro password via app/official site and anywhere reused; 2FA mandatory for new logins; watch for phishing.</p><p><b>Primary source:</b> https://support.vagaro.com/hc/en-us/articles/60114863147419-Security-Notice-What-to-Know-About-a-Recent-Vagaro-Data-Breach</p><p><b>Dedup subject key:</b> vagaro-breach-20261230</p><p>Source: <a href="https://support.vagaro.com/hc/en-us/articles/60114863147419-Security-Notice-What-to-Know-About-a-Recent-Vagaro-Data-Breach">support.vagaro.com</a>.</p>]]></description>
+    </item>
     <item>
 <title>Princess Cruises phishing emails use real customer booking data</title>
 <link>https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/</link>
