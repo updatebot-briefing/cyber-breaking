@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 09:19:45 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:21:49 -0800</lastBuildDate>
     <item>
       <title>CISA KEV adds 8 exploited flaws: VMware vCenter, Trellix HX Console chain, four PaperCut NG/MF bugs</title>
       <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
@@ -61,6 +61,13 @@
       <guid isPermaLink="false">rpg-stealer-macos-chrome-update-20261230</guid>
       <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>Jamf Threat Labs disclosed Dec 29, 2026, covered Dec 30, 2026 PT, RPG Stealer, a Developer ID-signed macOS infostealer/RAT delivered via a ClickFix fake Chrome update Terminal command. It steals browser passwords/cookies, Keychain, crypto wallets and AI coding-tool credentials (Claude Code, Codex, GitHub Copilot), and provides shell, keylogging and hidden-browser session hijacking on macOS 27+. Apple revoked the DRASA STUDIO LTD signing certificate, valid from Dec 7, 2026, after disclosure.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Signed macOS RAT/stealer targeting AI-tool credentials; below breaking bar, social-engineering delivery.</p><p><b>Affected:</b> macOS 27+ Intel/Apple silicon users tricked into Terminal curl command.</p><p><b>Exploitation:</b> Loader first on VirusTotal ~Dec 18, 2026; no victim count published.</p><p><b>Patch:</b> Never paste update commands into Terminal; treat hits as full compromise, rotate sessions/tokens; cert revoked.</p><p><b>Primary source:</b> https://www.hackerposts.org/en/blog/rpg-stealer-macos-chrome-updater-ai-creds</p><p><b>Dedup subject key:</b> rpg-stealer-macos-20261230</p><p>Source: <a href="https://www.hackerposts.org/en/blog/rpg-stealer-macos-chrome-updater-ai-creds">hackerposts.org</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>The Apache Software Foundation disclosed Dec 21, 2026, with broader coverage Dec 30, 2026 PT, that on Dec 8, 2026 it identified unauthorized access…</title>
+      <link>https://infra.apache.org/blog/security-notice-2026.html</link>
+      <guid isPermaLink="false">apache-software-foundation-syncope-breach-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
+      <description><![CDATA[<p>The Apache Software Foundation disclosed Dec 21, 2026, with broader coverage Dec 30, 2026 PT, that on Dec 8, 2026 it identified unauthorized access to internal systems, backups and stored credentials via its public Apache Syncope demo, which handed out admin credentials. The default ConnId CMD connector let an admin run server commands (CVE-2026-149407, CVSS 7.2). ASF took the demo offline, closed access paths and replaced exposed credentials, and does not believe project source code or releases were affected; Syncope users should upgrade to 4.1.5/4.2.0 and remove the CMD bundle JAR.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach of ASF internal infrastructure/backups/credentials; below breaking bar, no project code believed affected.</p><p><b>Affected:</b> ASF internal systems/backups; Syncope 3.0.0-M0-3.0.16, 4.0.0-M0-4.0.9, 4.1.0-M0-4.1.4.</p><p><b>Exploitation:</b> Intrusion via public demo admin creds + CVE-2026-149407; found Dec 8, 2026; start/actor/data copied undisclosed.</p><p><b>Patch:</b> Upgrade Syncope 4.1.5/4.2.0 (Dec 18), remove ConnId CMD JAR on all versions, restart Core; ASF rotated credentials.</p><p><b>Primary source:</b> https://infra.apache.org/blog/security-notice-2026.html</p><p><b>Dedup subject key:</b> apache-software-foundation-syncope-breach-20261230</p><p>Source: <a href="https://infra.apache.org/blog/security-notice-2026.html">infra.apache.org</a>.</p>]]></description>
     </item>
     <item>
       <title>SOCRadar reported Dec 29, 2026 PT that on Dec 24, 2026 an operator scanned 9,337 Citrix NetScaler endpoints and used CVE-2026-19490, a SAML…</title>
