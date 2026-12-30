@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 14:15:16 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:15:11 -0800</lastBuildDate>
+    <item>
+      <title>SOCRadar reported Dec 29, 2026 PT that on Dec 24, 2026 an operator scanned 9,337 Citrix NetScaler endpoints and used CVE-2026-19490, a SAML…</title>
+      <link>https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/</link>
+      <guid isPermaLink="false">netscaler-cve-2026-19490-mass-exploitation-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 18:01:00 -0800</pubDate>
+      <enclosure url="https://socradar.io/wp-content/uploads/2026/12/cve-2026-19490-citrix-netscaler-mass-exploitation.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://socradar.io/wp-content/uploads/2026/12/cve-2026-19490-citrix-netscaler-mass-exploitation.jpg" alt=""/></p><p>SOCRadar reported Dec 29, 2026 PT that on Dec 24, 2026 an operator scanned 9,337 Citrix NetScaler endpoints and used CVE-2026-19490, a SAML authentication bypass fixed in August 2026, to obtain valid sessions without login from 94 endpoints in 19 countries. The operator's exposed directory also listed vulnerable gateways, downloaded by at least 34 other IPs from Dec 25, 2026; root access and data theft were not confirmed. Upgrade NetScaler ADC/Gateway to at least 14.1-73.64 or 13.1-64.43, terminate all sessions, and check for compromise.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Mass exploitation of known NetScaler auth bypass with 94 unauthenticated sessions and exposed vulnerable-gateway list; below breaking bar as flaw was patched Aug 2026, in KEV since Sep 9, 2026, and no root/data theft confirmed.</p><p><b>Affected:</b> Citrix NetScaler ADC/Gateway unpatched for CVE-2026-19490; 98 of 9,337 scanned endpoints vulnerable, 94 issued sessions, 81 reached StoreFront.</p><p><b>Exploitation:</b> Dec 24, 2026 06:45 UTC scan; 94 sessions in eight-second run per operator files found by SOCRadar (no victim confirmation); CVE-2026-88771 root payload planted on six gateways but failed syntax check, no callback.</p><p><b>Patch:</b> Minimum builds as of Dec 29, 2026: 14.1-73.64 / 13.1-64.43 (FIPS variants per Citrix CTX697390); 12.1/13.0 no fix. Terminate sessions after upgrade, forensic check, keep defaultAuthorizationAction DENY.</p><p><b>Primary source:</b> https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/</p><p><b>Dedup subject key:</b> cve-2026-19490-netscaler-mass-exploitation-20261224</p><p>Source: <a href="https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/">socradar.io</a>.</p>]]></description>
+    </item>
     <item>
       <title>Dec 29, 2026 PT reporting confirms Lantern VPN's December breach exposed its Android release, Linux repository, and Spark module signing keys…</title>
       <link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
