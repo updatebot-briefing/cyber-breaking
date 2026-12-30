@@ -7,7 +7,38 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 18:15:11 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:25:00 -0800</lastBuildDate>
+    <item>
+      <title>CISA KEV adds 8 exploited flaws: VMware vCenter, Trellix HX Console chain, four PaperCut NG/MF bugs</title>
+      <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
+      <guid isPermaLink="false">kev-20261230-vcenter-trellix-papercut-20261230092400</guid>
+      <pubDate>Wed, 30 Dec 2026 09:24:00 -0800</pubDate>
+      <description><![CDATA[<p>CISA's KEV catalog (version 2026.12.30, 1,882 entries) added eight actively exploited vulnerabilities on Dec 30, 2026: VMware vCenter CVE-2026-149566 (authenticated admin OS command injection in the sendmail workflow, fixed in 9.1.2.0100 and 8.0 U3n), three chainable Trellix HX Console flaws (CVE-2026-107101 Host-header auth bypass, CVE-2026-107105 auth bypass, CVE-2026-13403 unauthenticated SSRF), and four PaperCut NG/MF flaws (CVE-2026-94182, CVE-2026-160616, CVE-2026-160618, CVE-2026-160619). Patch or mitigate per vendor guidance, prioritizing internet-facing Trellix HX and PaperCut servers.</p><p>Sources: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a>, <a href="https://app.opencve.io/cve/CVE-2026-149566">OpenCVE: CVE-2026-149566</a>, <a href="https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/">GBHackers: PaperCut zero-days</a></p>]]></description>
+    </item>
+    <item>
+      <title>Thousands of iPhones in 90+ countries infected with P7 stealer via DarkSword-derived exploit kit</title>
+      <link>https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</link>
+      <guid isPermaLink="false">iphone-p7-stealer-darksword-20261230092300</guid>
+      <pubDate>Wed, 30 Dec 2026 09:23:00 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png" alt=""/></p><p>iVerify reports an active campaign in late December 2026 that infected thousands of iPhones across more than 90 countries with the P7 stealer, which takes passwords, crypto wallet data and WeChat messages. Victims are hit by a DarkSword-derived iOS exploit kit loaded by at least 107 fake video, short-drama and book sites, and the malware reads its C2 server list from data hidden inside Nike, Facebook and Telegram logos on cloud storage buckets. Amazon disabled its buckets; Alibaba and Tencent buckets remained online.</p><p>Source: <a href="https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html">The Hacker News</a></p>]]></description>
+    </item>
+    <item>
+      <title>Ubiquiti patches critical UniFi OS flaws, including an authentication bypass, in routers, gateways and firewalls</title>
+      <link>https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</link>
+      <guid isPermaLink="false">unifi-os-critical-auth-bypass-20261230092200</guid>
+      <pubDate>Wed, 30 Dec 2026 09:22:00 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg" alt=""/></p><p>Ubiquiti released UniFi OS updates fixing 10 vulnerabilities, including critical CVE-2026-162355 and CVE-2026-162356 (CVSS 9.6, low-privileged network attackers can obtain data to change accounts in an external directory) and CVE-2026-162357 (CVSS 9.0, session isolation flaw allowing authentication bypass). Affected gear includes UniFi routers, gateways and firewalls. No in-the-wild exploitation was reported; update UniFi OS devices promptly.</p><p>Source: <a href="https://thehackernews.com/2026/12/ubiquiti-patches-critical.html">The Hacker News</a></p>]]></description>
+    </item>
+    <item>
+      <title>Apache Software Foundation breached through its public Apache Syncope demo; backups and credentials exposed</title>
+      <link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
+      <guid isPermaLink="false">asf-syncope-demo-breach-20261230092100</guid>
+      <pubDate>Wed, 30 Dec 2026 09:21:00 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg" alt=""/></p><p>The Apache Software Foundation says an intruder used its public Apache Syncope demo, which handed out admin credentials, plus a command-running connector flaw (CVE-2026-149407) to reach internal systems, backups and stored credentials; the intrusion was identified on Dec 8, 2026. The ASF took the demo offline, rotated exposed credentials and says it does not believe project source code or releases were affected. Syncope users should move to 4.1.5 or 4.2.0, since the 3.0.x and 4.0.x branches get no fix of their own.</p><p>Source: <a href="https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html">The Hacker News</a></p>]]></description>
+    </item>
     <item>
       <title>SOCRadar reported Dec 29, 2026 PT that on Dec 24, 2026 an operator scanned 9,337 Citrix NetScaler endpoints and used CVE-2026-19490, a SAML…</title>
       <link>https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/</link>
@@ -377,64 +408,5 @@
 <p>Custodial crypto service Antarctic Wallet confirmed an internal system hack at 3:12 AM PT on December 26, shut down its servers, and pledged to cover losses from reserves. On-chain investigators at <a href="https://publicaml.org/antarctic-wallet-hack/">PublicAML</a> traced roughly 1,565 ETH (~$2.5 million) entering the attacker's main wallet from networks including TRON, Ethereum, BNB Chain, Polygon, Arbitrum, Base, Optimism, Avalanche, and Solana.</p>
 <p>About 913.5 ETH was dispersed across 55 addresses before the company confirmed the breach, with roughly 251 ETH reaching deposit addresses at Bybit, HitBTC, and HTX and 390.1 ETH still sitting in the main wallet as of 10:20 AM PT. Users are warned not to send funds to Antarctic Wallet deposit addresses until recovery is confirmed; see also <a href="https://www.panews.io/articles/01a2b24f-00d0-773c-bf7c-b07b51ca13a2">PANews</a>.</p>]]></description>
     </item>
-    <item>
-      <title>Linux TCP exploit chain (THE-TCP-RCE) achieves pre-auth remote root via two older kernel bugs</title>
-      <link>https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html</link>
-      <guid isPermaLink="false">linux-tcp-rce-chain-the-tcp-rce-20261226100212</guid>
-      <pubDate>Sat, 26 Dec 2026 10:02:12 -0800</pubDate>
-      <enclosure url="https://securityaffairs.com/wp-content/uploads/2026/12/image-51.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://securityaffairs.com/wp-content/uploads/2026/12/image-51.png" alt=""/></p>
-<p>Security researcher Hyunwoo Kim published research and a public proof-of-concept exploit (THE-TCP-RCE) demonstrating unauthenticated remote root command execution against a plain Linux TCP listener with KASLR enabled, reported by <a href="https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html">Security Affairs</a> on December 26, 2026.</p>
-<p>The chain pairs an IPv4 Record Route options race condition in TCP request-socket handling (commit c92e8c02fe66) with a KASLR bypass based on IP-ID leaks (CVE-2019-10639) that requires an attacker-controlled /24 IPv4 range. The PoC was demonstrated against a Debian VM running kernel 4.12.13-1~bpo9+1 with default nginx, rather than modern patched kernels, and no in-the-wild exploitation has been reported.</p>]]></description>
-    </item>
-    <item>
-      <title>Google Agent Mesh discloses five flaws (CVE-2026-158226 to CVE-2026-158230) in MCP policy enforcement and JWT handling</title>
-      <link>https://www.rescana.com/post/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now</link>
-      <guid isPermaLink="false">google-agent-mesh-five-cves-20261226094634</guid>
-      <pubDate>Sat, 26 Dec 2026 09:46:34 -0800</pubDate>
-      <enclosure url="https://www.rescana.com/post/img/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now-cover-v1.png" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.rescana.com/post/img/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now-cover-v1.png" alt=""/></p>
-<p><a href="https://www.rescana.com/post/google-agent-mesh-mcp-tool-policy-bypass-credential-exposure-border-jwt-flaws-upgrade-now">Rescana analyzed</a> five CVEs published by Google as CNA on December 23, 2026 affecting open-source Google Agent Mesh v0.1.0-rc.9 through v0.2.0. The flaws, topped by CVSS v4.0 8.6 High ratings on <a href="https://www.cve.org/CVERecord?id=CVE-2026-158226">CVE-2026-158226</a> and CVE-2026-158229, include MCP tool-policy bypasses via a spoofed <code>X-Mesh-Mcp-Tool</code> header and Go JSON key-parsing mismatch (CVE-2026-158227).</p>
-<p>Additional flaws cover raw upstream credential exposure on sidecar endpoints (CVE-2026-158228), unpinned border JWT audience acceptance (CVE-2026-158229), and fail-open storage errors (CVE-2026-158230). Fixes shipped in v0.3.0 (current release v0.4.0); none of the five CVEs are in CISA KEV as of December 26.</p>]]></description>
-    </item>
-    <item>
-      <title>Suez cyberattack suspends 27+ French water service customer portals</title>
-      <link>https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html</link>
-      <guid isPermaLink="false">suez-france-water-portals-cyberattack-20261226190530</guid>
-      <pubDate>Sat, 26 Dec 2026 09:35:35 -0800</pubDate>
-      <enclosure url="https://www.franceinfo.fr/pictures/GdONSFn0mQF5BZ-UomQGM9YgxK4/0x0:5472x3078/1500x843/2026/12/26/6b2ff876e7ef1422815893.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://www.franceinfo.fr/pictures/GdONSFn0mQF5BZ-UomQGM9YgxK4/0x0:5472x3078/1500x843/2026/12/26/6b2ff876e7ef1422815893.jpg" alt=""/></p><p>French water utility Suez confirmed a cyberattack on its national customer portal "Tout sur mon eau," closed since Thursday, December 24, as a precautionary measure. On December 26, franceinfo (citing FrenchBreaches) reported that at least 27 Suez-linked water service websites across France are unavailable, including services in Toulouse, Orléans, Dunkerque, Calais, Valenciennes, Avignon, and Brive; 26 display an attack-related suspension notice while Eaux de Normandie returns an error without a confirmed link.</p><p>Subscribers cannot view or pay bills online, submit meter readings, or access customer accounts; Suez serves roughly 10 million users (nearly 4 million subscribers) in France, though the exact number affected is unknown. Suez told France 3 Nouvelle-Aquitaine that the attack is confined to the website and TSME app, water distribution infrastructure is unaffected, and has not stated whether any data was stolen.</p><p>Sources: <a href="https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html">franceinfo</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Apache ActiveMQ CVE-2026-149118 (Critical): unauthenticated pre-auth RCE via WebSocket connector</title>
-      <link>https://lists.apache.org/thread/6lfpmrkq32xy9k93md6k12jyjo7fnltq</link>
-      <guid isPermaLink="false">apache-activemq-cve-2026-149118-20261226190530</guid>
-      <pubDate>Sat, 26 Dec 2026 09:19:09 -0800</pubDate>
-      <description><![CDATA[<p>Apache published a critical advisory on December 26, 2026 (9:19 AM PT) for CVE-2026-149118, affecting Apache ActiveMQ, ActiveMQ HTTP, ActiveMQ OSGi, and ActiveMQ All versions 5.14.0 before 5.19.13 and 6.0.0 before 6.4.1. Insufficient restriction of transport-factory selection during WebSocket subprotocol negotiation allows a remote, unauthenticated attacker to send a crafted HTTP upgrade request that loads attacker-controlled broker configuration and can execute arbitrary code as the broker process.</p><p>The flaw occurs before broker authentication and authorization, so passwords and ACLs do not protect exposed instances; however, exploitation requires an enabled and reachable WS or WSS connector, which is disabled by default in the standard configuration. Upgrade to ActiveMQ 5.19.13 or 6.4.1, or disable unused WS/WSS connectors. Found by Kimheng Lim (scarface); no active exploitation or public exploit has been reported and it is not in CISA KEV.</p><p>Sources: <a href="https://lists.apache.org/thread/6lfpmrkq32xy9k93md6k12jyjo7fnltq">Apache ActiveMQ Advisory (users@activemq.apache.org)</a>, <a href="https://www.cve.org/CVERecord?id=CVE-2026-149118">CVE Record</a>, <a href="https://hol.org/blog/apache-activemq-149118-websocket-rce">HOL Analysis</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Spendesk discloses Dec 13 intrusion that may have exposed customer banking and expense data</title>
-      <link>https://cypro.co.uk/insights/cyber-bulletins/spendesk-incident-may-have-exposed-banking-data/</link>
-      <guid isPermaLink="false">spendesk-banking-data-breach-20261226101500</guid>
-      <pubDate>Sat, 26 Dec 2026 09:05:00 -0800</pubDate>
-      <enclosure url="https://cypro.co.uk/wp-content/uploads/2026/12/spendesk-breach-exposes-customer-banking-data-featured-1798122329546.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://cypro.co.uk/wp-content/uploads/2026/12/spendesk-breach-exposes-customer-banking-data-featured-1798122329546.jpg" alt=""/></p><p>French corporate spending platform Spendesk notified customers on Dec 23, 2026 about a Dec 13 intrusion into an internal statistics tool used for expense insights, according to incident bulletins surfaced this week. Reports indicate customer identity, banking details, balances, and transaction information may have been exposed.</p><p>Spendesk has not publicly disclosed the initial access vector, affected customer count, or whether data was exfiltrated rather than viewed.</p><p>Source: <a href="https://cypro.co.uk/insights/cyber-bulletins/spendesk-incident-may-have-exposed-banking-data/">CyPro</a></p>]]></description>
-    </item>
-    <item>
-      <title>MITRE published CVE-2026-146900 (CVSS 4.0 9.9) on Dec 26, 2026 UTC for a heap overflow in Solace Event Broker/PubSub+ web transport (HTTP/WebSocket)…</title>
-      <link>https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/</link>
-      <guid isPermaLink="false">solace-pubsub-cve-2026-146900-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 09:01:00 -0800</pubDate>
-      <enclosure url="https://solace.com/wp-content/uploads/2025/08/solace-featured-image-2025.png" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://solace.com/wp-content/uploads/2025/08/solace-featured-image-2025.png" alt=""/></p><p>MITRE published CVE-2026-146900 (CVSS 4.0 9.9) on Dec 26, 2026 UTC for a heap overflow in Solace Event Broker/PubSub+ web transport (HTTP/WebSocket) that lets unauthenticated remote attackers force broker restarts, with possible other impact. Software brokers, appliances and Solace Cloud before 10.8.1.638, 10.25.0.435, 10.26.0.9280 or 10.26.11.15216 are affected; fixes shipped Nov 24, 2026. No in-the-wild exploitation or CISA KEV listing was reported as of Dec 26, 2026 PT; upgrade or disable web transport.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Critical unauthenticated broker flaw, major patch; below breaking bar, no confirmed exploitation.</p><p><b>Affected:</b> Solace Event Broker before 10.8.1.638, 10.25.0.435, 10.26.0.9280, 10.26.11.15216 (software, appliance, Solace Cloud); web transport disabled by default on self-managed enterprise brokers.</p><p><b>Exploitation evidence:</b> Vendor advisory (updated Dec 14, 2026 EST) confirms DoS/broker restart; CVE published Dec 26, 2026 UTC; no ITW exploitation reported, not in KEV catalog 2026.12.23.</p><p><b>Patch remediation:</b> Upgrade to fixed builds released Nov 24, 2026, or disable web transport on all nodes (disables JavaScript/Web Messaging APIs).</p><p><b>Primary source:</b> https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/</p><p><b>Dedup subject key:</b> cve-2026-146900-solace-pubsub</p><p>Source: <a href="https://solace.com/support/cve-2026-146900-web-transport-heap-buffer-overflow-length-calculation/">solace.com</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>HelloFresh Group disclosed Dec 24, 2026 that unauthorized actors used AI-powered methods to access customer information across its brands after…</title>
-      <link>https://breachhistory.com/blog/hellofresh-data-breach-december-2026</link>
-      <guid isPermaLink="false">hellofresh-ai-breach-australia-notifications-20261226</guid>
-      <pubDate>Sat, 26 Dec 2026 09:01:00 -0800</pubDate>
-      <enclosure url="https://breachhistory.com/og/blog/hellofresh-data-breach-december-2026.png?v=3ddbf501f540" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://breachhistory.com/og/blog/hellofresh-data-breach-december-2026.png?v=3ddbf501f540" alt=""/></p><p>HelloFresh Group disclosed Dec 24, 2026 that unauthorized actors used AI-powered methods to access customer information across its brands after discovery on Dec 21, 2026, and Australian customers were emailed Dec 26, 2026 following France/Canada notices. Names, email/phone, postal/billing addresses and order information may be exposed; HelloFresh says passwords and full payment details were not, and operations are unaffected. The number of affected customers, countries/brands in full, and entry method remain undisclosed as investigation continues.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant multi-brand customer breach with Dec 26 Australia notification expansion; below breaking bar, count unknown.</p><p><b>Affected:</b> HelloFresh Group customers across brands (8 brands, 16 countries); notified in France/Canada Dec 24 and Australia Dec 26, 2026.</p><p><b>Exploitation evidence:</b> Company Dec 24, 2026 statement via customer notices; no actor/tool/entry disclosed; separate unauthenticated forum file not tied to this breach.</p><p><b>Patch remediation:</b> Systems secured, external experts investigating, added measures; customers warned about phishing/order scams.</p><p><b>Primary source:</b> https://breachhistory.com/blog/hellofresh-data-breach-december-2026</p><p><b>Dedup subject key:</b> hellofresh-ai-customer-breach-20261226</p><p>Source: <a href="https://breachhistory.com/blog/hellofresh-data-breach-december-2026">breachhistory.com</a>.</p>]]></description>
-    </item>
-</channel>
+  </channel>
 </rss>
