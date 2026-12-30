@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 09:21:49 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:23:54 -0800</lastBuildDate>
     <item>
       <title>CISA KEV adds 8 exploited flaws: VMware vCenter, Trellix HX Console chain, four PaperCut NG/MF bugs</title>
       <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
@@ -68,6 +68,13 @@
       <guid isPermaLink="false">apache-software-foundation-syncope-breach-20261230</guid>
       <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>The Apache Software Foundation disclosed Dec 21, 2026, with broader coverage Dec 30, 2026 PT, that on Dec 8, 2026 it identified unauthorized access to internal systems, backups and stored credentials via its public Apache Syncope demo, which handed out admin credentials. The default ConnId CMD connector let an admin run server commands (CVE-2026-149407, CVSS 7.2). ASF took the demo offline, closed access paths and replaced exposed credentials, and does not believe project source code or releases were affected; Syncope users should upgrade to 4.1.5/4.2.0 and remove the CMD bundle JAR.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach of ASF internal infrastructure/backups/credentials; below breaking bar, no project code believed affected.</p><p><b>Affected:</b> ASF internal systems/backups; Syncope 3.0.0-M0-3.0.16, 4.0.0-M0-4.0.9, 4.1.0-M0-4.1.4.</p><p><b>Exploitation:</b> Intrusion via public demo admin creds + CVE-2026-149407; found Dec 8, 2026; start/actor/data copied undisclosed.</p><p><b>Patch:</b> Upgrade Syncope 4.1.5/4.2.0 (Dec 18), remove ConnId CMD JAR on all versions, restart Core; ASF rotated credentials.</p><p><b>Primary source:</b> https://infra.apache.org/blog/security-notice-2026.html</p><p><b>Dedup subject key:</b> apache-software-foundation-syncope-breach-20261230</p><p>Source: <a href="https://infra.apache.org/blog/security-notice-2026.html">infra.apache.org</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Researcher Juan Agustin Niccolini disclosed ConfusedTCP (CVE-2026-157840) on oss-security Dec 29, 2026: a Linux kernel IPv4/IPv6 TCP type confusion…</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
+      <guid isPermaLink="false">confusedtcp-cve-2026-157840-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Researcher Juan Agustin Niccolini disclosed ConfusedTCP (CVE-2026-157840) on oss-security Dec 29, 2026: a Linux kernel IPv4/IPv6 TCP type confusion letting a remote unauthenticated attacker corrupt kernel memory on dual-stack hosts, with remote panic demonstrated on default config and lab-only RCE. The flaw affects kernels from v3.6; fixed in 7.4, 7.3.11 and 6.18.71, while 6.12/6.6/6.1 LTS branches had no upstream fix as of Dec 29, 2026. No in-the-wild exploitation or KEV listing was reported; the researcher withheld PoC pending LTS fixes.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major remote kernel memory-corruption flaw, LTS branches unpatched; below breaking bar, no exploitation, brute-force routes.</p><p><b>Affected:</b> Dual-stack Linux v3.6 to pre-fix; 6.12/6.6/6.1 unpatched upstream Dec 29, 2026.</p><p><b>Exploitation:</b> Remote panic on production conditions (48 min vs default Ubuntu nginx); RCE lab-only; no ITW reports.</p><p><b>Patch:</b> Patch to 7.4/7.3.11/6.18.71 or distro fix; interim ICMP firewall rule / ip_no_pmtu_disc=2 per researcher.</p><p><b>Primary source:</b> https://www.openwall.com/lists/oss-security/2026/12/29/9</p><p><b>Dedup subject key:</b> cve-2026-157840-confusedtcp</p><p>Source: <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">openwall.com</a>.</p>]]></description>
     </item>
     <item>
       <title>SOCRadar reported Dec 29, 2026 PT that on Dec 24, 2026 an operator scanned 9,337 Citrix NetScaler endpoints and used CVE-2026-19490, a SAML…</title>
