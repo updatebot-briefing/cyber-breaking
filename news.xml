@@ -7,8 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 14:15:10 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:01:41 -0800</lastBuildDate>
     <item>
+  <title>US agencies, including NSA and CISA, urge faster move off ECC, DSA and old Diffie-Hellman after AI labs find weaknesses</title>
+  <link>https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</link>
+  <guid isPermaLink="false">nsa-ecc-dsa-dh-weaknesses-20261230144700</guid>
+  <pubDate>Wed, 30 Dec 2026 14:47:00 -0800</pubDate>
+  <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/30/WeakCrypto01.jpg" type="image/jpeg" length="0"/>
+  <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/30/WeakCrypto01.jpg" alt=""/></p><p>On Dec 30, 2026, ODNI, ONCD, NSA, CISA and NIST said in a joint statement that AI labs had shared novel findings that put some traditional public-key cryptography at risk. Anthropic and OpenAI confirmed they each found the weaknesses on their own while testing unreleased models. The agencies called DSA, deprecated Diffie-Hellman groups (IKE 22-24) and pairing-based crypto the most vulnerable and said to mitigate them immediately. They also want prime-field elliptic curves other than P-384 and P-521, including P-256 and Ed25519, moved quickly to NIST's post-quantum standards.</p><p>The statement does not explain the weaknesses, does not say how practical an attack would be, and reports no exploitation. It does not mention RSA. The Dec 2 assessment that there is no immediate, widespread threat still stands, but the agencies now want migration treated as more urgent. Source: <a href="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/">BleepingComputer</a>.</p>]]></description>
+</item>
+<item>
       <title>Vagaro disclosed that on Oct 23, 2026 an unauthorized party using automated AI-enabled tools accessed account information for business owners…</title>
       <link>https://support.vagaro.com/hc/en-us/articles/60114863147419-Security-Notice-What-to-Know-About-a-Recent-Vagaro-Data-Breach</link>
       <guid isPermaLink="false">vagaro-breach-16-9m-credentials-20261230</guid>
@@ -386,29 +394,5 @@
       <enclosure url="https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach/opengraph-image?v=revb-2026-12-27" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach/opengraph-image?v=revb-2026-12-27" alt=""/></p><p>ZeroTier said in a Dec 26, 2026 7:00 PM PT (Dec 27 03:00 UTC) status update that initial root-cause analysis points to a previously unknown zero-day in its Legacy Central codebase, now patched, as the entry for the Dec 18-22, 2026 intrusion. It found no evidence of impact beyond its Dec 25 disclosure and said root servers, self-hosted controllers, ZeroTier One source/binaries, encrypted traffic and ZeroTier Quantum were unaffected, and it was not a supply-chain attack. Hosted-network users should still recreate networks and reset MFA because hosted controller keys may have been accessed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material root-cause/patch and scope-clarification update to Dec 25 ZeroTier breach; below breaking bar.</p><p><b>Affected:</b> ZeroTier Central hosted networks; self-hosted controllers unaffected.</p><p><b>Exploitation evidence:</b> Vendor status update Dec 27 03:00 UTC citing Legacy Central zero-day, now patched; no evidence keys were used.</p><p><b>Patch remediation:</b> Recreate hosted networks, move devices, reset MFA; network limits raised for side-by-side migration.</p><p><b>Primary source:</b> https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach</p><p><b>Dedup subject key:</b> zerotier-legacy-central-zero-day-patched-20261227</p><p>Source: <a href="https://breachidents.com/incidents/zerotier-dec-2026-control-plane-controller-keys-mfa-breach">breachidents.com</a>.</p>]]></description>
     </item>
-    <item>
-      <title>South Korean fintech Toss disclosed Dec 27, 2026 that a breach at U.S</title>
-      <link>https://breachhistory.com/blog/toss-nightfall-data-breach-december-2026</link>
-      <guid isPermaLink="false">toss-nightfall-vendor-breach-4507-20261227</guid>
-      <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
-      <enclosure url="https://breachhistory.com/og/blog/toss-nightfall-data-breach-december-2026.png?v=ef671f69010e" type="image/png" length="0"/>
-      <description><![CDATA[<p><img src="https://breachhistory.com/og/blog/toss-nightfall-data-breach-december-2026.png?v=ef671f69010e" alt=""/></p><p>South Korean fintech Toss disclosed Dec 27, 2026 that a breach at U.S. DLP vendor Nightfall exposed personal data of 4,507 affiliate and partner employees. Attackers used a Toss access key stolen from Nightfall on Dec 24, 2026, 04:47-09:30 KST to access internal work tools; exposed fields vary and include names, emails, phone numbers, profile photos and internal/account IDs. Toss said it found no sign its app or financial services were breached, disconnected Nightfall and revoked the key after learning of it Dec 24, 2026 at 17:02 KST.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant vendor/supply-chain breach via security provider; customer app/funds not reported affected, below breaking bar.</p><p><b>Affected:</b> 4,507 Toss affiliate and partner employees.</p><p><b>Exploitation evidence:</b> Toss Dec 27, 2026 notice; stolen vendor-held access key used Dec 24 KST.</p><p><b>Patch remediation:</b> Disconnected vendor, revoked key, blocked suspected IP, reported to PIPC/KISA; investigation ongoing.</p><p><b>Primary source:</b> https://breachhistory.com/blog/toss-nightfall-data-breach-december-2026</p><p><b>Dedup subject key:</b> toss-nightfall-vendor-breach-20261227</p><p>Source: <a href="https://breachhistory.com/blog/toss-nightfall-data-breach-december-2026">breachhistory.com</a>.</p>]]></description>
-    </item>
-    <item>
-      <title>Bunnings emailed all online customers on Dec 26-27, 2026 warning their personal information may have been illegally accessed, expanding beyond the…</title>
-      <link>https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident</link>
-      <guid isPermaLink="false">bunnings-breach-all-online-customers-warned-20261227</guid>
-      <pubDate>Sun, 27 Dec 2026 09:01:00 -0800</pubDate>
-      <description><![CDATA[<p>Bunnings emailed all online customers on Dec 26-27, 2026 warning their personal information may have been illegally accessed, expanding beyond the roughly 70,000 Australian/New Zealand customer and supplier records first disclosed after discovery on Dec 9, 2026. The warning covers possible names, emails, phone and billing/delivery addresses, online order details and Flybuys numbers, including some customers earlier told they were unaffected; Bunnings says no evidence passwords, dates of birth or card details were accessed. Two linked incidents in different systems shared a root-cause vulnerability Bunnings says is remediated, and total affected remains unknown.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material scope expansion of significant retail breach to all online customers; below breaking bar.</p><p><b>Affected:</b> Bunnings AU/NZ online customers (total unknown) plus ~70,000 initially identified customer/supplier records.</p><p><b>Exploitation evidence:</b> Bunnings incident page (updated Dec 18, 2026) and Dec 26-27 customer emails reported Dec 27, 2026.</p><p><b>Patch remediation:</b> Root cause remediated per Bunnings; customers warned about phishing, verify sender domain.</p><p><b>Primary source:</b> https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident</p><p><b>Dedup subject key:</b> bunnings-breach-scope-expansion-20261227</p><p>Source: <a href="https://www.bunnings.com.au/help-centre/bunnings-cyber-security-incident">bunnings.com.au</a>.</p>]]></description>
-    </item>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  </channel>
+</channel>
 </rss>
