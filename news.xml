@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 09:23:54 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:25:58 -0800</lastBuildDate>
     <item>
       <title>CISA KEV adds 8 exploited flaws: VMware vCenter, Trellix HX Console chain, four PaperCut NG/MF bugs</title>
       <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
@@ -75,6 +75,14 @@
       <guid isPermaLink="false">confusedtcp-cve-2026-157840-20261230</guid>
       <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>Researcher Juan Agustin Niccolini disclosed ConfusedTCP (CVE-2026-157840) on oss-security Dec 29, 2026: a Linux kernel IPv4/IPv6 TCP type confusion letting a remote unauthenticated attacker corrupt kernel memory on dual-stack hosts, with remote panic demonstrated on default config and lab-only RCE. The flaw affects kernels from v3.6; fixed in 7.4, 7.3.11 and 6.18.71, while 6.12/6.6/6.1 LTS branches had no upstream fix as of Dec 29, 2026. No in-the-wild exploitation or KEV listing was reported; the researcher withheld PoC pending LTS fixes.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major remote kernel memory-corruption flaw, LTS branches unpatched; below breaking bar, no exploitation, brute-force routes.</p><p><b>Affected:</b> Dual-stack Linux v3.6 to pre-fix; 6.12/6.6/6.1 unpatched upstream Dec 29, 2026.</p><p><b>Exploitation:</b> Remote panic on production conditions (48 min vs default Ubuntu nginx); RCE lab-only; no ITW reports.</p><p><b>Patch:</b> Patch to 7.4/7.3.11/6.18.71 or distro fix; interim ICMP firewall rule / ip_no_pmtu_disc=2 per researcher.</p><p><b>Primary source:</b> https://www.openwall.com/lists/oss-security/2026/12/29/9</p><p><b>Dedup subject key:</b> cve-2026-157840-confusedtcp</p><p>Source: <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">openwall.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Wakefield researchers published Dec 29, 2026 the full technique for glibc CVE-2026-136270 (CVSS 7.8), a 26-year-old OUTPUT_CHARSET flaw in glibc…</title>
+      <link>https://linuxupdates.org/article/glibc-flaw-gives-local-users-root-cve-2026-136270</link>
+      <guid isPermaLink="false">glibc-cve-2026-136270-root-technique-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://linuxupdates.org/media/2026/12/glibc-flaw-gives-local-users-root-cve-2026-136270--0ksHYA.webp" type="image/webp" length="0"/>
+      <description><![CDATA[<p><img src="https://linuxupdates.org/media/2026/12/glibc-flaw-gives-local-users-root-cve-2026-136270--0ksHYA.webp" alt=""/></p><p>Wakefield researchers published Dec 29, 2026 the full technique for glibc CVE-2026-136270 (CVSS 7.8), a 26-year-old OUTPUT_CHARSET flaw in glibc 2.2-2.44 patched Dec 8, 2026, demonstrating local root via setuid tools on Debian, Ubuntu, RHEL, Fedora, Amazon Linux, Arch and openSUSE. Public exploit code claiming root appeared Dec 30, 2026, while Ubuntu 20.04/18.04/16.04 still listed fixes as needed. No in-the-wild exploitation or KEV listing was reported and it was not in CISA KEV as of Dec 29, 2026; update glibc and reboot multi-user systems.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material update: working root technique + public exploit code for previously patched glibc flaw; below breaking bar, local access required.</p><p><b>Affected:</b> glibc 2.2-2.44 local users on most distros; older Ubuntu LTS unpatched Dec 30, 2026.</p><p><b>Exploitation:</b> Root demonstrated by researchers across distros; public GitHub exploit claims Dec 30; no ITW reports.</p><p><b>Patch:</b> Install distro glibc fix (e.g. Ubuntu USN-9730-1, Debian DSA-6693-1) and reboot.</p><p><b>Primary source:</b> https://linuxupdates.org/article/glibc-flaw-gives-local-users-root-cve-2026-136270</p><p><b>Dedup subject key:</b> cve-2026-136270-glibc-root-technique-20261230</p><p>Source: <a href="https://linuxupdates.org/article/glibc-flaw-gives-local-users-root-cve-2026-136270">linuxupdates.org</a>.</p>]]></description>
     </item>
     <item>
       <title>SOCRadar reported Dec 29, 2026 PT that on Dec 24, 2026 an operator scanned 9,337 Citrix NetScaler endpoints and used CVE-2026-19490, a SAML…</title>
