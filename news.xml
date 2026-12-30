@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 09:28:03 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:30:08 -0800</lastBuildDate>
     <item>
       <title>CISA KEV adds 8 exploited flaws: VMware vCenter, Trellix HX Console chain, four PaperCut NG/MF bugs</title>
       <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
@@ -91,6 +91,14 @@
       <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://secureresearch.com/assets/og/default.png" type="image/png" length="0"/>
       <description><![CDATA[<p><img src="https://secureresearch.com/assets/og/default.png" alt=""/></p><p>Cass Information Systems disclosed in a Dec 28, 2026 SEC Form 8-K that on Dec 21, 2026 it identified unauthorized access to a platform used by TouchPoint church management software customers, obtaining some congregant/donor data and initiating a limited number of unauthorized payment transactions, all identified ones voided. Cass says corporate and Cass Commercial Bank systems show no evidence of access, no ransomware was found, and financial impact is not expected to be material. Entry vector, dwell time and affected counts remain undisclosed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant SaaS breach with donor data and unauthorized payments; below breaking bar.</p><p><b>Affected:</b> TouchPoint church customers' congregants/donors; counts undisclosed.</p><p><b>Exploitation:</b> Unauthorized access found Dec 21, 2026; data obtained, limited unauthorized payments voided.</p><p><b>Patch:</b> Containment measures implemented; banking regulators notified; investigation ongoing.</p><p><b>Primary source:</b> https://secureresearch.com/cyber-incidents/cass-information-systems-cyber-incident.html</p><p><b>Dedup subject key:</b> cass-touchpoint-breach-20261230</p><p>Source: <a href="https://secureresearch.com/cyber-incidents/cass-information-systems-cyber-incident.html">secureresearch.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Palo Alto Networks Unit 42 reported, covered Dec 30, 2026 PT, fake IT support campaigns using SynkLoader variants in intrusions observed Nov 20-Dec…</title>
+      <link>https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/</link>
+      <guid isPermaLink="false">synkloader-fake-it-support-44gb-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/30/Remote_Support_Workspace.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/30/Remote_Support_Workspace.jpg" alt=""/></p><p>Palo Alto Networks Unit 42 reported, covered Dec 30, 2026 PT, fake IT support campaigns using SynkLoader variants in intrusions observed Nov 20-Dec 10, 2026, tricking employees via external chats/voice calls into running remote-support tools and shell commands. In one Dec 10, 2026 intrusion the attacker used AzCopy to upload about 43.8 GB of documents, databases and backups to Azure storage in roughly 80 minutes. Organizations should hunt for SynkLoader/FactAuth artifacts and unauthorized AzCopy/Azure exfiltration.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant social-engineering exfiltration campaign, 44GB in 80 min in one intrusion; below breaking bar.</p><p><b>Affected:</b> Employees targeted via fake IT support chats/calls; single-org 43.8GB exfil detailed.</p><p><b>Exploitation:</b> Intrusions Nov 20 and Dec 10, 2026 observed by Unit 42; SynkLoader via Teams/remote tools.</p><p><b>Patch:</b> Block/verify external IT-support requests; hunt AzCopy to attacker Azure, SynkLoader IOCs.</p><p><b>Primary source:</b> https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/</p><p><b>Dedup subject key:</b> synkloader-fake-it-support-20261230</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/">bleepingcomputer.com</a>.</p>]]></description>
     </item>
     <item>
       <title>SOCRadar reported Dec 29, 2026 PT that on Dec 24, 2026 an operator scanned 9,337 Citrix NetScaler endpoints and used CVE-2026-19490, a SAML…</title>
