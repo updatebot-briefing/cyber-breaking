@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 09:15:35 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:17:39 -0800</lastBuildDate>
     <item>
       <title>CISA KEV adds 8 exploited flaws: VMware vCenter, Trellix HX Console chain, four PaperCut NG/MF bugs</title>
       <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
@@ -46,6 +46,14 @@
       <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://www.securityweek.com/wp-content/uploads/2025/07/data-breach-healthcare-medical.jpg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2025/07/data-breach-healthcare-medical.jpg" alt=""/></p><p>SecurityWeek reported Dec 30, 2026 (09:06 UTC) that Oscar Health disclosed three separate breaches affecting a reported 8,103,237 people, per a Texas Attorney General filing published Dec 28, 2026. Incidents found Nov 23, Nov 24, and about Dec 12, 2026 involved a compromised employee account, fraudulently registered provider accounts, and compromised provider/broker/member credentials; exposed data includes SSNs, diagnoses/clinical information, enrollment and claims details. Oscar began notifying affected individuals Dec 23, 2026 and offers free identity monitoring.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant health-insurer breach, 8.1M reported; below breaking bar.</p><p><b>Affected:</b> Oscar Health members; 8,103,237 reported total incl. 1,584,789 Texans; Oscar notice gives no total/breakdown.</p><p><b>Exploitation:</b> Employee account copied member data Nov 22-23; fake provider accounts Nov 24 (some fake claims reversed); compromised credentials used about Dec 12, some downloads.</p><p><b>Patch:</b> Notifications from Dec 23, 2026; free identity monitoring; passwords reset.</p><p><b>Primary source:</b> https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/</p><p><b>Dedup subject key:</b> oscar-health-breaches-20261230</p><p>Source: <a href="https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/">securityweek.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>SecurityWeek reported Dec 30, 2026 that ezTaxReturn suffered a Dec 10, 2026 data breach affecting approximately 2.6 million customers, per Oregon and…</title>
+      <link>https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/</link>
+      <guid isPermaLink="false">eztaxreturn-breach-2-6m-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://www.securityweek.com/wp-content/uploads/2025/10/bank-finance-lender-credit-union-hack.jpeg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2025/10/bank-finance-lender-credit-union-hack.jpeg" alt=""/></p><p>SecurityWeek reported Dec 30, 2026 that ezTaxReturn suffered a Dec 10, 2026 data breach affecting approximately 2.6 million customers, per Oregon and Wisconsin state listings. Accessed data includes names, Social Security numbers, W-2 wage/income information and other tax documents; Wisconsin says the public was notified Dec 21, 2026. No public company statement was located and exfiltration/attribution remain unconfirmed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant tax-data breach ahead of filing season; below breaking bar.</p><p><b>Affected:</b> ~2.6M ezTaxReturn customers; names, SSNs, W-2 and tax documents.</p><p><b>Exploitation:</b> Breach/discovery Dec 10, 2026 per Oregon (reported to Oregon Dec 29); cause and exfiltration unconfirmed, no group claimed credit.</p><p><b>Patch:</b> Public notified Dec 21, 2026 per Wisconsin DATCP; monitor credit/tax records.</p><p><b>Primary source:</b> https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/</p><p><b>Dedup subject key:</b> eztaxreturn-breach-20261230</p><p>Source: <a href="https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/">securityweek.com</a>.</p>]]></description>
     </item>
     <item>
       <title>SOCRadar reported Dec 29, 2026 PT that on Dec 24, 2026 an operator scanned 9,337 Citrix NetScaler endpoints and used CVE-2026-19490, a SAML…</title>
