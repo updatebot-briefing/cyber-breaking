@@ -7,7 +7,7 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 09:17:39 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:19:45 -0800</lastBuildDate>
     <item>
       <title>CISA KEV adds 8 exploited flaws: VMware vCenter, Trellix HX Console chain, four PaperCut NG/MF bugs</title>
       <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
@@ -54,6 +54,13 @@
       <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
       <enclosure url="https://www.securityweek.com/wp-content/uploads/2025/10/bank-finance-lender-credit-union-hack.jpeg" type="image/jpeg" length="0"/>
       <description><![CDATA[<p><img src="https://www.securityweek.com/wp-content/uploads/2025/10/bank-finance-lender-credit-union-hack.jpeg" alt=""/></p><p>SecurityWeek reported Dec 30, 2026 that ezTaxReturn suffered a Dec 10, 2026 data breach affecting approximately 2.6 million customers, per Oregon and Wisconsin state listings. Accessed data includes names, Social Security numbers, W-2 wage/income information and other tax documents; Wisconsin says the public was notified Dec 21, 2026. No public company statement was located and exfiltration/attribution remain unconfirmed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant tax-data breach ahead of filing season; below breaking bar.</p><p><b>Affected:</b> ~2.6M ezTaxReturn customers; names, SSNs, W-2 and tax documents.</p><p><b>Exploitation:</b> Breach/discovery Dec 10, 2026 per Oregon (reported to Oregon Dec 29); cause and exfiltration unconfirmed, no group claimed credit.</p><p><b>Patch:</b> Public notified Dec 21, 2026 per Wisconsin DATCP; monitor credit/tax records.</p><p><b>Primary source:</b> https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/</p><p><b>Dedup subject key:</b> eztaxreturn-breach-20261230</p><p>Source: <a href="https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/">securityweek.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Jamf Threat Labs disclosed Dec 29, 2026, covered Dec 30, 2026 PT, RPG Stealer, a Developer ID-signed macOS infostealer/RAT delivered via a ClickFix…</title>
+      <link>https://www.hackerposts.org/en/blog/rpg-stealer-macos-chrome-updater-ai-creds</link>
+      <guid isPermaLink="false">rpg-stealer-macos-chrome-update-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 09:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Jamf Threat Labs disclosed Dec 29, 2026, covered Dec 30, 2026 PT, RPG Stealer, a Developer ID-signed macOS infostealer/RAT delivered via a ClickFix fake Chrome update Terminal command. It steals browser passwords/cookies, Keychain, crypto wallets and AI coding-tool credentials (Claude Code, Codex, GitHub Copilot), and provides shell, keylogging and hidden-browser session hijacking on macOS 27+. Apple revoked the DRASA STUDIO LTD signing certificate, valid from Dec 7, 2026, after disclosure.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Signed macOS RAT/stealer targeting AI-tool credentials; below breaking bar, social-engineering delivery.</p><p><b>Affected:</b> macOS 27+ Intel/Apple silicon users tricked into Terminal curl command.</p><p><b>Exploitation:</b> Loader first on VirusTotal ~Dec 18, 2026; no victim count published.</p><p><b>Patch:</b> Never paste update commands into Terminal; treat hits as full compromise, rotate sessions/tokens; cert revoked.</p><p><b>Primary source:</b> https://www.hackerposts.org/en/blog/rpg-stealer-macos-chrome-updater-ai-creds</p><p><b>Dedup subject key:</b> rpg-stealer-macos-20261230</p><p>Source: <a href="https://www.hackerposts.org/en/blog/rpg-stealer-macos-chrome-updater-ai-creds">hackerposts.org</a>.</p>]]></description>
     </item>
     <item>
       <title>SOCRadar reported Dec 29, 2026 PT that on Dec 24, 2026 an operator scanned 9,337 Citrix NetScaler endpoints and used CVE-2026-19490, a SAML…</title>
