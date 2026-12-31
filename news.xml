@@ -7,8 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 09:16:09 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:05:42 -0800</lastBuildDate>
     <item>
+  <title>Hackers race to weaponize &#x27;d0wnp0ur&#x27; zero-click iOS exploit chain built from two recent bugs, researchers say</title>
+  <link>https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/</link>
+  <guid isPermaLink="false">ios-d0wnp0ur-exploit-race-20261231100000</guid>
+  <pubDate>Thu, 31 Dec 2026 10:00:00 -0800</pubDate>
+  <description><![CDATA[<p>iVerify and Report URI told Reuters on Dec 31, 2026 that an unknown group is quickly building an iOS exploit package, which the researchers call "d0wnp0ur", from two recently disclosed vulnerabilities. If it works, it could steal web traffic data that lets attackers sign in to victims' accounts without a password or MFA. It would be delivered through compromised websites, with no clicks or downloads needed.</p><p>Working exploit code was posted on X on Dec 27, and live tests against real site visitors began within a day. By Dec 30 the attackers had changed the code 433 times. The researchers say the package is close to working, but no confirmed widespread compromise has been reported. Unpatched iPhones are the ones at risk.</p><p>Sources: <a href="https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/">Reuters</a>, <a href="https://lufkindailynews.com/news_reuters/business/hackers-race-to-weaponize-recently-discovered-ios-vulnerabilities-researchers-say/article_65f94460-51cb-5376-b7b7-a4e33389ed5d.html">Reuters via Lufkin Daily News</a></p>]]></description>
+</item>
+<item>
       <title>Anthropic confirmed on Dec 31, 2026 (PT reporting) that it was targeted in unsuccessful cyberattacks around the same time attackers breached Google…</title>
       <link>https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/</link>
       <guid isPermaLink="false">anthropic-failed-cyberattacks-google-gemini-breach-20261231</guid>
@@ -384,28 +391,5 @@
   <enclosure url="https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format" type="image/jpeg" length="0"/>
   <description><![CDATA[<p><img src="https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format" alt=""/></p><p>Lava says an attacker exploited a zero-day on Dec 7, 2026 to compromise Ansible Galaxy's production infrastructure, raising the risk of malicious updates to trusted collections. Lava found and reported it to Red Hat on Dec 26, and Galaxy has been offline since. On Dec 28 the Ansible Community team publicly confirmed a security incident and said the site stays offline during the investigation. Tampered collections are not confirmed yet; anyone who pulled collections since Dec 7, directly or via a mirror or cache, should verify their integrity.</p><p>Sources: <a href="https://lava.security/blog/ansible-galaxy-compromise">Lava</a>, <a href="https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041">Ansible Forum</a></p>]]></description>
 </item>
-    <item>
-  <title>XWiki CVE-2026-160819 (9.3): guests can run code via default WikiManager.CreateWiki page</title>
-  <link>https://hol.org/blog/xwiki-createwiki-unauthenticated-rce</link>
-  <guid isPermaLink="false">xwiki-cve-2026-160819-unauth-rce-20261228100000</guid>
-  <pubDate>Mon, 28 Dec 2026 10:00:00 -0800</pubDate>
-  <description><![CDATA[<p>XWiki published an advisory on Dec 28, 2026 for CVE-2026-160819 (GHSA-4q5f-cqm8-gc83, CVSS 9.3): the WikiManager.CreateWiki page, reachable by unauthenticated guests in default installs, lets anyone execute code on the server. Fixes are in XWiki 16.10.18, 17.10.9 and 18.4.0-rc-1; instances that never create wikis can delete the page. No in-the-wild exploitation has been reported so far.</p><p>Source: <a href="https://hol.org/blog/xwiki-createwiki-unauthenticated-rce">HOL write-up</a></p>]]></description>
-</item>
-    <item>
-      <title><![CDATA[Cacti CVE-scored 9.8 auth bypass lets unauthenticated attackers create admin accounts on some nginx/PHP-FPM setups (PoC public, no fix)]]></title>
-      <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
-      <guid isPermaLink="false">cacti-nginx-auth-bypass-20261228090719</guid>
-      <pubDate>Mon, 28 Dec 2026 09:07:19 -0800</pubDate>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg" alt=""/></p><p>A Cacti GitHub advisory published Dec 27, 2026 describes a 9.8-rated flaw in versions 1.2.0 through 1.2.31 that lets someone with no login create a permanent administrator account where nginx forwards requests to PHP-FPM without checking that the file exists. Proof-of-concept code is public and no fixed release is named yet.</p><p>Setups with an nginx file check, cgi.fix_pathinfo=0, or the EPEL 1.2.30-2.el9 package blocked the attack in lab tests. No in-the-wild exploitation has been reported. Source: <a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">The Hacker News</a>.</p>]]></description>
-    </item>
-    <item>
-      <title><![CDATA[Nine backdoored AdalFlow releases on PyPI pushed a credential stealer targeting AI API keys, cloud creds and SSH keys]]></title>
-      <link>https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html</link>
-      <guid isPermaLink="false">adalflow-pypi-backdoor-20261228090719</guid>
-      <pubDate>Mon, 28 Dec 2026 09:07:19 -0800</pubDate>
-      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg" type="image/jpeg" length="0"/>
-      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg" alt=""/></p><p>StepSecurity found that attackers uploaded nine malicious versions (1.1.5 to 1.1.13) of the AdalFlow LLM prompt-optimization library to PyPI on Dec 24, 2026, along with poisoned adalflow-runtime and adalflow-common packages. Importing the package pulls a second-stage stealer that harvests AI API keys, cloud credentials, SSH keys and other developer secrets.</p><p>The last clean version is 1.1.4, and PyPI has quarantined the packages. How the attackers got publishing access is unknown. Source: <a href="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">The Hacker News</a>.</p>]]></description>
-    </item>
 </channel>
 </rss>
