@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 15:15:13 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:15:14 -0800</lastBuildDate>
+    <item>
+      <title>Zoho disclosed on Dec 30, 2026 (PT) that attackers socially engineered two employees, compromised their work accounts, and used one to copy…</title>
+      <link>https://blog.zoho.com/general/security-notice.html</link>
+      <guid isPermaLink="false">zoho-customer-records-breach-20261230</guid>
+      <pubDate>Wed, 30 Dec 2026 18:01:00 -0800</pubDate>
+      <enclosure url="https://blog.zohowebstatic.com/sites/zblogs/images/product_logo/zoho-logo-blog.png" type="image/png" length="0"/>
+      <description><![CDATA[<p><img src="https://blog.zohowebstatic.com/sites/zblogs/images/product_logo/zoho-logo-blog.png" alt=""/></p><p>Zoho disclosed on Dec 30, 2026 (PT) that attackers socially engineered two employees, compromised their work accounts, and used one to copy information from its customer-records system. Copied data may include names, job titles, emails, phone numbers, company details, subscription/renewal/invoice/payment/contract details, and sales/support interaction records; Zoho says application data, credentials/passwords/tokens, and card/bank numbers were not exposed. Zoho has shut off access, secured both accounts, is notifying affected customers directly (count undisclosed), and warns the billing details could fuel convincing payment-fraud impersonation.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach at major SaaS vendor with customer records copied; below breaking bar, no credentials or app data exposed per Zoho.</p><p><b>Affected:</b> Some Zoho customers (count undisclosed); contact, subscription, invoice, payment, contract, and sales/support records.</p><p><b>Exploitation:</b> Social engineering compromised two employee work accounts; one used to copy customer records. Intrusion date undisclosed; notice published Dec 30, 2026.</p><p><b>Patch:</b> Access shut off and accounts secured; verify any payment/bank-change requests independently and warn finance/account teams.</p><p><b>Primary source:</b> https://blog.zoho.com/general/security-notice.html</p><p><b>Dedup subject key:</b> zoho-customer-records-breach-20261230</p><p>Source: <a href="https://blog.zoho.com/general/security-notice.html">blog.zoho.com</a>.</p>]]></description>
+    </item>
     <item>
       <title>On Dec 30, 2026 (PT), ODNI, ONCD, NSA, CISA and NIST issued a follow-up joint statement naming algorithms to migrate to post-quantum cryptography on…</title>
       <link>https://www.nsa.gov/DesktopModules/ArticleCS/Print.aspx?PortalId=75&amp;amp;ModuleId=12594&amp;amp;Article=4687735</link>
