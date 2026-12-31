@@ -7,13 +7,21 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 09:15:26 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:16:09 -0800</lastBuildDate>
     <item>
       <title>Anthropic confirmed on Dec 31, 2026 (PT reporting) that it was targeted in unsuccessful cyberattacks around the same time attackers breached Google…</title>
       <link>https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/</link>
       <guid isPermaLink="false">anthropic-failed-cyberattacks-google-gemini-breach-20261231</guid>
       <pubDate>Thu, 31 Dec 2026 09:01:00 -0800</pubDate>
       <description><![CDATA[<p>Anthropic confirmed on Dec 31, 2026 (PT reporting) that it was targeted in unsuccessful cyberattacks around the same time attackers breached Google on Dec 24-25, 2026 and stole Gemini 4 Hydrogen and Carbon model code. Reuters reported no evidence of theft or impact to Anthropic source code, customer or employee data, models, or weights, and CEO Dario Amodei said Anthropic avoided compromise while warning industry security must get much stronger. Whether the same actor targeted both companies remains unconfirmed.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant near-miss against a major AI lab contemporaneous with confirmed Google model-code theft; below breaking bar as Anthropic reports no compromise.</p><p><b>Affected:</b> Anthropic systems targeted; no reported impact to source code, data, models, or weights.</p><p><b>Exploitation evidence:</b> Reuters source Dec 30, 2026 and Amodei confirmation reported Dec 31, 2026; same-actor link unconfirmed.</p><p><b>Patch remediation:</b> No customer action stated; Anthropic shifting staff to security and accelerating efforts in January 2027.</p><p><b>Primary source:</b> https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/</p><p><b>Dedup subject key:</b> anthropic-failed-cyberattacks-20261231</p><p>Source: <a href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/">reuters.com</a>.</p>]]></description>
+    </item>
+    <item>
+      <title>Have I Been Pwned added the Vail Resorts breach on Dec 30, 2026, indexing 8.9 million unique email addresses from data the Inception extortion group…</title>
+      <link>https://haveibeenpwned.com/Breach/Vail</link>
+      <guid isPermaLink="false">vail-resorts-breach-8-9m-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 09:01:00 -0800</pubDate>
+      <enclosure url="https://haveibeenpwned.com/Images/OG/Vail" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://haveibeenpwned.com/Images/OG/Vail" alt=""/></p><p>Have I Been Pwned added the Vail Resorts breach on Dec 30, 2026, indexing 8.9 million unique email addresses from data the Inception extortion group published on Dec 6, 2026 after listing Vail on Dec 2. Exposed fields vary and include names, contact details, dates of birth, survey responses, Epic Pass purchases, partial credit card data, estimated income ranges, and employee job titles and pay rates. Vail confirmed unauthorized access to a limited portion of its network, said critical systems and operations were unaffected, and had not published a website notice as of Dec 31, 2026 PT reporting.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Major breach affecting 8.9M email addresses with sensitive guest/employee fields; below breaking bar.</p><p><b>Affected:</b> Vail Resorts guests and employees; 8.9M unique emails, 22% not in prior HIBP breaches.</p><p><b>Exploitation evidence:</b> Inception listed Vail Dec 2, 2026 and leaked data Dec 6; HIBP analyzed published data and added breach Dec 30, 2026.</p><p><b>Patch remediation:</b> No vendor remediation published as of reporting; affected people should watch for phishing/identity misuse using exposed details.</p><p><b>Primary source:</b> https://haveibeenpwned.com/Breach/Vail</p><p><b>Dedup subject key:</b> vail-resorts-breach-20261231</p><p>Source: <a href="https://haveibeenpwned.com/Breach/Vail">haveibeenpwned.com</a>.</p>]]></description>
     </item>
     <item>
   <title>CISA KEV adds HaloPSA Halo2Shell auth bypass (CVE-2026-160777), due Jan 3 with forensic triage required</title>
