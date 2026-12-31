@@ -7,8 +7,16 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 11:15:41 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:09:17 -0800</lastBuildDate>
     <item>
+  <title>Virginia declares state of emergency over escalating AI-fueled cyberattacks on state agencies</title>
+  <link>https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</link>
+  <guid isPermaLink="false">virginia-cyber-emergency-20261231125654</guid>
+  <pubDate>Thu, 31 Dec 2026 12:56:54 -0800</pubDate>
+  <enclosure url="https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg" type="image/jpeg" length="0"/>
+  <description><![CDATA[<p><img src="https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg" alt=""/></p><p>Virginia Governor Abigail Spanberger declared a 45-day state of emergency on Dec 31, 2026, authorizing up to $12 million and activating the Virginia National Guard after a string of AI-assisted cyberattacks on state agencies. The executive order cites attacks on unemployment systems, a .NET-related attack hitting eight systems across four agencies and a vendor, and Dec 24-25 attacks on the Department of Social Services (CommonHelp and Case Management System) and vendor Brandt Information Services, which hosts Go Outdoors Virginia.</p><p>Virginia joins Maryland, Missouri and Wyoming, which declared similar cyber emergencies in December; no shared zero-day has been confirmed.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/">BleepingComputer</a></p>]]></description>
+</item>
+<item>
       <title>Reuters reported Dec 31, 2026 (PT) that an unauthorized party accessed a Datadog system earlier that week using a stored application key, obtaining a…</title>
       <link>https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/</link>
       <guid isPermaLink="false">datadog-partner-api-keys-breach-20261231</guid>
@@ -383,28 +391,6 @@
   <guid isPermaLink="false">halopsa-halo2shell-itw-20261228120500</guid>
   <pubDate>Mon, 28 Dec 2026 12:05:00 -0800</pubDate>
   <description><![CDATA[<p>Huntress says attackers started trying the public Halo2Shell exploit against unpatched self-hosted HaloPSA servers on Dec 28, 2026: three IPs sent more than 220 exploit requests, and the follow-up admin-page requests it saw were denied. The unauthenticated chain reaches SYSTEM through /api/tickets and a second endpoint, /api/kbarticle/vote. Halo restored its hosted platform Monday after patching and urges self-hosted customers to take instances offline and apply the fix; no CVEs are assigned yet. An MSP's HaloPSA server can hold M365 and RMM credentials, so one compromise can reach downstream clients.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/">BleepingComputer</a></p>]]></description>
-</item>
-    <item>
-  <title>CISA KEV adds SonicWall SMA1000 auth bypass, Movable Type code injection and Rocket Terminal Emulator flaw</title>
-  <link>https://www.cisa.gov/known-exploited-vulnerabilities-catalog</link>
-  <guid isPermaLink="false">cisa-kev-2026-12-28-three-adds-20261228120400</guid>
-  <pubDate>Mon, 28 Dec 2026 12:04:00 -0800</pubDate>
-  <description><![CDATA[<p>CISA's KEV catalog moved to version 2026.12.28 (1870 entries) with three actively exploited flaws, all due Dec 31, 2026: CVE-2026-152654 in SonicWall SMA1000 (unauthenticated auth bypass in the management console REST API that exposes appliance configuration), CVE-2026-139968 in Six Apart Movable Type (unauthenticated Perl code injection), and CVE-2026-155261 in Rocket Terminal Emulator Web Edition (missing auth lets attackers use it as a TCP proxy). Ransomware use is listed as unknown for all three.</p><p>Source: <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV catalog</a></p>]]></description>
-</item>
-    <item>
-      <title>CISA added CVE-2026-139968 to its Known Exploited Vulnerabilities catalog on Dec 28, 2026 PT, with a Dec 31, 2026 federal deadline</title>
-      <link>https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
-      <guid isPermaLink="false">cisa-kev-movable-type-cve-2026-139968-20261228</guid>
-      <pubDate>Mon, 28 Dec 2026 12:01:00 -0800</pubDate>
-      <description><![CDATA[<p>CISA added CVE-2026-139968 to its Known Exploited Vulnerabilities catalog on Dec 28, 2026 PT, with a Dec 31, 2026 federal deadline. The Six Apart Movable Type Listing Framework code-injection flaw (CVSS 9.8 v3 / 9.3 v4) lets a remote unauthenticated attacker run arbitrary Perl code via mt.cgi/mt-data-api.cgi; Six Apart confirmed observed attacks on Dec 24, 2026. Upgrade to Movable Type 9.3.3, 9.0.13 or 8.8.9 (Premium 9.3.3/9.0.13/2.21), or disable mt-data-api.cgi and restrict access to trusted IPs, and hunt logs for prior compromise.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> KEV addition is material new development after Dec 24 exploitation report; exploited unauthenticated RCE below breaking bar (no mass/worm evidence).</p><p><b>Affected:</b> Movable Type 9.3.2 and earlier, 9.0.12 and earlier, 8.8.8 and earlier incl. Advanced/Premium and EOL 5.1+; Cloud patched Dec 22</p><p><b>Exploitation:</b> Six Apart observed attacks Dec 24, 2026; CISA KEV added Dec 28, 2026, due Dec 31</p><p><b>Patch:</b> 9.3.3 / 9.0.13 / 8.8.9 (Premium 9.3.3/9.0.13/2.21); workaround disable mt-data-api.cgi, restrict mt.cgi to trusted IPs</p><p><b>Primary source:</b> https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog</p><p><b>Dedup subject key:</b> cve-2026-139968-movable-type-kev-add</p><p>Source: <a href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog">cisa.gov</a>.</p>]]></description>
-    </item>
-    <item>
-  <title>Ansible Galaxy taken offline after attacker exploited zero-day to breach registry production infrastructure</title>
-  <link>https://lava.security/blog/ansible-galaxy-compromise</link>
-  <guid isPermaLink="false">ansible-galaxy-registry-breach-20261228100100</guid>
-  <pubDate>Mon, 28 Dec 2026 10:01:00 -0800</pubDate>
-  <enclosure url="https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format" type="image/jpeg" length="0"/>
-  <description><![CDATA[<p><img src="https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format" alt=""/></p><p>Lava says an attacker exploited a zero-day on Dec 7, 2026 to compromise Ansible Galaxy's production infrastructure, raising the risk of malicious updates to trusted collections. Lava found and reported it to Red Hat on Dec 26, and Galaxy has been offline since. On Dec 28 the Ansible Community team publicly confirmed a security incident and said the site stays offline during the investigation. Tampered collections are not confirmed yet; anyone who pulled collections since Dec 7, directly or via a mirror or cache, should verify their integrity.</p><p>Sources: <a href="https://lava.security/blog/ansible-galaxy-compromise">Lava</a>, <a href="https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041">Ansible Forum</a></p>]]></description>
 </item>
 </channel>
 </rss>
