@@ -7,7 +7,14 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 11:05:42 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:15:17 -0800</lastBuildDate>
+    <item>
+      <title>Reuters reported Dec 31, 2026 (PT) that an unauthorized party accessed a Datadog system earlier that week using a stored application key, obtaining a…</title>
+      <link>https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/</link>
+      <guid isPermaLink="false">datadog-partner-api-keys-breach-20261231</guid>
+      <pubDate>Thu, 31 Dec 2026 11:01:00 -0800</pubDate>
+      <description><![CDATA[<p>Reuters reported Dec 31, 2026 (PT) that an unauthorized party accessed a Datadog system earlier that week using a stored application key, obtaining a reseller/integration partner's API keys, organization settings, and user contact information including names and emails. Datadog's Dec 30, 2026 security notice said it removed the access, blocked the IPs involved, and found no evidence of changes in any accounts. Datadog had not commented to Reuters as of Dec 31, 2026 PT reporting.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Significant breach at major observability vendor exposing partner API keys; below breaking bar, single partner firm reported.</p><p><b>Affected:</b> A Datadog reseller/integration partner firm; its API keys, org settings, user names/emails. Scope beyond that partner unconfirmed.</p><p><b>Exploitation evidence:</b> The Information, via Reuters Dec 31, 2026, citing Datadog's Dec 30 security notice; stored application key used earlier that week.</p><p><b>Patch remediation:</b> Datadog removed access and blocked IPs; affected partner should rotate exposed API keys and audit account activity.</p><p><b>Primary source:</b> https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/</p><p><b>Dedup subject key:</b> datadog-partner-api-keys-breach-20261231</p><p>Source: <a href="https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/">reuters.com</a>.</p>]]></description>
+    </item>
     <item>
   <title>Hackers race to weaponize &#x27;d0wnp0ur&#x27; zero-click iOS exploit chain built from two recent bugs, researchers say</title>
   <link>https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/</link>
