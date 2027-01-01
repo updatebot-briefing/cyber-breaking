@@ -7,8 +7,22 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 13:09:17 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:07:08 -0800</lastBuildDate>
     <item>
+  <title>FBI breach by ShinyHunters exposed data of at least 100,000 people, incl. clearance files (Raskin)</title>
+  <link>https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html</link>
+  <guid isPermaLink="false">fbi-shinyhunters-breach-100k-20261231190800</guid>
+  <pubDate>Thu, 31 Dec 2026 18:03:26 -0800</pubDate>
+  <description><![CDATA[<p>Rep. Jamie Raskin says the September cyberattack on the FBI, attributed to the ShinyHunters extortion group, exposed personal data of at least 100,000 people. He says it includes personnel records of FBI agents and other federal, state and local law enforcement officers, plus security clearance investigation materials for White House personnel, federal judges and congressional staff. The FBI has denied covering up the incident.</p><p>Source: <a href="https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html">The Hacker News ThreatsDay (Jan 1, 2027)</a></p>]]></description>
+</item>
+<item>
+  <title>OpenSSH 10.7 ships record number of fixes, some security-relevant, and starts moving off classical crypto</title>
+  <link>https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html</link>
+  <guid isPermaLink="false">openssh-10-7-record-fixes-20261231190801</guid>
+  <pubDate>Thu, 31 Dec 2026 18:03:26 -0800</pubDate>
+  <description><![CDATA[<p>OpenSSH released version 10.7 with what the project calls an unprecedented number of bug fixes, some with security impact: more changes landed in the 2.5 months since 10.6 than in all of 2025, driven by community reports and Anthropic's OSS scanner. The release also starts deprecating classical finite-field and 256-bit elliptic-curve cryptography in favor of post-quantum options. Maintainers plan more frequent security releases because AI-found bugs are being rediscovered independently. Admins should schedule upgrades.</p><p>Source: <a href="https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html">The Hacker News ThreatsDay (Jan 1, 2027)</a></p>]]></description>
+</item>
+<item>
   <title>Virginia declares state of emergency over escalating AI-fueled cyberattacks on state agencies</title>
   <link>https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</link>
   <guid isPermaLink="false">virginia-cyber-emergency-20261231125654</guid>
@@ -377,20 +391,5 @@
       <pubDate>Mon, 28 Dec 2026 16:01:00 -0800</pubDate>
       <description><![CDATA[<p>PaperCut released NG/MF 26.0.8 and 25.0.15 on Dec 28, 2026 at 3:00 PM PT (23:00 UTC), fixing seven CVEs chained in targeted attacks on internet-facing servers. All NG/MF versions on Windows, Linux and macOS are impacted; attacks chained up to four flaws for remote code execution on the Application Server. Upgrade immediately (24.x or earlier must move to 26.0.8), keep public access blocked until verified, and check for compromise.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Reason:</b> Material patch release and CVE disclosure for previously reported actively exploited PaperCut zero-days; targeted exploitation, below breaking bar (no mass/worm evidence).</p><p><b>Affected:</b> All PaperCut NG/MF versions on Windows, Linux, macOS; 26.x to 26.0.7, 25.x to 25.0.14, 24.x or earlier no fix. Hive/Pocket/Mobility Print/Print Deploy not affected.</p><p><b>Exploitation:</b> Vendor reports targeted attacks on internet-facing servers; chains of up to 4 vulnerabilities for RCE. Two critical CVSS 4.0 9.2: CVE-2026-160619, CVE-2026-160620; plus CVE-2026-160621, -160616, -160617, CVE-2026-150054, CVE-2026-160618.</p><p><b>Patch:</b> Install 26.0.8 (26.x/24.x) or 25.0.15 (25.x); keep inbound internet blocked incl. reverse proxies until upgraded/verified; hunt IoCs in bulletin.</p><p><b>Primary source:</b> https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/</p><p><b>Dedup subject key:</b> papercut-ng-mf-ai-zero-day-20261224</p><p>Source: <a href="https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/">papercut.com</a>.</p>]]></description>
     </item>
-    <item>
-  <title>MSPbots breach: attackers pulled M365 app secrets and IT Glue credentials; customers told to revoke all keys</title>
-  <link>https://www.channelinsider.com/security/halopsa-mspbots-security-incidents-msp-response/</link>
-  <guid isPermaLink="false">mspbots-breach-it-glue-m365-20261228131000</guid>
-  <pubDate>Mon, 28 Dec 2026 13:10:00 -0800</pubDate>
-  <enclosure url="https://assets.channelinsider.com/uploads/2026/12/msp-third-party-integration-security-incidents.png?f=jpeg" type="image/jpeg" length="0"/>
-  <description><![CDATA[<p><img src="https://assets.channelinsider.com/uploads/2026/12/msp-third-party-integration-security-incidents.png?f=jpeg" alt=""/></p><p>MSPbots disclosed a breach on Dec 25, 2026, and CEO Daniel Wang told current and former customers to revoke every API key, access token and application permission tied to the platform. Huntress reports that attackers extracted Microsoft 365 application secrets, accessed IT Glue credentials and misused MSPbots enterprise apps in Microsoft Entra. At one MSP it saw more than 450 IT Glue passwords revealed in about 12 minutes. MSPbots says about 10 clients' IT Glue credentials were exposed. MSPs should disable the MSPbots agent and its Entra apps in their own and client tenants.</p><p>Sources: <a href="https://www.channelinsider.com/security/halopsa-mspbots-security-incidents-msp-response/">Channel Insider</a>, <a href="https://emailexpert.com/mspbots-breach-revoke-api-keys-microsoft-365/">emailexpert</a></p>]]></description>
-</item>
-    <item>
-  <title>HaloPSA Halo2Shell now exploited in the wild; Halo urges self-hosted customers to go offline and patch</title>
-  <link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
-  <guid isPermaLink="false">halopsa-halo2shell-itw-20261228120500</guid>
-  <pubDate>Mon, 28 Dec 2026 12:05:00 -0800</pubDate>
-  <description><![CDATA[<p>Huntress says attackers started trying the public Halo2Shell exploit against unpatched self-hosted HaloPSA servers on Dec 28, 2026: three IPs sent more than 220 exploit requests, and the follow-up admin-page requests it saw were denied. The unauthenticated chain reaches SYSTEM through /api/tickets and a second endpoint, /api/kbarticle/vote. Halo restored its hosted platform Monday after patching and urges self-hosted customers to take instances offline and apply the fix; no CVEs are assigned yet. An MSP's HaloPSA server can hold M365 and RMM credentials, so one compromise can reach downstream clients.</p><p>Source: <a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/">BleepingComputer</a></p>]]></description>
-</item>
 </channel>
 </rss>
