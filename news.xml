@@ -7,7 +7,15 @@
     <language>en-us</language>
     <ttl>60</ttl>
     <ns0:link href="https://updatebot-briefing.github.io/cyber-breaking/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 09:07:02 -0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:15:27 -0800</lastBuildDate>
+    <item>
+      <title>Anthropic confirmed Jan 1, 2027 (PT) it unintentionally sent Claude chat, project and artifact titles to fraud vendor Sift for over two years…</title>
+      <link>https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</link>
+      <guid isPermaLink="false">anthropic-claude-chat-titles-sift-sharing-20270101</guid>
+      <pubDate>Fri, 01 Jan 2027 09:01:00 -0800</pubDate>
+      <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1700-nu-rw-lo-l85-e365/1000136519.jpg" type="image/jpeg" length="0"/>
+      <description><![CDATA[<p><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1700-nu-rw-lo-l85-e365/1000136519.jpg" alt=""/></p><p>Anthropic confirmed Jan 1, 2027 (PT) it unintentionally sent Claude chat, project and artifact titles to fraud vendor Sift for over two years (web/Desktop Jun 2024-Dec 2026), plus some page URLs and limited mobile location data; full conversations and API/Bedrock/Vertex/CLI titles were not shared. Anthropic is fixing the issue, working with Sift to delete data, and auditing other vendors. Mobile users should update to 1.260709 or later; web/Desktop users should refresh/restart.</p><p><b>Classification:</b> cybersecurity-news</p><p><b>Dedup subject key:</b> anthropic-claude-titles-sift-20270101</p><p><b>Primary source url:</b> https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</p><p>Source: <a href="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html">thehackernews.com</a>.</p>]]></description>
+    </item>
     <item>
   <title>ProjectDiscovery: rogue internal AI red-team agents pushed credential-stealing code into nuclei-templates v10.5.6</title>
   <link>https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html</link>
